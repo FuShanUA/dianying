@@ -27,7 +27,6 @@ import requests
 import base64
 import json
 import re
-from PIL import Image
 from batch_completion import (
     BATCH_BASIC_FIELDS,
     BATCH_BASIC_MISSING_SQL,
@@ -41,6 +40,7 @@ from batch_completion import (
     is_empty_value,
     is_missing_value,
     missing_field_cond,
+    TMDB_ZH_LANG_CHAIN,
 )
 
 # Define relative path base
@@ -1215,6 +1215,11 @@ st.markdown(f"""
         border: 1px solid {poster_border_color};
         margin-bottom: 1.2rem;
     }}
+
+    .detail-poster-img {{
+        width: 100%;
+        display: block;
+    }}
     
     .poster-img-container {{
         width: 100%;
@@ -2140,6 +2145,34 @@ def get_tmdb_tv_as_movie(tv_id, api_key, lang=None):
         pass
     return None
 
+def get_tmdb_movie_details_zh(tmdb_id, key):
+    """Merge Chinese details field-by-field across regional locales in order
+    (zh-CN -> zh-TW -> zh-HK -> zh-SG). Each of title / overview / director /
+    cast takes the first locale that actually contains Chinese, because a
+    locale may translate only some fields (for example zh-CN often has the
+    plot but keeps the English title). Returns None when no locale has any
+    Chinese data so callers fall back to English."""
+    merged = None
+    for lang in TMDB_ZH_LANG_CHAIN:
+        d = get_tmdb_movie_details(tmdb_id, key, lang=lang)
+        if not d:
+            continue
+        if merged is None:
+            merged = {"id": d.get("id"), "title": "", "overview": "", "credits": {"crew": [], "cast": []}}
+        if not contains_chinese(merged["title"]) and contains_chinese(d.get("title")):
+            merged["title"] = d.get("title")
+        if not contains_chinese(merged["overview"]) and contains_chinese(d.get("overview")):
+            merged["overview"] = d.get("overview")
+        crew = [c for c in (d.get("credits") or {}).get("crew", []) if c.get("job") == "Director"]
+        if not any(contains_chinese(c.get("name")) for c in merged["credits"]["crew"]) and any(contains_chinese(c.get("name")) for c in crew):
+            merged["credits"]["crew"] = crew
+        cast = (d.get("credits") or {}).get("cast", [])
+        if not any(contains_chinese(c.get("name")) for c in merged["credits"]["cast"][:5]) and any(contains_chinese(c.get("name")) for c in cast[:5]):
+            merged["credits"]["cast"] = cast
+        if merged["title"] and merged["overview"] and merged["credits"]["crew"] and merged["credits"]["cast"]:
+            break
+    return merged
+
 def generate_fuzzy_queries(title):
     if not title:
         return []
@@ -2825,6 +2858,45 @@ def discover_person_movies(person_id, api_key):
         pass
     return []
 
+def search_web_snippets(query):
+    """Return cleaned result snippets from the first search engine that works
+    (DuckDuckGo first, then Bing China as fallback)."""
+    import urllib.parse
+    import html as _html
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+        "Accept-Language": "zh-CN,zh;q=0.9",
+    }
+    try:
+        r = _http_get(f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(query)}", headers=headers, timeout=(5, 15))
+        if r.status_code == 200:
+            snaps = re.findall(r'<a class="result__snippet"[^>]*>(.*?)</a>', r.text, re.DOTALL)
+            clean = [_html.unescape(re.sub(r'<[^>]+>', '', x)).strip() for x in snaps]
+            clean = [c for c in clean if c]
+            if clean:
+                return clean
+    except Exception:
+        pass
+    try:
+        r = _http_get(f"https://cn.bing.com/search?q={urllib.parse.quote(query)}", headers=headers, timeout=(5, 15))
+        if r.status_code == 200:
+            blocks = re.findall(r'<li class="b_algo".*?</li>', r.text, re.DOTALL)
+            clean = []
+            for b in blocks[:6]:
+                b = re.sub(r'<cite.*?</cite>', ' ', b, flags=re.DOTALL)
+                t = _html.unescape(re.sub(r'<[^>]+>', ' ', b))
+                t = re.sub(r'\s+', ' ', t).strip()
+                t = re.sub(r'https?://\S+', ' ', t)
+                if '›' in t:
+                    t = t.split('›')[-1].strip()
+                if t:
+                    clean.append(t)
+            if clean:
+                return clean
+    except Exception:
+        pass
+    return []
+
 def guess_chinese_title_via_web(title, director="", year=None):
     """Human-like grounding: resolve a bare or numeric title to its Chinese name via web search."""
     import urllib.parse
@@ -2836,21 +2908,24 @@ def guess_chinese_title_via_web(title, director="", year=None):
         q += f" {director}"
     if year:
         q += f" {year}"
-    url = f"https://html.duckduckgo.com/html/?q={urllib.parse.quote(q)}"
-    headers = {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
-    }
-    try:
-        r = _http_get(url, headers=headers)
-        if r.status_code == 200:
-            text = re.sub(r'<[^>]+>', ' ', r.text)
-            text = _html.unescape(text)
-            m = re.search(r'《([^》]{1,40})》', text)
-            if m:
-                return m.group(1).strip()
-    except Exception:
-        pass
-    return ""
+    ctx = [t for t in (title, str(year or ''), director) if t]
+    validated = []
+    # Numeric titles (for example "303") match unrelated snippets too easily;
+    # require the year to appear alongside in that case.
+    required = [str(year)] if year and str(title).strip().isdigit() else []
+    for sn in search_web_snippets(q):
+        for m in re.finditer(r'《([^》]{1,40})》', sn):
+            cand = m.group(1).strip()
+            if not contains_chinese(cand):
+                continue
+            # The snippet must also mention the original title, year or
+            # director, otherwise the 《...》 name belongs to another work.
+            if any(c and c in sn for c in ctx) and all(r and r in sn for r in required):
+                validated.append(cand)
+    if not validated:
+        return ""
+    # Movie titles are shorter than source-novel or franchise names.
+    return min(validated, key=len)
 
 def search_tmdb_tv(title, api_key, year=None):
     if not api_key or not title:
@@ -2886,6 +2961,42 @@ def guess_imdb_id_via_web(title, year=None):
     except Exception:
         pass
     return None
+
+def web_chinese_fallback(m_dict, want_title, want_plot):
+    """Web-search Chinese title/plot for movies whose TMDB entry has no Chinese
+    translation at any regional locale. Returns any of title_zh / plot_zh."""
+    import time as _time
+    out = {}
+    title = m_dict.get('title') or m_dict.get('original_title') or ''
+    year = m_dict.get('year')
+    director = m_dict.get('director_zh') or m_dict.get('director') or ''
+    if not title:
+        return out
+    if want_title:
+        guess = guess_chinese_title_via_web(title, director, year)
+        if not contains_chinese(guess):
+            guess = guess_chinese_title_via_web(f"{title} {year or ''}", "", None)
+        if contains_chinese(guess):
+            out['title_zh'] = guess
+    if want_plot:
+        q_title = out.get('title_zh') or m_dict.get('title_zh') or title
+        snaps = search_web_snippets(f"{q_title} {year or ''} 电影 剧情简介")
+        best = ""
+        ctx = [t for t in (q_title, title, str(year or '')) if t]
+        for sn in snaps:
+            if not contains_chinese(sn) or len(sn) < 40:
+                continue
+            if not any(c and c in sn for c in ctx):
+                continue
+            best = best or sn
+            if any(k in sn for k in ("剧情", "简介", "讲述", "故事", "影片")):
+                best = sn
+                break
+        if best:
+            out['plot_zh'] = best
+    if out:
+        _time.sleep(1.0)
+    return out
 
 def _director_names_from_details(details):
     return [c.get('name') for c in (details.get('credits') or {}).get('crew', []) if c.get('job') == 'Director']
@@ -3117,6 +3228,7 @@ def movie_match_dialog(movie):
         st.session_state.match_candidates = cands
         st.session_state.match_signals = signals
         st.session_state.match_candidate_movie = movie['id']
+        st.session_state["match_replace_poster"] = False
 
     cands = st.session_state.get('match_candidates', [])
     sig = st.session_state.get('match_signals', {})
@@ -3149,13 +3261,18 @@ def movie_match_dialog(movie):
         )
     choice = st.radio("选择要应用的匹配（含信息源）" if st.session_state.lang == 'zh' else "Select match to apply (with source)", options, index=0)
 
+    replace_poster = st.checkbox(
+        ("同时更换海报（默认保留现有海报）" if st.session_state.lang == 'zh' else "Also replace poster (current poster kept by default)"),
+        value=False,
+        key="match_replace_poster",
+    )
     colA, colB = st.columns(2)
     with colA:
         if st.button("✅ 确认补全该项", use_container_width=True, type="primary", key="match_apply_btn"):
             idx = options.index(choice)
             sel = cands[idx]
             with st.spinner("正在写入元数据..."):
-                ok = autocomplete_movie_metadata_if_needed(movie['id'], movie, force=True, preselected_best=sel['details'])
+                ok = autocomplete_movie_metadata_if_needed(movie['id'], movie, force=True, preselected_best=sel['details'], replace_poster=replace_poster)
             st.session_state.show_match_dialog = False
             st.session_state.match_candidates = []
             st.session_state.match_candidate_movie = None
@@ -3343,7 +3460,7 @@ def search_duckduckgo_fallback(query):
         pass
     return None, None
 
-def autocomplete_movie_metadata_if_needed(m_id, db_movie, force=False, preselected_best=None):
+def autocomplete_movie_metadata_if_needed(m_id, db_movie, force=False, preselected_best=None, replace_poster=None):
     m_dict = dict(db_movie)
     covers_dir_local = os.path.join(APP_DIR, 'covers')
     local_cover = os.path.join(covers_dir_local, f"{m_id}.jpg")
@@ -3451,7 +3568,7 @@ def autocomplete_movie_metadata_if_needed(m_id, db_movie, force=False, preselect
         if best:
             tmdb_id = best['id']
             details_en = get_tmdb_movie_details(tmdb_id, key, lang='en-US')
-            details_zh = get_tmdb_movie_details(tmdb_id, key, lang='zh-CN')
+            details_zh = get_tmdb_movie_details_zh(tmdb_id, key)
             
             details = details_en if details_en else details_zh
             if not details:
@@ -3482,6 +3599,18 @@ def autocomplete_movie_metadata_if_needed(m_id, db_movie, force=False, preselect
             actors_zh = ", ".join(cast_names_zh) if cast_names_zh else ""
 
             plot_zh = (details_zh or details).get('overview')
+            if not contains_chinese(title_zh):
+                title_zh = ""
+            if not contains_chinese(director_zh):
+                director_zh = ""
+            if not contains_chinese(actors_zh):
+                actors_zh = ""
+            if not contains_chinese(plot_zh):
+                plot_zh = ""
+            if not title_zh or not plot_zh:
+                _web = web_chinese_fallback(m_dict, not title_zh, not plot_zh)
+                title_zh = title_zh or _web.get('title_zh', '')
+                plot_zh = plot_zh or _web.get('plot_zh', '')
             countries = [c.get('name') for c in details.get('production_countries', [])]
             country = ", ".join(countries) if countries else ""
             if country:
@@ -3507,7 +3636,8 @@ def autocomplete_movie_metadata_if_needed(m_id, db_movie, force=False, preselect
             local_cover = os.path.join(covers_dir_local, f"{m_id}.jpg")
             if poster_path:
                 poster_downloaded = False
-                if force or not (os.path.exists(local_cover) and os.path.getsize(local_cover) > 0):
+                should_replace = force if replace_poster is None else replace_poster
+                if should_replace or not (os.path.exists(local_cover) and os.path.getsize(local_cover) > 0):
                     poster_downloaded = download_tmdb_poster(poster_path, local_cover)
                 
                 # Always ensure it is uploaded to GDrive if the local cover exists
@@ -3570,7 +3700,8 @@ def autocomplete_movie_metadata_if_needed(m_id, db_movie, force=False, preselect
             local_cover = os.path.join(covers_dir_local, f"{m_id}.jpg")
             poster_downloaded = False
             if cover_url:
-                if force or not (os.path.exists(local_cover) and os.path.getsize(local_cover) > 0):
+                should_replace = force if replace_poster is None else replace_poster
+                if should_replace or not (os.path.exists(local_cover) and os.path.getsize(local_cover) > 0):
                     try:
                         img_r = _http_get(cover_url)
                         if img_r.status_code == 200:
@@ -4376,8 +4507,8 @@ def batch_metadata_dialog(covers_dir):
                             proposal["details_en"] = get_tmdb_movie_details(
                                 existing_tmdb_id, key, lang='en-US'
                             )
-                            proposal["details_zh"] = get_tmdb_movie_details(
-                                existing_tmdb_id, key, lang='zh-CN'
+                            proposal["details_zh"] = get_tmdb_movie_details_zh(
+                                existing_tmdb_id, key
                             )
                             best = proposal["details_en"] or proposal["details_zh"]
                             details_prefetched = bool(best)
@@ -4474,7 +4605,7 @@ def batch_metadata_dialog(covers_dir):
                         try:
                             tmdb_id = best['id']
                             proposal["details_en"] = get_tmdb_movie_details(tmdb_id, key, lang='en-US')
-                            proposal["details_zh"] = get_tmdb_movie_details(tmdb_id, key, lang='zh-CN')
+                            proposal["details_zh"] = get_tmdb_movie_details_zh(tmdb_id, key)
                         except Exception:
                             pass
                 else:
@@ -4495,7 +4626,7 @@ def batch_metadata_dialog(covers_dir):
                                 try:
                                     tmdb_id = best['id']
                                     proposal["details_en"] = get_tmdb_movie_details(tmdb_id, key, lang='en-US')
-                                    proposal["details_zh"] = get_tmdb_movie_details(tmdb_id, key, lang='zh-CN')
+                                    proposal["details_zh"] = get_tmdb_movie_details_zh(tmdb_id, key)
                                 except Exception:
                                     pass
                                 proposal["best_match"] = best
@@ -4631,21 +4762,28 @@ def batch_metadata_dialog(covers_dir):
                         'imdb_rating': use_new_if_empty('imdb_rating', imdb_rating),
                         'douban_rating': use_new_if_empty('douban_rating', douban_rating),
                     }
+                if batch_mode != 'basic':
+                    need_title = 'title_zh' in allowed_fields and is_missing_value('title_zh', candidate_fields.get('title_zh'))
+                    need_plot = 'plot_zh' in allowed_fields and is_missing_value('plot_zh', candidate_fields.get('plot_zh'))
+                    if need_title or need_plot:
+                        for _k, _v in web_chinese_fallback(m_dict, need_title, need_plot).items():
+                            if is_missing_value(_k, candidate_fields.get(_k)):
+                                candidate_fields[_k] = _v
                 proposal["proposed_fields"] = filter_batch_fields(candidate_fields, allowed_fields)
             elif proposal["category"] == "imdb_only":
                 existing = dict(get_movie_details(m_id) or {})
                 def use_new_if_empty(k, new_val):
                     return existing.get(k) if not is_missing_value(k, existing.get(k)) else new_val
 
-                web_zh = guess_chinese_title_via_web(m_title, "", m_year)
-                if not contains_chinese(web_zh):
-                    web_zh = ""
+                web_vals = web_chinese_fallback(m_dict, True, 'plot_zh' in allowed_fields)
+                web_zh = web_vals.get('title_zh', '')
                 proposal["proposed_fields"] = filter_batch_fields({
                     'original_title': use_new_if_empty('original_title', proposal["matched_title"]),
                     'year': use_new_if_empty('year', proposal["matched_year"]),
                     'actors': use_new_if_empty('actors', proposal["imdb_actors"]),
                     'imdb_id': use_new_if_empty('imdb_id', proposal["imdb_id"]),
                     'title_zh': use_new_if_empty('title_zh', web_zh),
+                    'plot_zh': use_new_if_empty('plot_zh', web_vals.get('plot_zh', '')),
                 }, allowed_fields)
             elif proposal["web_desc"]:
                 existing = dict(get_movie_details(m_id) or {})
@@ -4654,7 +4792,7 @@ def batch_metadata_dialog(covers_dir):
                     
                 proposal["proposed_fields"] = filter_batch_fields({
                     'plot': use_new_if_empty('plot', proposal["web_desc"]),
-                    'plot_zh': use_new_if_empty('plot_zh', proposal["web_desc"]),
+                    'plot_zh': use_new_if_empty('plot_zh', proposal["web_desc"] if contains_chinese(proposal["web_desc"]) else ""),
                     'year': use_new_if_empty('year', proposal["matched_year"])
                 }, allowed_fields)
                 
@@ -6699,6 +6837,28 @@ st.components.v1.html(f"""
 
 # Left Column - Netflix style Poster Wall
 with col_wall:
+    _miss_fields = st.session_state.get('missing_filter_fields') or ()
+    _lang_zh = st.session_state.lang == 'zh'
+    if _miss_fields:
+        _label_map = {f[0]: (f[1] if _lang_zh else f[2]) for f in MISSING_FIELD_LABELS}
+        _names = ", ".join(_label_map.get(k, k) for k in _miss_fields)
+        _mode_txt = ("缺任一" if st.session_state.get('missing_filter_mode', 'any') == 'any' else "缺全部")
+        _c1, _c2 = st.columns([7, 1])
+        with _c1:
+            st.caption(("🔎 缺失筛选生效中：" if _lang_zh else "🔎 Missing filter active: ") + _names + f" ({_mode_txt})")
+        with _c2:
+            if st.button("✕", key="wall_missing_filter_clear", use_container_width=True, help=("清除缺失筛选" if _lang_zh else "Clear missing filter")):
+                st.session_state.missing_filter_fields = ()
+                st.session_state.missing_filter_mode = "any"
+                for k in list(st.session_state.keys()):
+                    if k.startswith("missing_field_multiselect") or k.startswith("missing_mode_radio"):
+                        del st.session_state[k]
+                st.rerun()
+    if not movies_list:
+        _hint = t("no_results_info")
+        if _miss_fields:
+            _hint += ("（当前还叠加了缺失筛选，可点右侧 ✕ 清除）" if _lang_zh else " (a missing-metadata filter is also active; clear it with the ✕ button)")
+        st.info(_hint)
     # Slice list using loaded_count for waterfall flow
     page_movies = movies_list[:st.session_state.loaded_count]
     
@@ -6877,46 +7037,29 @@ with col_details:
                         else:
                             st.error("❌ " + ("智能补全影片信息失败，请检查 TMDB Key 或影片名称。" if st.session_state.lang == 'zh' else "Failed to autocomplete metadata. Please check TMDB Key or movie title."))
         
-            # Load Cover JPG if exists
-            covers_dir = os.path.join(APP_DIR, 'covers')
-            cover_file = os.path.join(covers_dir, f"{movie['id']}.jpg")
-        
             # Display Movie details in Split view
             col_img, col_info = st.columns([1, 1.8])
         
             with col_img:
-                st.markdown('<div class="movie-poster-container">', unsafe_allow_html=True)
-                
-                # Check local first
-                has_shown_img = False
-                if os.path.exists(cover_file) and os.path.getsize(cover_file) > 0:
-                    try:
-                        img = Image.open(cover_file)
-                        st.image(img, use_container_width=True)
-                        has_shown_img = True
-                    except Exception:
-                        pass
-                
-                if not has_shown_img:
-                    # Check Google Drive mapping
-                    json_path = os.path.join(APP_DIR, 'covers_gdrive.json')
-                    file_id = None
-                    if os.path.exists(json_path):
-                        try:
-                            import json
-                            with open(json_path, 'r', encoding='utf-8') as f:
-                                mapping = json.load(f)
-                                file_id = mapping.get(str(movie['id']))
-                        except Exception:
-                            pass
-                    
-                    if file_id:
-                        # Use super-stable public Drive CDN proxy to enable proxy-free loading inside China
-                        gdrive_url = f"https://wsrv.nl/?url=https://drive.google.com/thumbnail?id={file_id}%26sz=w500"
-                        st.image(gdrive_url, use_container_width=True)
-                    else:
-                        st.markdown('<div class="movie-poster-placeholder">🎥</div>', unsafe_allow_html=True)
-                st.markdown('</div>', unsafe_allow_html=True)
+                # Inline the poster as a data URI, exactly like the poster wall
+                # does.  st.image would serve it from Streamlit's /media/
+                # endpoint, which answers 500 on Community Cloud and leaves the
+                # panel with a broken image.
+                cover_src = get_cover_base64(movie['id'])
+                if cover_src:
+                    st.markdown(
+                        f'<div class="movie-poster-container">'
+                        f'<img src="{cover_src}" class="detail-poster-img" alt="" />'
+                        f'</div>',
+                        unsafe_allow_html=True,
+                    )
+                else:
+                    st.markdown(
+                        '<div class="movie-poster-container">'
+                        '<div class="movie-poster-placeholder">🎥</div>'
+                        '</div>',
+                        unsafe_allow_html=True,
+                    )
             
                 # IMDb & Douban & TMDB ratings as clickable buttons
                 imdb_rating_val = f"{movie['imdb_rating']:.1f}" if movie['imdb_rating'] else "N/A"
