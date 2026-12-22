@@ -1062,6 +1062,14 @@ st.markdown(f"""
         white-space: nowrap !important;
         display: inline-block !important;
     }}
+
+    .toggle-label-icon {{
+        font-size: 0.95rem !important;
+        line-height: 1 !important;
+        opacity: 0.9 !important;
+        display: inline-block !important;
+        cursor: help !important;
+    }}
     
     /* Inline flex container for toggles with left and right text labels */
     div[data-testid="stColumn"]:has(.toggle-label-left):not(:has([data-testid="stHorizontalBlock"])) > div[data-testid="stVerticalBlock"] {{
@@ -6037,23 +6045,31 @@ with st.container():
         is_en = (st.session_state.lang == 'en')
         is_dark = (st.session_state.theme == 'dark')
 
-        lang_left = "中" if st.session_state.lang == "zh" else "ZH"
-        lang_right = "英" if st.session_state.lang == "zh" else "EN"
+        # Keep the two ends named in their own script in both UI languages, so
+        # a reader who cannot read the current UI language still recognises
+        # the switch and knows which direction returns to their language.
+        lang_left = "中"
+        lang_right = "EN"
         theme_left = "浅" if st.session_state.lang == "zh" else "Light"
         theme_right = "深" if st.session_state.lang == "zh" else "Dark"
 
         # Mini controls columns: lang, theme, slider, settings, add (settings & add hidden in cloud)
         if is_cloud:
             col_lang, col_theme, col_slider = st.columns(
-                [0.55, 0.65, 3.0], vertical_alignment="center"
+                [0.7, 0.75, 2.9], vertical_alignment="center"
             )
         else:
             col_lang, col_theme, col_slider, col_add, col_batch, col_settings = st.columns(
-                [0.55, 0.65, 3.0, 0.9, 1.0, 1.0], vertical_alignment="center"
+                [0.7, 0.75, 2.9, 0.9, 1.0, 1.0], vertical_alignment="center"
             )
         
         with col_lang:
-            st.markdown(f"<span class='toggle-label-left'>{lang_left}</span>", unsafe_allow_html=True)
+            st.markdown(
+                f"<span class='toggle-label-left'>"
+                f"<span class='toggle-label-icon' title='Language / 语言'>🌐</span> {lang_left}"
+                f"</span>",
+                unsafe_allow_html=True,
+            )
             
             if "lang_toggle_val" not in st.session_state:
                 st.session_state.lang_toggle_val = is_en
