@@ -63,6 +63,10 @@ METADATA_FIELD_CONDITIONS = {
 
 CHINESE_TEXT_FIELDS = ("title_zh", "director_zh", "actors_zh", "plot_zh")
 
+# Regional Chinese locales tried in order before falling back to English.
+# Simplified-first: mainland, then Singapore simplified, then traditional.
+TMDB_ZH_LANG_CHAIN = ("zh-CN", "zh-SG", "zh-TW", "zh-HK")
+
 
 def is_missing_value(field, value):
     """Chinese fields count as missing unless the value actually contains Chinese."""
