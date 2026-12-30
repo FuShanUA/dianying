@@ -243,6 +243,7 @@ COUNTRY_MAP_ZH = {
     "Sweden": "瑞典",
     "Switzerland": "瑞士",
     "Taiwan": "中国台湾",
+    "China Taiwan Province": "中国台湾",
     "Tajikistan": "塔吉克斯坦",
     "Thailand": "泰国",
     "Tunisia": "突尼斯",
@@ -1940,6 +1941,32 @@ def load_countries():
             if p:
                 countries_set.add(p)
     return sorted(list(countries_set))
+
+def load_country_options():
+    """One stored spelling per country entity for the filter dropdown.
+
+    The same place can be stored under several spellings (Taiwan, China Taiwan
+    Province); grouping by the Chinese canonical name keeps a single option in
+    either UI language, preferring the most common spelling.
+    """
+    conn = get_db_connection()
+    cur = conn.cursor()
+    cur.execute("SELECT country FROM movies WHERE country IS NOT NULL AND country != ''")
+    rows = cur.fetchall()
+    conn.close()
+
+    counts = {}
+    for row in rows:
+        for p in re.split(r'[,/]', row['country']):
+            p = p.strip()
+            if p:
+                counts[p] = counts.get(p, 0) + 1
+
+    groups = {}
+    for token in counts:
+        groups.setdefault(get_country_zh(token), []).append(token)
+    reps = [min(g, key=lambda k: (-counts[k], k)) for g in groups.values()]
+    return sorted(reps)
 
 LANG_MISSING_TOKENS = {"", "none", "null", "unknown", "no language"}
 
@@ -6741,7 +6768,7 @@ with st.container():
                     return c
 
                 country_filter = _render_filter_multiselect(
-                    t("filter_country"), "f_countries", "filter_country_multi", load_countries(), format_country,
+                    t("filter_country"), "f_countries", "filter_country_multi", load_country_options(), format_country,
                     sort_key=pinyin_sort_key if st.session_state.lang == 'zh' else None,
                 )
             with col_l:
