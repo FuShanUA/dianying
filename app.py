@@ -679,6 +679,7 @@ I18N = {
         "btn_all_add": "全部作为新片入库",
         "btn_all_link": "全部关联为多版本",
         "btn_all_skip": "全部跳过",
+        "btn_submit_decisions": "✅ 提交处理",
         "table_hdr_movie": "影片名",
         "table_hdr_orig_path": "原片存放路径",
         "table_hdr_curr_path": "当前扫描路径",
@@ -892,6 +893,7 @@ I18N = {
         "btn_all_add": "All Add",
         "btn_all_link": "All Link",
         "btn_all_skip": "All Skip",
+        "btn_submit_decisions": "✅ Apply Decisions",
         "table_hdr_movie": "Movie",
         "table_hdr_orig_path": "Original Path",
         "table_hdr_curr_path": "Current Path",
@@ -1454,6 +1456,53 @@ st.markdown(f"""
     .stApp button[data-testid="stBaseButton-secondaryFormSubmit"] * {{
         color: inherit !important;
     }}
+
+    /* Column-count stepper: square padding-free buttons keep the glyph inside the border */
+    div[data-testid="stColumn"]:has(> div[data-testid="stVerticalBlock"] > div.element-container .cols-stepper-marker) button[data-testid="stBaseButton-secondary"] {{
+        padding: 0 !important;
+        width: 100% !important;
+        min-width: 1.7rem !important;
+        height: 1.9rem !important;
+        min-height: 1.9rem !important;
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+        overflow: hidden !important;
+    }}
+    div[data-testid="stColumn"]:has(> div[data-testid="stVerticalBlock"] > div.element-container .cols-stepper-marker) button[data-testid="stBaseButton-secondary"] p {{
+        margin: 0 !important;
+        width: auto !important;
+        font-size: 1.05rem !important;
+        font-weight: 700 !important;
+        line-height: 1 !important;
+    }}
+
+    /* Bound multi-select chip height so the fixed filter bar cannot grow over the poster wall */
+    div[data-testid="stMultiSelect"] div[data-baseweb="select"] > div:first-child {{
+        max-height: 3.4rem !important;
+        overflow-y: auto !important;
+    }}
+
+    /* Selection chips follow the app accent instead of the default primary red */
+    div[data-testid="stMultiSelect"] [data-baseweb="tag"] {{
+        background-color: rgba(56, 189, 248, 0.14) !important;
+        border: 1px solid rgba(56, 189, 248, 0.35) !important;
+        color: {text_color} !important;
+    }}
+    div[data-testid="stMultiSelect"] [data-baseweb="tag"] * {{
+        color: inherit !important;
+    }}
+    div[data-testid="stMultiSelect"] [data-baseweb="tag"] svg {{
+        fill: currentColor !important;
+    }}
+
+    /* Baseweb ships light-theme placeholder/typing colors; keep them legible in dark mode */
+    div[data-testid="stMultiSelect"] input {{
+        color: {text_color} !important;
+    }}
+    div[data-testid="stMultiSelect"] div[data-baseweb="select"] > div > div > div {{
+        color: {sub_text_color} !important;
+    }}
     
     /* Hide the default dropdown arrow/chevron icon in the popover button */
     .stApp button[data-testid="stPopoverButton"] svg,
@@ -1468,6 +1517,35 @@ st.markdown(f"""
         background-color: {card_bg} !important;
         color: {text_color} !important;
         border: 1px solid {control_border} !important;
+    }}
+
+    /* Dialogs render outside .stApp, so the theme rules above never reach them.
+       Without this the panel stays white while the app is in dark mode. */
+    div[data-testid="stDialog"] div[role="dialog"] {{
+        background-color: {card_bg} !important;
+        color: {text_color} !important;
+    }}
+    div[data-testid="stDialog"] div[role="dialog"] [data-testid="stMarkdownContainer"],
+    div[data-testid="stDialog"] div[role="dialog"] [data-testid="stMarkdownContainer"] p,
+    div[data-testid="stDialog"] div[role="dialog"] h1,
+    div[data-testid="stDialog"] div[role="dialog"] h2,
+    div[data-testid="stDialog"] div[role="dialog"] h3,
+    div[data-testid="stDialog"] div[role="dialog"] h4 {{
+        color: {text_color} !important;
+    }}
+    div[data-testid="stDialog"] button[data-testid="stBaseButton-secondary"] {{
+        background-color: {card_bg} !important;
+        color: {text_color} !important;
+        border: 1px solid {control_border} !important;
+    }}
+    div[data-testid="stDialog"] button[data-testid="stBaseButton-secondary"]:hover {{
+        border-color: {card_hover_border} !important;
+        background-color: rgba(56, 189, 248, 0.08) !important;
+        color: #38BDF8 !important;
+    }}
+    div[data-testid="stDialog"] div[role="dialog"] button[aria-label="Close"] svg {{
+        fill: {text_color} !important;
+        color: {text_color} !important;
     }}
     div[data-baseweb="select"] > div {{
         background-color: {card_bg} !important;
@@ -1599,6 +1677,33 @@ st.markdown(f"""
         div[data-testid="stVerticalBlock"] div[data-testid="stVerticalBlock"]:has(div.sticky-header-marker) div[data-testid="stHorizontalBlock"] div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"]:has(div.header-label) {{
             min-width: 100% !important;
             flex: 1 1 100% !important;
+        }}
+
+        /* Keep the column stepper on one line: label, minus, value, plus */
+        /* Stack logo above the controls row: the old :first-of-type selector never
+           matched because the sticky marker div is the first div child. */
+        div[data-testid="stVerticalBlock"]:has(> div.element-container .sticky-header-marker) > div[data-testid="stLayoutWrapper"]:nth-child(2) > div[data-testid="stHorizontalBlock"] {{
+            flex-direction: column !important;
+            gap: 0.6rem !important;
+        }}
+        div[data-testid="stVerticalBlock"]:has(> div.element-container .sticky-header-marker) > div[data-testid="stLayoutWrapper"]:nth-child(2) > div[data-testid="stHorizontalBlock"] > div[data-testid="stColumn"] {{
+            min-width: 100% !important;
+            width: 100% !important;
+            flex: 1 1 100% !important;
+        }}
+        div.element-container:has(.cols-stepper-row) + div[data-testid="stLayoutWrapper"] div[data-testid="stHorizontalBlock"] {{
+            flex-wrap: nowrap !important;
+            align-items: center !important;
+            gap: 0.35rem !important;
+        }}
+        div[data-testid="stVerticalBlock"] div[data-testid="stVerticalBlock"]:has(div.sticky-header-marker) div[data-testid="stColumn"]:has(> div[data-testid="stVerticalBlock"] > div.element-container .cols-stepper-marker),
+        div[data-testid="stVerticalBlock"] div[data-testid="stVerticalBlock"]:has(div.sticky-header-marker) div[data-testid="stColumn"]:has(+ div[data-testid="stColumn"] > div[data-testid="stVerticalBlock"] > div.element-container .cols-stepper-marker) {{
+            min-width: 0 !important;
+            width: auto !important;
+            flex: 0 0 auto !important;
+        }}
+        div[data-testid="stVerticalBlock"] div[data-testid="stVerticalBlock"]:has(div.sticky-header-marker) div[data-testid="stColumn"]:has(> div[data-testid="stVerticalBlock"] > div.element-container .cols-stepper-marker) button[data-testid="stBaseButton-secondary"] {{
+            width: 2.2rem !important;
         }}
         
         /* Ensure logo container doesn't overflow */
@@ -1836,25 +1941,46 @@ def load_countries():
                 countries_set.add(p)
     return sorted(list(countries_set))
 
+LANG_MISSING_TOKENS = {"", "none", "null", "unknown", "no language"}
+
+def _lang_tokens(val):
+    """Lowercase comparable tokens of a stored language field."""
+    if not val:
+        return []
+    return [p.strip().lower() for p in re.split(r'[,/;]', val)
+            if p.strip() and p.strip().lower() not in LANG_MISSING_TOKENS]
+
+def _film_lang_tokens(row):
+    """The languages a film is in: original language, audio tracks only as fallback."""
+    tokens = _lang_tokens(row['original_language'])
+    if not tokens:
+        tokens = _lang_tokens(row['languages'])
+    return set(tokens)
+
 def load_languages():
+    """Offer languages films are actually in.
+
+    Audio tracks only supply options for rows whose original language is
+    unknown; otherwise a dubbed track would create an option no film matches.
+    """
     conn = get_db_connection()
     cur = conn.cursor()
-    cur.execute("SELECT DISTINCT original_language FROM movies WHERE original_language IS NOT NULL AND original_language != ''")
-    rows1 = cur.fetchall()
-    cur.execute("SELECT DISTINCT languages FROM movies WHERE languages IS NOT NULL AND languages != ''")
-    rows2 = cur.fetchall()
+    cur.execute("SELECT original_language, languages FROM movies")
+    rows = cur.fetchall()
     conn.close()
-    
-    langs_set = set()
-    for rows in [rows1, rows2]:
-        for row in rows:
-            import re
-            val = row[0] if row[0] else ""
-            parts = [c.strip() for c in re.split(r'[,/]', val) if c.strip()]
-            for p in parts:
-                if p:
-                    langs_set.add(p)
-    return sorted(list(langs_set))
+
+    display = {}
+    for row in rows:
+        parts = [p.strip() for p in re.split(r'[,/;]', row['original_language'] or '') if p.strip()]
+        parts = [p for p in parts if p.lower() not in LANG_MISSING_TOKENS]
+        if not parts:
+            parts = [p.strip() for p in re.split(r'[,/;]', row['languages'] or '') if p.strip()]
+            parts = [p for p in parts if p.lower() not in LANG_MISSING_TOKENS]
+        for p in parts:
+            key = p.lower()
+            if key not in display or (display[key].islower() and not p.islower()):
+                display[key] = p
+    return sorted(display.values())
 
 def load_years():
     conn = get_db_connection()
@@ -1866,11 +1992,31 @@ def load_years():
     years_list = [str(int(row['year'])) for row in rows]
     return sorted(years_list, key=lambda x: int(x), reverse=True)
 
+def _filter_values(val):
+    """Normalize a selection: single value, list, or the All sentinel."""
+    if val is None:
+        return []
+    items = val if isinstance(val, (list, tuple, set)) else [val]
+    return [v for v in items if v and v not in ("All", "全部")]
+
+def _language_equivalents(values):
+    """Every stored spelling that means the same language as the selection."""
+    eq = set()
+    for v in values:
+        canonical_zh = get_language_zh(v)
+        eq.add(v.strip().lower())
+        if canonical_zh:
+            eq.add(canonical_zh.strip().lower())
+            for en, zh in LANGUAGE_MAP_ZH.items():
+                if zh == canonical_zh:
+                    eq.add(en.strip().lower())
+    return eq
+
 def search_movies(query, genre_filter, status_filter, country_filter, year_filter, lang_filter, imdb_filter=None):
     conn = get_db_connection()
     cur = conn.cursor()
     
-    sql = "SELECT id, title, original_title, title_zh, year, watch_status, genres, imdb_rating, douban_rating, created_at FROM movies WHERE 1=1"
+    sql = "SELECT id, title, original_title, title_zh, year, watch_status, genres, imdb_rating, douban_rating, created_at, original_language, languages FROM movies WHERE 1=1"
     params = []
     
     if query:
@@ -1879,63 +2025,56 @@ def search_movies(query, genre_filter, status_filter, country_filter, year_filte
         query_param = f"%{query}%"
         params.extend([query_param, query_param, query_param])
         
-    if genre_filter and genre_filter not in ["All", "全部"]:
+    genre_values = _filter_values(genre_filter)
+    if genre_values:
         # Find equivalents (e.g. if '动作' selected, also search 'Action'; if 'Action' selected, also search '动作')
-        equivalents = {genre_filter}
-        # Chinese to English lookup
-        for en, zh in GENRE_MAP_ZH.items():
-            if zh == genre_filter:
-                equivalents.add(en)
-            elif en == genre_filter:
-                equivalents.add(zh)
+        equivalents = set(genre_values)
+        for sel in genre_values:
+            for en, zh in GENRE_MAP_ZH.items():
+                if zh == sel:
+                    equivalents.add(en)
+                elif en == sel:
+                    equivalents.add(zh)
         
-        # Build SQL OR clause for all equivalents
+        # Any selected genre may match (OR inside the field)
         genre_clauses = []
-        for eq in equivalents:
+        for eq in sorted(equivalents):
             genre_clauses.append("genres LIKE ?")
             params.append(f"%{eq}%")
         sql += " AND (" + " OR ".join(genre_clauses) + ")"
         
-    if status_filter != "All":
-        sql += " AND watch_status = ?"
-        params.append("Seen" if status_filter == "Seen" else "Unseen")
+    status_values = _filter_values(status_filter)
+    if status_values:
+        wanted_status = ["Seen" if s in ("Seen", "已看") else "Unseen" for s in status_values]
+        sql += " AND watch_status IN (" + ",".join("?" for _ in wanted_status) + ")"
+        params.extend(wanted_status)
         
-    if country_filter and country_filter not in ["All", "全部"]:
+    country_values = _filter_values(country_filter)
+    if country_values:
         # Find all equivalents (e.g. if '美国' selected, search 'USA', 'United States', etc.)
-        equivalents = {country_filter}
-        canonical_zh = get_country_zh(country_filter)
-        if canonical_zh:
-            equivalents.add(canonical_zh)
-            for en, zh in COUNTRY_MAP_ZH.items():
-                if zh == canonical_zh:
-                    equivalents.add(en)
+        equivalents = set(country_values)
+        for sel in country_values:
+            canonical_zh = get_country_zh(sel)
+            if canonical_zh:
+                equivalents.add(canonical_zh)
+                for en, zh in COUNTRY_MAP_ZH.items():
+                    if zh == canonical_zh:
+                        equivalents.add(en)
         
         country_clauses = []
-        for eq in equivalents:
+        for eq in sorted(equivalents):
             country_clauses.append("country LIKE ?")
             params.append(f"%{eq}%")
         sql += " AND (" + " OR ".join(country_clauses) + ")"
         
-    if year_filter and year_filter not in ["All", "全部"]:
-        sql += " AND year = ?"
-        params.append(int(year_filter))
+    year_values = _filter_values(year_filter)
+    if year_values:
+        sql += " AND year IN (" + ",".join("?" for _ in year_values) + ")"
+        params.extend(int(y) for y in year_values)
         
-    if lang_filter and lang_filter not in ["All", "全部"]:
-        # Find all equivalents (e.g. if '中文' selected, search 'zh', 'cn', 'Chinese', 'Mandarin', etc.)
-        equivalents = {lang_filter}
-        canonical_zh = get_language_zh(lang_filter)
-        if canonical_zh:
-            equivalents.add(canonical_zh)
-            for en, zh in LANGUAGE_MAP_ZH.items():
-                if zh == canonical_zh:
-                    equivalents.add(en)
-        
-        lang_clauses = []
-        for eq in equivalents:
-            lang_clauses.append("original_language LIKE ?")
-            lang_clauses.append("languages LIKE ?")
-            params.extend([f"%{eq}%", f"%{eq}%"])
-        sql += " AND (" + " OR ".join(lang_clauses) + ")"
+    # Language is matched after the query: a film qualifies by its original
+    # language, not by a dubbed audio track listed in `languages`.
+    lang_equivalents = _language_equivalents(_filter_values(lang_filter))
         
     if imdb_filter is not None:
         min_val, max_val = imdb_filter
@@ -1955,6 +2094,9 @@ def search_movies(query, genre_filter, status_filter, country_filter, year_filte
     cur.execute(sql, params)
     rows = cur.fetchall()
     conn.close()
+    
+    if lang_equivalents:
+        rows = [r for r in rows if _film_lang_tokens(r) & lang_equivalents]
     
     if not query:
         return rows
@@ -1986,6 +2128,104 @@ def search_movies(query, genre_filter, status_filter, country_filter, year_filte
     
     scored.sort(key=lambda x: x[0])
     return [r for _, r in scored]
+
+# Canonical filter values live outside widget keys. A run truncated by
+# st.rerun() never renders the widgets below the cut, and Streamlit then drops
+# their state as stale; seeding from these values keeps the selection intact.
+FILTER_SPECS = [
+    ("f_search", "filter_search_input", ""),
+    ("f_years", "filter_year_multi", []),
+    ("f_genres", "filter_genre_multi", []),
+    ("f_countries", "filter_country_multi", []),
+    ("f_langs", "filter_lang_multi", []),
+    ("f_statuses", "filter_status_multi", []),
+    ("f_sort", "filter_sort_sel", "Added"),
+]
+
+def _filter_widget_key(stem):
+    return stem if stem == "filter_search_input" else f"{stem}_{st.session_state.lang}"
+
+def init_filter_state():
+    for canonical_key, _stem, default in FILTER_SPECS:
+        if canonical_key not in st.session_state:
+            st.session_state[canonical_key] = list(default) if isinstance(default, list) else default
+    if "f_imdb" not in st.session_state:
+        st.session_state.f_imdb = (0.0, 10.0)
+    if "f_sort_dir" not in st.session_state:
+        st.session_state.f_sort_dir = "desc"
+
+def _reconcile_selection(values, options, format_func):
+    """Keep a selection valid when the option list is rebuilt (e.g. UI language switch)."""
+    if not values:
+        return []
+    by_label = {}
+    for opt in options:
+        by_label.setdefault(format_func(opt), opt)
+    out = []
+    for val in values:
+        if val in options:
+            if val not in out:
+                out.append(val)
+            continue
+        try:
+            mapped = by_label.get(format_func(val))
+        except Exception:
+            mapped = None
+        if mapped is not None and mapped not in out:
+            out.append(mapped)
+    return out
+
+def _seed_filter_widget(canonical_key, widget_key, options=None, format_func=None):
+    value = st.session_state.get(canonical_key)
+    if options is not None:
+        value = _reconcile_selection(value, options, format_func or str)
+        st.session_state[canonical_key] = value
+    if widget_key not in st.session_state:
+        st.session_state[widget_key] = value
+    return value
+
+def _sync_filter_widget(canonical_key, widget_key):
+    st.session_state[canonical_key] = st.session_state[widget_key]
+
+def _render_filter_multiselect(label, canonical_key, stem, raw_options, format_func, sort_key=None):
+    """Multi-select filter over deduplicated options; empty selection means All."""
+    by_label = {}
+    for opt in raw_options:
+        by_label.setdefault(format_func(opt), opt)
+    labels = list(by_label.keys())
+    if sort_key is not None:
+        labels.sort(key=sort_key)
+    options = [by_label[l] for l in labels]
+    widget_key = _filter_widget_key(stem)
+    _seed_filter_widget(canonical_key, widget_key, options=options, format_func=format_func)
+    return st.multiselect(
+        label,
+        options,
+        default=None,
+        format_func=format_func,
+        key=widget_key,
+        placeholder=t("status_all"),
+        on_change=_sync_filter_widget,
+        args=(canonical_key, widget_key),
+    )
+
+def reset_filters_cb():
+    for canonical_key, stem, default in FILTER_SPECS:
+        st.session_state[canonical_key] = list(default) if isinstance(default, list) else default
+        for lang in ("zh", "en"):
+            wk = stem if stem == "filter_search_input" else f"{stem}_{lang}"
+            st.session_state.pop(wk, None)
+    st.session_state.f_imdb = (0.0, 10.0)
+    st.session_state.f_sort_dir = "desc"
+    for lang in ("zh", "en"):
+        st.session_state.pop(f"filter_imdb_slider_{lang}", None)
+        st.session_state.pop(f"filter_sort_dir_{lang}", None)
+        st.session_state.pop(f"filter_sort_prev_dim_{lang}", None)
+    st.session_state.missing_filter_fields = ()
+    st.session_state.missing_filter_mode = "any"
+    for k in list(st.session_state.keys()):
+        if k.startswith("missing_field_multiselect") or k.startswith("missing_mode_radio"):
+            del st.session_state[k]
 
 def get_movie_details(movie_id):
     conn = get_db_connection()
@@ -5976,23 +6216,17 @@ if 'poster_cols_per_row' not in st.session_state:
 
 lang_suffix = f"_{st.session_state.lang}"
 
-# Explicit state init (done early so we can query database early)
-for k in ["filter_search_input", f"filter_genre_sel{lang_suffix}", f"filter_status_sel{lang_suffix}", f"filter_country_sel{lang_suffix}", f"filter_lang_sel{lang_suffix}", f"filter_year_sel{lang_suffix}", f"filter_sort_sel{lang_suffix}"]:
-    if k not in st.session_state:
-        st.session_state[k] = "" if k == "filter_search_input" else "All" if "sort" not in k else "Added"
-        
-imdb_key = f"filter_imdb_slider{lang_suffix}"
-if imdb_key not in st.session_state:
-    st.session_state[imdb_key] = (0.0, 10.0)
+# Canonical filter state is initialized early so the count query can run first.
+init_filter_state()
 
 # Early query execution to get the count of filtered movies
-q_val = st.session_state.get("filter_search_input", "")
-y_val = st.session_state.get(f"filter_year_sel{lang_suffix}", "All")
-g_val = st.session_state.get(f"filter_genre_sel{lang_suffix}", "All")
-c_val = st.session_state.get(f"filter_country_sel{lang_suffix}", "All")
-l_val = st.session_state.get(f"filter_lang_sel{lang_suffix}", "All")
-s_val = st.session_state.get(f"filter_status_sel{lang_suffix}", "All")
-i_val = st.session_state.get(f"filter_imdb_slider{lang_suffix}", (0.0, 10.0))
+q_val = st.session_state.f_search
+y_val = st.session_state.f_years
+g_val = st.session_state.f_genres
+c_val = st.session_state.f_countries
+l_val = st.session_state.f_langs
+s_val = st.session_state.f_statuses
+i_val = st.session_state.f_imdb
 
 movies_list_raw = search_movies(q_val, g_val, s_val, c_val, y_val, l_val, i_val)
 
@@ -6101,33 +6335,44 @@ with st.container():
             col_p_sld, col_i_sld = st.columns([1.0, 1.5], vertical_alignment="center")
             
             with col_p_sld:
-                c_lbl, c_minus, c_val, c_plus = st.columns([1.0, 0.45, 0.4, 0.45], vertical_alignment="center")
+                st.markdown("<div class='cols-stepper-row'></div>", unsafe_allow_html=True)
+                c_lbl, c_minus, c_val, c_plus = st.columns([1.0, 0.5, 0.4, 0.5], vertical_alignment="center")
                 with c_lbl:
                     st.markdown(f"<div class='header-label'>{t('columns_slider_label')}</div>", unsafe_allow_html=True)
+
+                # Callbacks keep the run intact: an explicit st.rerun() here would
+                # end the script before the filter widgets render and drop their state.
+                def step_cols_cb(delta):
+                    st.session_state.poster_cols_per_row = max(2, min(8, st.session_state.poster_cols_per_row + delta))
+
+                step_help_dec = "每行少一列" if st.session_state.lang == 'zh' else "Fewer posters per row"
+                step_help_inc = "每行多一列" if st.session_state.lang == 'zh' else "More posters per row"
                 with c_minus:
-                    if st.button("➖", key="dec_cols_btn", use_container_width=True):
-                        st.session_state.poster_cols_per_row = max(2, st.session_state.poster_cols_per_row - 1)
-                        st.rerun()
+                    st.markdown("<div class='cols-stepper-marker'></div>", unsafe_allow_html=True)
+                    st.button("−", key="dec_cols_btn", use_container_width=True, on_click=step_cols_cb, args=(-1,), help=step_help_dec)
                 with c_val:
                     st.markdown(f"<div style='text-align:center; font-weight: 700; font-size:0.95rem; color:{text_color}; padding-top: 0.15rem;'>{st.session_state.poster_cols_per_row}</div>", unsafe_allow_html=True)
                 with c_plus:
-                    if st.button("➕", key="inc_cols_btn", use_container_width=True):
-                        st.session_state.poster_cols_per_row = min(8, st.session_state.poster_cols_per_row + 1)
-                        st.rerun()
+                    st.markdown("<div class='cols-stepper-marker'></div>", unsafe_allow_html=True)
+                    st.button("+", key="inc_cols_btn", use_container_width=True, on_click=step_cols_cb, args=(1,), help=step_help_inc)
                     
             with col_i_sld:
                 c_imdb_lbl, c_imdb_sld = st.columns([1.3, 2.2], vertical_alignment="center")
                 with c_imdb_lbl:
                     st.markdown(f"<div class='header-label'>{t('filter_imdb')}</div>", unsafe_allow_html=True)
                 with c_imdb_sld:
+                    imdb_wkey = f"filter_imdb_slider{lang_suffix}"
+                    _seed_filter_widget("f_imdb", imdb_wkey)
                     imdb_filter = st.slider(
                         t("filter_imdb"),
                         min_value=0.0,
                         max_value=10.0,
-                        value=(0.0, 10.0),
+                        value=None,
                         step=0.1,
-                        key=f"filter_imdb_slider{lang_suffix}",
-                        label_visibility="collapsed"
+                        key=imdb_wkey,
+                        label_visibility="collapsed",
+                        on_change=_sync_filter_widget,
+                        args=("f_imdb", imdb_wkey),
                     )
                 
         if not is_cloud:
@@ -6135,22 +6380,19 @@ with st.container():
                 render_settings_popover(total_count, seen_count, text_color, sub_text_color, covers_dir)
                 
             with col_add:
-                if st.button("➕ " + t("add_entry_title"), use_container_width=True):
+                def open_add_dialog_cb():
                     st.session_state.edit_target_movie = None
                     st.session_state.add_method = None
-                    if 'scan_stats' in st.session_state:
-                        del st.session_state.scan_stats
-                    if 'scan_logs' in st.session_state:
-                        del st.session_state.scan_logs
-                    if 'import_stats' in st.session_state:
-                        del st.session_state.import_stats
-                    if 'import_logs' in st.session_state:
-                        del st.session_state.import_logs
+                    for k in ("scan_stats", "scan_logs", "import_stats", "import_logs"):
+                        st.session_state.pop(k, None)
                     st.session_state.show_movie_edit_dialog = True
-                    st.rerun()
+
+                st.button("➕ " + t("add_entry_title"), use_container_width=True, on_click=open_add_dialog_cb)
             with col_batch:
-                if st.button(t("batch_meta_title"), use_container_width=True):
+                def open_batch_dialog_cb():
                     st.session_state.show_batch_dialog = True
+
+                st.button(t("batch_meta_title"), use_container_width=True, on_click=open_batch_dialog_cb)
     
     # (Explicit state init was moved to the top of the file to execute queries early)
 
@@ -6242,46 +6484,60 @@ with st.container():
 
         st.markdown("---")
         
-        with st.container(height=450, border=True):
+        # Theme-aware palette: the previous hard-coded dark-theme colors were
+        # unreadable on the light background.
+        dark = st.session_state.theme == 'dark'
+        chip_styles = {
+            "warn": ("rgba(234,179,8,0.16)" if dark else "rgba(202,138,4,0.12)", "#facc15" if dark else "#854d0e"),
+            "info": ("rgba(56,189,248,0.16)" if dark else "rgba(2,132,199,0.10)", "#38bdf8" if dark else "#0369a1"),
+            "danger": ("rgba(239,68,68,0.16)" if dark else "rgba(220,38,38,0.10)", "#f87171" if dark else "#b91c1c"),
+        }
+        path_bg = "rgba(255,255,255,0.04)" if dark else "rgba(15,23,42,0.03)"
+        path_new_fg = "#38bdf8" if dark else "#0369a1"
+        scen_labels = {
+            "i": ("提示: 修改Win路径", "Prompt: Update Windows Path", "warn"),
+            "ii": ("提示: 增加挂载路径", "Prompt: Add Mount Path", "info"),
+            "iii": ("提示: 填充Win路径", "Prompt: Fill Windows Path", "warn"),
+            "iv": ("提示: 更新OS路径", "Prompt: Update OS Path", "warn"),
+        }
+        path_cell_css = (
+            f"word-break:break-all;font-size:0.78rem;line-height:1.35;"
+            f"min-height:2.4rem;display:flex;align-items:center;"
+            f"padding:0.35rem 0.5rem;border-radius:0.25rem;font-family:monospace;"
+            f"background:{path_bg};border:1px solid {control_border};"
+        )
+
+        # Fit short lists exactly; only long lists get an inner scroll box.
+        table_height = "content" if len(approvals) <= 6 else 480
+        with st.container(height=table_height, border=True):
             # Table Header
             col_h1, col_h2, col_h3, col_h4 = st.columns([1.8, 3.3, 3.3, 1.6], vertical_alignment="center")
-            with col_h1:
-                st.markdown(f"**{t('table_hdr_movie')}**")
-            with col_h2:
-                st.markdown(f"**{t('table_hdr_orig_path')}**")
-            with col_h3:
-                st.markdown(f"**{t('table_hdr_curr_path')}**")
-            with col_h4:
-                st.markdown(f"**{t('table_hdr_action')}**")
-            st.markdown("<hr style='margin:0.2rem 0 0.5rem 0;'>", unsafe_allow_html=True)
+            for col_h, hdr in ((col_h1, t('table_hdr_movie')), (col_h2, t('table_hdr_orig_path')),
+                               (col_h3, t('table_hdr_curr_path')), (col_h4, t('table_hdr_action'))):
+                with col_h:
+                    st.markdown(f"<div style='font-size:0.8rem;font-weight:700;color:{sub_text_color};'>{hdr}</div>", unsafe_allow_html=True)
+            st.markdown(f"<hr style='margin:0.2rem 0 0.5rem 0;border:none;border-top:1px solid {card_border};'>", unsafe_allow_html=True)
         
             # Table Rows
             for idx, item in enumerate(approvals):
                 col_r1, col_r2, col_r3, col_r4 = st.columns([1.8, 3.3, 3.3, 1.6], vertical_alignment="center")
                 with col_r1:
                     db_movie_title = item['db_movie']['title_zh'] if st.session_state.lang == 'zh' and item['db_movie'].get('title_zh') else item['db_movie']['title']
-                    st.markdown(f"**{db_movie_title}** ({item['db_movie']['year'] or t('unknown_val')})")
+                    st.markdown(f"<div style='font-weight:700;color:{text_color};line-height:1.3;'>{db_movie_title} <span style='font-weight:500;color:{sub_text_color};'>({item['db_movie']['year'] or t('unknown_val')})</span></div>", unsafe_allow_html=True)
                     scen = item.get("scenario")
-                    if scen == "i":
-                        prompt_label = "提示: 修改Win路径" if st.session_state.lang == 'zh' else "Prompt: Update Windows Path"
-                        st.markdown(f"<span style='font-size:0.72rem;background:rgba(234,179,8,0.12);color:#facc15;padding:0.1rem 0.35rem;border-radius:0.25rem;'>{prompt_label}</span>", unsafe_allow_html=True)
-                    elif scen == "ii":
-                        prompt_label = "提示: 增加挂载路径" if st.session_state.lang == 'zh' else "Prompt: Add Mount Path"
-                        st.markdown(f"<span style='font-size:0.72rem;background:rgba(56,189,248,0.12);color:#38bdf8;padding:0.1rem 0.35rem;border-radius:0.25rem;'>{prompt_label}</span>", unsafe_allow_html=True)
-                    elif scen == "iii":
-                        prompt_label = "提示: 填充Win路径" if st.session_state.lang == 'zh' else "Prompt: Fill Windows Path"
-                        st.markdown(f"<span style='font-size:0.72rem;background:rgba(234,179,8,0.12);color:#facc15;padding:0.1rem 0.35rem;border-radius:0.25rem;'>{prompt_label}</span>", unsafe_allow_html=True)
-                    elif scen == "iv":
-                        prompt_label = "提示: 更新OS路径" if st.session_state.lang == 'zh' else "Prompt: Update OS Path"
-                        st.markdown(f"<span style='font-size:0.72rem;background:rgba(234,179,8,0.12);color:#facc15;padding:0.1rem 0.35rem;border-radius:0.25rem;'>{prompt_label}</span>", unsafe_allow_html=True)
+                    if scen in scen_labels:
+                        zh_label, en_label, kind = scen_labels[scen]
+                        prompt_label = zh_label if st.session_state.lang == 'zh' else en_label
                     elif item.get("old_file_exists", True):
-                        st.markdown(f"<span style='font-size:0.72rem;background:rgba(239,68,68,0.12);color:#f87171;padding:0.1rem 0.35rem;border-radius:0.25rem;'>{t('status_duplicate')}</span>", unsafe_allow_html=True)
+                        prompt_label, kind = t('status_duplicate'), "danger"
                     else:
-                        st.markdown(f"<span style='font-size:0.72rem;background:rgba(234,179,8,0.12);color:#facc15;padding:0.1rem 0.35rem;border-radius:0.25rem;'>{t('status_moved')}</span>", unsafe_allow_html=True)
+                        prompt_label, kind = t('status_moved'), "warn"
+                    chip_bg, chip_fg = chip_styles[kind]
+                    st.markdown(f"<span style='display:inline-block;margin-top:0.25rem;font-size:0.72rem;background:{chip_bg};color:{chip_fg};padding:0.1rem 0.35rem;border-radius:0.25rem;'>{prompt_label}</span>", unsafe_allow_html=True)
                 with col_r2:
-                    st.markdown(f"<div style='word-break:break-all;font-size:0.75rem;color:#94a3b8;background:rgba(255,255,255,0.03);padding:0.35rem 0.5rem;border-radius:0.25rem;font-family:monospace;border:1px solid rgba(255,255,255,0.05);'>{item['db_movie']['physical_path']}</div>", unsafe_allow_html=True)
+                    st.markdown(f"<div style='{path_cell_css}color:{sub_text_color};'>{item['db_movie']['physical_path'] or '—'}</div>", unsafe_allow_html=True)
                 with col_r3:
-                    st.markdown(f"<div style='word-break:break-all;font-size:0.75rem;color:#38bdf8;background:rgba(56,189,248,0.03);padding:0.35rem 0.5rem;border-radius:0.25rem;font-family:monospace;border:1px solid rgba(56,189,248,0.08);'>{item['filepath']}</div>", unsafe_allow_html=True)
+                    st.markdown(f"<div style='{path_cell_css}color:{path_new_fg};'>{item['filepath']}</div>", unsafe_allow_html=True)
                 with col_r4:
                     options = {
                         "update": t("action_update"),
@@ -6299,7 +6555,7 @@ with st.container():
                         label_visibility="collapsed"
                     )
                     decisions[idx] = decision_val
-                st.markdown("<div style='border-bottom:1px solid rgba(255,255,255,0.06);margin:0.3rem 0;'></div>", unsafe_allow_html=True)
+                st.markdown(f"<div style='border-bottom:1px solid {card_border};margin:0.35rem 0;'></div>", unsafe_allow_html=True)
             
         # Bottom Actions
         st.markdown("<br>", unsafe_allow_html=True)
@@ -6444,129 +6700,69 @@ with st.container():
                     del st.session_state.checked_suggested_mappings
                 st.rerun()
 
-    if not st.session_state.get('show_movie_edit_dialog', False) and st.session_state.get('edit_came_from_duplicate', False):
-        st.session_state.show_duplicate_dialog = True
-        st.session_state.edit_came_from_duplicate = False
-        st.rerun()
-
-    if st.session_state.get('show_batch_dialog', False):
-        batch_metadata_dialog(covers_dir)
-    elif st.session_state.get('show_match_dialog', False):
-        _match_movie = get_movie_details(st.session_state.selected_movie_id)
-        if _match_movie:
-            movie_match_dialog(_match_movie)
-        else:
-            st.session_state.show_match_dialog = False
-    elif st.session_state.get('show_movie_edit_dialog', False):
-        movie_edit_dialog(st.session_state.get('edit_target_movie', None))
-    elif st.session_state.get('show_duplicate_dialog', False):
-        duplicate_check_dialog()
-    elif st.session_state.get('pending_scan_approvals'):
-        render_scan_approvals_dialog()
-
     # 1. Main Search and Filters Bar
     col_left_filter, col_right_sort = st.columns([8.4, 1.2], vertical_alignment="bottom")
 
     with col_left_filter:
         with st.container(border=True):
-            col_q, col_reset_btn, col_y, col_g, col_c, col_l, col_s, col_count = st.columns([1.8, 0.28, 1.1, 1.1, 1.1, 1.1, 1.1, 1.1])
+            col_q, col_reset_btn, col_y, col_g, col_c, col_l, col_s, col_count = st.columns([1.7, 0.3, 1.15, 1.15, 1.15, 1.15, 1.0, 0.9])
             with col_q:
-                search_query = st.text_input(" ", placeholder=t("search_placeholder"), key="filter_search_input", label_visibility="hidden")
+                _seed_filter_widget("f_search", "filter_search_input")
+                search_query = st.text_input(
+                    " ", placeholder=t("search_placeholder"), key="filter_search_input",
+                    label_visibility="hidden", on_change=_sync_filter_widget,
+                    args=("f_search", "filter_search_input"),
+                )
             with col_reset_btn:
                 reset_help = "重置筛选" if st.session_state.lang == 'zh' else "Reset Filters"
                 st.markdown("<div style='height:1.6rem'></div>", unsafe_allow_html=True)
-                if st.button("↺", help=reset_help, key=f"reset_filters_btn{lang_suffix}", use_container_width=True):
-                    for k in ["filter_search_input", f"filter_year_sel{lang_suffix}", f"filter_genre_sel{lang_suffix}", f"filter_country_sel{lang_suffix}", f"filter_lang_sel{lang_suffix}", f"filter_status_sel{lang_suffix}", f"filter_sort_sel{lang_suffix}", f"filter_sort_dir{lang_suffix}", f"filter_sort_prev_dim{lang_suffix}", f"filter_imdb_slider{lang_suffix}"]:
-                        if k in st.session_state:
-                            del st.session_state[k]
-                    st.session_state.missing_filter_fields = ()
-                    st.session_state.missing_filter_mode = "any"
-                    for k in list(st.session_state.keys()):
-                        if k.startswith("missing_field_multiselect") or k.startswith("missing_mode_radio"):
-                            del st.session_state[k]
-                    st.rerun()
+                st.button("↺", help=reset_help, key=f"reset_filters_btn{lang_suffix}", use_container_width=True, on_click=reset_filters_cb)
             with col_y:
-                year_list = ["All"] + load_years()
-                def format_year(y):
-                    return t("status_all") if y == "All" else y
-                year_filter = st.selectbox(t("filter_year"), year_list, format_func=format_year, key=f"filter_year_sel{lang_suffix}")
+                year_filter = _render_filter_multiselect(t("filter_year"), "f_years", "filter_year_multi", load_years(), str)
             with col_g:
-                raw_genres = load_genres()
-                # Deduplicate genres via format_genre representation
                 def format_genre(g):
-                    if g == "All": return t("status_all")
                     if st.session_state.lang == 'zh':
                         return GENRE_MAP_ZH.get(g, g)
                     return g
-                
-                # Deduplicate and sort
-                genre_map_temp = {}
-                for g in raw_genres:
-                    fmt = format_genre(g)
-                    if fmt not in genre_map_temp:
-                        genre_map_temp[fmt] = g
-                
-                if st.session_state.lang == 'zh':
-                    def genre_sort_key(s):
-                        if s == "成人":
-                            return ['z' * 20]
-                        return pinyin_sort_key(s)
-                    sorted_formatted_genres = sorted(list(genre_map_temp.keys()), key=genre_sort_key)
-                else:
-                    sorted_formatted_genres = sorted(list(genre_map_temp.keys()))
-                sorted_genres = ["All"] + [genre_map_temp[f] for f in sorted_formatted_genres]
-                genre_filter = st.selectbox(t("filter_genre"), sorted_genres, format_func=format_genre, key=f"filter_genre_sel{lang_suffix}")
+
+                def genre_sort_key(s):
+                    if s == "成人":
+                        return ['z' * 20]
+                    return pinyin_sort_key(s)
+
+                genre_filter = _render_filter_multiselect(
+                    t("filter_genre"), "f_genres", "filter_genre_multi", load_genres(), format_genre,
+                    sort_key=genre_sort_key if st.session_state.lang == 'zh' else None,
+                )
             with col_c:
-                raw_countries = load_countries()
                 def format_country(c):
-                    if c == "All": return t("status_all")
                     if st.session_state.lang == 'zh':
                         return get_country_zh(c)
                     return c
-                
-                # Deduplicate and sort
-                country_map_temp = {}
-                for c in raw_countries:
-                    fmt = format_country(c)
-                    if fmt not in country_map_temp:
-                        country_map_temp[fmt] = c
-                        
-                if st.session_state.lang == 'zh':
-                    sorted_formatted_countries = sorted(list(country_map_temp.keys()), key=pinyin_sort_key)
-                else:
-                    sorted_formatted_countries = sorted(list(country_map_temp.keys()))
-                sorted_countries = ["All"] + [country_map_temp[f] for f in sorted_formatted_countries]
-                country_filter = st.selectbox(t("filter_country"), sorted_countries, format_func=format_country, key=f"filter_country_sel{lang_suffix}")
+
+                country_filter = _render_filter_multiselect(
+                    t("filter_country"), "f_countries", "filter_country_multi", load_countries(), format_country,
+                    sort_key=pinyin_sort_key if st.session_state.lang == 'zh' else None,
+                )
             with col_l:
-                raw_langs = load_languages()
                 def format_lang(l):
-                    if l == "All": return t("status_all")
                     if st.session_state.lang == 'zh':
                         return get_language_zh(l)
                     return l
-                
-                # Deduplicate and sort
-                lang_map_temp = {}
-                for l in raw_langs:
-                    fmt = format_lang(l)
-                    if fmt not in lang_map_temp:
-                        lang_map_temp[fmt] = l
-                        
-                if st.session_state.lang == 'zh':
-                    sorted_formatted_langs = sorted(list(lang_map_temp.keys()), key=pinyin_sort_key)
-                else:
-                    sorted_formatted_langs = sorted(list(lang_map_temp.keys()))
-                sorted_langs = ["All"] + [lang_map_temp[f] for f in sorted_formatted_langs]
-                lang_filter = st.selectbox(t("filter_language") if "filter_language" in I18N[st.session_state.lang] else "🗣️ Language", sorted_langs, format_func=format_lang, key=f"filter_lang_sel{lang_suffix}")
+
+                lang_filter = _render_filter_multiselect(
+                    t("filter_language"), "f_langs", "filter_lang_multi", load_languages(), format_lang,
+                    sort_key=pinyin_sort_key if st.session_state.lang == 'zh' else None,
+                )
             with col_s:
-                status_filter_options = ["All", "Seen", "Unseen"]
                 def format_status(s):
-                    if s == "All": return t("status_all")
                     if s == "Seen": return t("status_seen")
                     if s == "Unseen": return t("status_unseen")
                     return s
-                status_selected = st.selectbox(t("filter_status"), status_filter_options, format_func=format_status, key=f"filter_status_sel{lang_suffix}")
-                status_filter = status_selected
+
+                status_filter = _render_filter_multiselect(
+                    t("filter_status"), "f_statuses", "filter_status_multi", ["Seen", "Unseen"], format_status,
+                )
                 
             with col_count:
                 count_lbl = "🎬 " + ("结果" if st.session_state.lang == 'zh' else "Results")
@@ -6588,36 +6784,62 @@ with st.container():
                 
             col_sort_dim, col_sort_dir = st.columns([2.8, 1.2], vertical_alignment="bottom")
             with col_sort_dim:
-                sort_selected = st.selectbox(t("sort_label"), sort_options, format_func=format_sort, key=f"filter_sort_sel{lang_suffix}")
+                sort_wkey = _filter_widget_key("filter_sort_sel")
+                _seed_filter_widget("f_sort", sort_wkey, options=sort_options, format_func=format_sort)
+                sort_selected = st.selectbox(
+                    t("sort_label"), sort_options, format_func=format_sort, key=sort_wkey,
+                    on_change=_sync_filter_widget, args=("f_sort", sort_wkey),
+                )
                 
             # Manage direction state
-            dir_key = f"filter_sort_dir{lang_suffix}"
             prev_dim_key = f"filter_sort_prev_dim{lang_suffix}"
             
             def get_default_dir(dim):
                 return "asc" if dim == "Alpha" else "desc"
                 
             if prev_dim_key not in st.session_state or st.session_state[prev_dim_key] != sort_selected:
-                st.session_state[dir_key] = get_default_dir(sort_selected)
+                st.session_state.f_sort_dir = get_default_dir(sort_selected)
                 st.session_state[prev_dim_key] = sort_selected
                 
-            current_dir = st.session_state.get(dir_key, "desc")
+            current_dir = st.session_state.f_sort_dir
+
+            def toggle_sort_dir_cb():
+                st.session_state.f_sort_dir = "asc" if st.session_state.f_sort_dir == "desc" else "desc"
             
             with col_sort_dir:
                 dir_icon = "⬇️" if current_dir == "desc" else "⬆️"
                 dir_help = "倒序 (Desc)" if current_dir == "desc" else "正序 (Asc)"
-                if st.button(dir_icon, help=dir_help, key=f"sort_dir_btn{lang_suffix}", use_container_width=True):
-                    st.session_state[dir_key] = "asc" if current_dir == "desc" else "desc"
-                    st.rerun()
+                st.button(dir_icon, help=dir_help, key=f"sort_dir_btn{lang_suffix}", use_container_width=True, on_click=toggle_sort_dir_cb)
 
     # (reset button is rendered inside col_left_filter next to search box)
 
 # Add a spacer to prevent content from sliding under the fixed header
 st.markdown('<div class="sticky-spacer" style="height: 155px;"></div>', unsafe_allow_html=True)
 
+# The fixed bar grows when multi-select chips wrap; keep the spacer in step with
+# its real height so the poster wall never slides underneath it.
+st.components.v1.html("""
+<script>
+    const parentDoc = window.parent.document;
+    function syncHeaderSpacer() {
+        const marker = parentDoc.querySelector('.sticky-header-marker');
+        const spacer = parentDoc.querySelector('.sticky-spacer');
+        if (!marker || !spacer) { setTimeout(syncHeaderSpacer, 150); return; }
+        const header = marker.closest('div[data-testid="stVerticalBlock"]');
+        if (!header) { setTimeout(syncHeaderSpacer, 150); return; }
+        const apply = () => { spacer.style.height = header.getBoundingClientRect().height + 'px'; };
+        apply();
+        if (window.__headerSpacerRO) window.__headerSpacerRO.disconnect();
+        window.__headerSpacerRO = new ResizeObserver(apply);
+        window.__headerSpacerRO.observe(header);
+    }
+    syncHeaderSpacer();
+</script>
+""", height=0, width=0)
+
 # Query execution
 # (movies_list_raw was already queried early at the top of the file to show the count inside the filters panel)
-imdb_filter = st.session_state.get(f"filter_imdb_slider{lang_suffix}", (0.0, 10.0))
+imdb_filter = st.session_state.f_imdb
 
 # Custom sort based on user selection and cover availability tier
 # Custom sort based on user selection and cover availability tier
@@ -6645,9 +6867,7 @@ def get_movie_sort_key(m, query=""):
         tier = 3
         
     # Get current direction from session state
-    lang_suffix = f"_{st.session_state.lang}"
-    dir_key = f"filter_sort_dir{lang_suffix}"
-    is_desc = (st.session_state.get(dir_key, "desc") == "desc")
+    is_desc = (st.session_state.f_sort_dir == "desc")
     
     # 1. Year
     if sort_selected == "Year":
@@ -6680,8 +6900,19 @@ def get_movie_sort_key(m, query=""):
     return (tier, -year, -m_id)
 
 lang_suffix = f"_{st.session_state.lang}"
-current_dir = st.session_state.get(f"filter_sort_dir{lang_suffix}", "desc")
-filter_key = f"{search_query}_{genre_filter}_{status_filter}_{country_filter}_{year_filter}_{sort_selected}_{current_dir}_{lang_filter}_{imdb_filter[0]}_{imdb_filter[1]}"
+current_dir = st.session_state.f_sort_dir
+filter_key = "|".join([
+    str(search_query),
+    ",".join(map(str, genre_filter)),
+    ",".join(map(str, status_filter)),
+    ",".join(map(str, country_filter)),
+    ",".join(map(str, year_filter)),
+    str(sort_selected),
+    current_dir,
+    ",".join(map(str, lang_filter)),
+    str(imdb_filter[0]),
+    str(imdb_filter[1]),
+])
 
 if st.session_state.get('last_filter_key') != filter_key or st.session_state.get('last_total_movies') != len(movies_list_raw):
     st.session_state.last_filter_key = filter_key
@@ -7365,5 +7596,27 @@ with col_details:
                         if st.button(t("cancel_btn"), use_container_width=True):
                             del st.session_state['delete_confirm']
                             st.rerun()
-                    
+
+# Dialogs render last: they are modal overlays, and keeping them after every
+# main-page widget means a st.rerun() inside a dialog cannot drop widget state
+# that was already rendered above it.
+if not st.session_state.get('show_movie_edit_dialog', False) and st.session_state.get('edit_came_from_duplicate', False):
+    st.session_state.show_duplicate_dialog = True
+    st.session_state.edit_came_from_duplicate = False
+    st.rerun()
+
+if st.session_state.get('show_batch_dialog', False):
+    batch_metadata_dialog(covers_dir)
+elif st.session_state.get('show_match_dialog', False):
+    _match_movie = get_movie_details(st.session_state.selected_movie_id)
+    if _match_movie:
+        movie_match_dialog(_match_movie)
+    else:
+        st.session_state.show_match_dialog = False
+elif st.session_state.get('show_movie_edit_dialog', False):
+    movie_edit_dialog(st.session_state.get('edit_target_movie', None))
+elif st.session_state.get('show_duplicate_dialog', False):
+    duplicate_check_dialog()
+elif st.session_state.get('pending_scan_approvals'):
+    render_scan_approvals_dialog()
 
