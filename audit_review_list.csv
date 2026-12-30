@@ -1,150 +1,388 @@
-﻿id,中文名,英文名,年份,当前TMDB条目,疑点
-533,梅格雷的陷阱,Maigret Sets a Trap,2016,Maigret Sets a Trap,"imdb-conflict,year-mismatch,language-country-mismatch"
-687,新安妮日记,The Diary of Anne Frank,2009,The Diary of Anne Frank,"imdb-conflict,year-mismatch,language-country-mismatch"
-2102,黑手党只在夏天杀人,La mafia uccide solo d'estate,2016,The Mafia Kills Only in Summer,"imdb-conflict,year-mismatch"
-2834,男孩遇见女孩,Boy Meets Girl,2014,Boy Meets Girl,"year-mismatch,language-country-mismatch"
-2845,零城,Gorod Zero,1988,Zerograd,year-mismatch
-2907,刑房,Grindhouse,2003,Grindhouse,"imdb-conflict,year-mismatch"
-2972,傲慢与偏见,Pride And Prejudice,2005,Pride & Prejudice,imdb-conflict
-3107,节拍救赎,Beats,2019,Beats,imdb-conflict
-3242,只有你,Always,2011,Always,language-country-mismatch
-3353,潜意识分离,Disconnect,2012,Subconscious Disconnect,imdb-conflict
-3530,精疲力尽,Breathless,1964,Breathless,"imdb-conflict,year-mismatch"
-3619,婚姻生活,Scener ur ett äktenskap,1973,Scenes from a Marriage,imdb-conflict
-3802,鬼玩人,The Evil Dead,1981,The Evil Dead,year-mismatch
-3862,梦幻狂杀,Clean Shaven,1993,"Clean, Shaven",year-mismatch
-3995,出租车,Taxi,2015,Taxi,"imdb-conflict,language-country-mismatch"
-4312,布达佩斯之恋,The Piano Player,1999,Scrapbook,"imdb-conflict,language-country-mismatch"
-4337,我爱的男人,The Man I Love,1997,The Man I Love,language-country-mismatch
-4383,三艳嬉春,Boccaccio,1972,Boccaccio '70,"imdb-conflict,year-mismatch"
-4414,丹尼斯的世界末日,Dommed,1952,Danny's Doomsday,"imdb-conflict,year-mismatch,language-country-mismatch"
-4635,无爱,The Loveless,1981,The Loveless,year-mismatch
-4739,战争与和平,War and Peace,1965,War and Peace,year-mismatch
-4781,东邪西毒：终极版,Ashes Of Time,1994,Ashes of Time Redux,year-mismatch
-4928,乔琳娜,Jolene,2008,Jolene,year-mismatch
-4970,卡里加里博士的小屋,The Cabinet of Dr Caligari,1948,The Cabinet of Dr. Caligari,"imdb-conflict,year-mismatch,language-country-mismatch"
-4980,乌龟也会飞,Lakposhtha parvaz mikonand,2004,Turtles Can Fly,year-mismatch
-4995,解放2：突破,Liberation,1970,Liberation - Part 2: Breakthrough,imdb-conflict
-5133,风柜来的人,The Boy From Fengkuei,1983,The Boy from Hell,"imdb-conflict,year-mismatch,title-mismatch,language-country-mismatch,director-mismatch"
-5143,天浴,Xiu Xiu,1998,Xiu Xiu: The Sent-Down Girl,language-country-mismatch
-5157,忏悔,Monanieba,1984,Repentance,year-mismatch
-5162,午夜交换：危险的游戏,Swing,2002,Swing,imdb-conflict
-5186,The Hole,The Hole,1998,The Hole,imdb-conflict
-5220,鹿鼎记II：神龙教,Luk ting kei,1992,Royal Tramp 2,imdb-conflict
-5233,阵雨,The Shower,1999,The Shower,"imdb-conflict,year-mismatch,language-country-mismatch"
-5246,雨后,After The Rain,1999,After the Rain,"imdb-conflict,language-country-mismatch"
-5271,边缘,On the Edge,2001,On the Edge,imdb-conflict
-5365,水手的三枚硬币,Les trois couronnes du matelot,1983,Three Crowns of the Sailor,year-mismatch
-5540,哥斯拉1985,1985,2018,Godzilla 1985,"imdb-conflict,year-mismatch"
-5545,朱莉娅,Julia,1977,Julia,"imdb-conflict,year-mismatch"
-5584,突变,No Mercy,2010,Break,"imdb-conflict,language-country-mismatch"
-5632,圣文生男孩II：15年后,The Boys of St. Vincent,1992,The Boys of St. Vincent: 15 Years Later,imdb-conflict
-5704,青少年哪吒,Rebels of the Neon God,1992,Rebels of the Neon God,year-mismatch
-5730,女人花,Leila,1997,Leila,year-mismatch
-5829,永不放弃,Door to Door,2002,Door To Door,"imdb-conflict,year-mismatch"
-5905,超时空佳丽选拔,Audition,1999,Auditions from Beyond,"imdb-conflict,language-country-mismatch"
-6084,宇宙から来た美少女 SOLDIER COP アミ＆レイミ,Beautiful Girls,1996,Beautiful Girls From Outer Space SOLDIER COP Ami & Reimi,"year-mismatch,language-country-mismatch"
-6116,人间的条件(I-II),Ningen no jôken,1959,The Human Condition I: No Greater Love,imdb-conflict
-6125,鬼畜,The Demon,1979,The Demon,"imdb-conflict,language-country-mismatch"
-6342,Schatten der Zeit,Schatten der Zeit,2005,Shadows of Time,title-mismatch
-6356,一个都不能走,A Report on the Party and Guests,1966,A Report on the Party and the Guests,"imdb-conflict,year-mismatch,language-country-mismatch,director-mismatch"
-6357,诺斯费拉图：夜晚的幽灵,Nosferatu,1922,Nosferatu the Vampyre,"imdb-conflict,year-mismatch"
-6402,美式晚宴,Dinner in America,2020,Dinner in America,year-mismatch
-6436,爱丽丝梦游仙境：镜中奇遇记,Looking,2016,Alice Through the Looking Glass,imdb-conflict
-6453,少棒闯天下之小小远征军,The Bad News Bears,1976,The Bad News Bears Go to Japan,"imdb-conflict,year-mismatch"
-6524,一代英豪,Heroes Of The East,1978,Hero of the Time,imdb-conflict
-6571,目击事件,The Sight,2015,The Sighting,"imdb-conflict,language-country-mismatch"
-6628,格里芬与菲尼克斯,Griffin and Phoenix,1976,Griffin & Phoenix,"imdb-conflict,year-mismatch"
-6671,纽伦堡,Nuremberg,2000,Nuremberg,"imdb-conflict,year-mismatch"
-6676,灵动：鬼影实录,Paranormal Activity,2007,Paranormal Activity,year-mismatch
-6767,爱的新世界,Tokyo Decadence,1992,A New Love in Tokyo,"imdb-conflict,year-mismatch"
-7012,猛犸复活,Mammoth,2009,Mammoth,"imdb-conflict,year-mismatch"
-7014,头号公敌,Public Enemy No. 1,2008,Mesrine: Killer Instinct,imdb-conflict
-7030,坠入,The Fall,2006,The Fall,year-mismatch
-7089,爱,Love,2012,Love,imdb-conflict
-7100,龙争虎斗,Ejdeha Vared Mishavad!,2016,Enter the Dragon,"imdb-conflict,year-mismatch,language-country-mismatch"
-7294,玛尔塔,Martha,1974,Martha,"imdb-conflict,language-country-mismatch"
-7361,铁达尼邮轮沉浸记,Titanic,1997,Titanic,"imdb-conflict,year-mismatch"
-7383,万箭穿心,Feng Shui,2004,Feng Shui,"imdb-conflict,year-mismatch,language-country-mismatch"
-7388,红辣椒,Paprika,1991,Paprika,"imdb-conflict,year-mismatch,language-country-mismatch"
-7436,偶来,Detour,2016,Detour,imdb-conflict
-7475,超级8,Super,2010,Super 8,imdb-conflict
-7499,芳华,Youth,2015,Youth,"imdb-conflict,year-mismatch"
-7511,天使行动2：火凤狂龙,Dong feng po,2010,Iron Angels 2,"imdb-conflict,year-mismatch"
-7545,向日葵,Sunflower,2006,Sunflower,"imdb-conflict,language-country-mismatch"
-7574,松鼠和箭-星狗,Kosmos,2009,Space Dogs,imdb-conflict
-7581,失翼灵雀,Larks on a String,1969,Larks on a String,year-mismatch
-7600,带一片风景走,Leaving Gracefully,2011,Leaving Gracefully,language-country-mismatch
-7601,我生命中的男人,The Happiest Thime Of My Life,2003,The Man of My Life,"imdb-conflict,year-mismatch,language-country-mismatch"
-7666,百鸟朝凤,Song of the Phoenix,2013,Song of the Phoenix,year-mismatch
-7733,雷贝格与塔可夫斯基：《潜行者》的反面,The Reverse,2009,Rerberg and Tarkovsky. The Reverse Side of 'Stalker',"imdb-conflict,language-country-mismatch"
-7738,回到海岸,The Dark House,2009,The Dark House,"imdb-conflict,language-country-mismatch"
-7744,过年好,Guo nian,1991,The New Year's Eve Of Old Lee,"imdb-conflict,year-mismatch"
-7753,不死鸟,Phoenix‎,2014,Phoenix,language-country-mismatch
-7757,醉拳3,Drunken Master II,1994,Drunken Master III,imdb-conflict
-7809,你是下一个,You're Next,2011,You're Next,year-mismatch
-8111,目标战,Locke,2013,Target Locked,imdb-conflict
-8320,Scratch,Scratch,2001,Scratch,"imdb-conflict,year-mismatch"
-8361,枪王之王,Cheung wong,2000,Triple Tap,"imdb-conflict,year-mismatch"
-8403,暴风骤雨,Feng bao,2013,Bao feng zhou yu,"imdb-conflict,year-mismatch"
-8473,西伯利亚，我的爱,Monamour,2006,"Siberia, Monamour","imdb-conflict,year-mismatch,language-country-mismatch"
-8496,花与蛇2：巴黎静子,Hana to hebi 2: Pari/Shizuko,2005,Behind Flower and Snake II,imdb-conflict
-8520,重振球风,Bong ga,2007,Gridiron Gang,"imdb-conflict,language-country-mismatch"
-8532,夺命手机,Echelon Conspiracy,2011,Echelon Conspiracy,year-mismatch
-8572,炎热的夜晚,One Night In The Supermarket,2009,In the Heat of the Night,"imdb-conflict,year-mismatch,language-country-mismatch"
-8703,达摩神功,Mo gong,2006,Grand Master Of Kung Fu,"imdb-conflict,year-mismatch"
-8740,太太的情人,Ching yan,2008,My Wife's Lover,"imdb-conflict,year-mismatch"
-8871,金枝玉叶2,Gam chi yuk yip,1994,"Who's the Woman, Who's the Man?","imdb-conflict,year-mismatch"
-9051,撞车,Crash,2004,Crash,imdb-conflict
-9184,肉体的恶魔,Devil In The Door Step,2000,Devil in the Flesh,"imdb-conflict,year-mismatch,language-country-mismatch"
-9186,ずらり俺たちゃ用心棒,Yôjinbô,1961,Zurari oretacha yōjinbō,imdb-conflict
-9209,一次别离,Jodaeiye Nader az Simin,2011,"From Iran, a Separation",imdb-conflict
-9263,小城故事,Shuang Cheng Gu Shi,1991,The Story of a Small Town,"imdb-conflict,year-mismatch,language-country-mismatch"
-9288,万尼亚舅舅,Uncle Vanya,1970,Uncle Vanya,"imdb-conflict,language-country-mismatch"
-9319,智慧树,Tree Of Knowledge,1981,Tree of Knowledge,"imdb-conflict,language-country-mismatch"
-9341,最后一夜,Last Night,2010,Last Night,"imdb-conflict,year-mismatch"
-9343,拓荒者,Heartland,1979,Heartland,year-mismatch
-9349,新四谷怪谈 后篇,Yotsuya kaidan,1949,Yotsuya Ghost Story Part 2,imdb-conflict
-9350,怪談残酷幽霊,Kaidan,1964,Ghost Story: Cruel Phantom,imdb-conflict
-9428,小妇人,Little Women,1994,Little Women,year-mismatch
-9429,外卖,Take Out,2004,Take Out,year-mismatch
-9440,地铁惊魂,The Taking Of Pelham One Two Three,1974,The Taking of Pelham 1 2 3,year-mismatch
-9441,圣诞颂歌,A Christmas Carol,1999,A Christmas Carol,year-mismatch
-9447,安娜的情欲,The Passion Of Anna,1969,The Passion of Anna Magnani,"year-mismatch,language-country-mismatch"
-9448,帖木儿,Rise,2022,Rise of the Conqueror,year-mismatch
-9452,还是觉得你最好2,Table For Six,2022,Table for Six 2,year-mismatch
-9468,领先者,The Front,1976,The Front Runner,year-mismatch
-9470,土耳其狂欢,Turkish Delight,1973,Turkish Delight,"year-mismatch,language-country-mismatch"
-9489,名人百态,Celebrity,1993,Celebrity,year-mismatch
-9494,我当你兄弟,Alice,1990,Mike & Nick & Nick & Alice,year-mismatch
-9497,血婚,Blood Wedding,1981,Bodas de sangre,year-mismatch
-9498,校园风云,Election,2005,Election,"year-mismatch,language-country-mismatch"
-9500,童一个世界,Playground,2021,Playground,"year-mismatch,language-country-mismatch"
-9501,去日苦多,As Time Goes By,1997,As Time Goes By,"year-mismatch,language-country-mismatch"
-9517,喋血杀机,Martin,1976,Martin,"year-mismatch,language-country-mismatch"
-9521,兄弟的监护人,Brothers Keeper,2021,Brother's Keeper,"year-mismatch,language-country-mismatch"
-9524,凯特·威廉姆斯：第三次世界大战,World War III,2022,Katt Williams: World War III,language-country-mismatch
-9531,铁人,Man Of Iron,1981,Man of Iron,"year-mismatch,language-country-mismatch"
-9536,再见，我的灵魂伴侣,Soulmate,2023,Soulmate,"year-mismatch,language-country-mismatch"
-9541,宇宙探索编辑部,Journey To The West,2021,Journey to the West,language-country-mismatch
-9546,红楼梦,The Dream Of The Red Chamber,1977,The Dream of the Red Chamber,"year-mismatch,language-country-mismatch"
-9547,童军手册之僵尸启示录,The Guide,2014,Scouts Guide to the Zombie Apocalypse,language-country-mismatch
-9548,工作与时日,The Works And Days Of Tayoko Shiojiri In The Shiotani Basin,2020,The Works and Days (of Tayoko Shiojiri in the Shiotani Basin),year-mismatch
-9552,心中天网岛,Double Suicide,1969,Double Suicide Story,year-mismatch
-9555,秘密花园,The Garden,1995,The Secret Garden,"year-mismatch,language-country-mismatch"
-9557,新天龙八部之天山童姥,The Eight Mountains,2022,The Maidens of Heavenly Mountains,"year-mismatch,language-country-mismatch"
-9559,椒麻堂会,A New Old Play,2021,A New Old Play,language-country-mismatch
-9571,戏剧训练营,Theater Camp,2023,Theater Camp,year-mismatch
-9574,沃尔科诺戈夫上尉逃亡记,Captain Volkonogov Escaped,2021,Captain Volkonogov Escaped,year-mismatch
-9579,雏菊,Daisies,1966,Daisies,"year-mismatch,language-country-mismatch"
-9585,公主与出租车司机,The Cabbie,2000,The Princess and the Cabbie,"year-mismatch,language-country-mismatch"
-9589,黑雨,Black Rain,1989,Black Rain,language-country-mismatch
-9592,长大成人,The Making Of Steel,1997,Flesh + Steel: The Making of 'RoboCop',"year-mismatch,title-mismatch,language-country-mismatch,runtime-mismatch"
-9593,天狗,The Forest Ranger,2006,The Forest Ranger,"year-mismatch,language-country-mismatch"
-9595,钱,L'argent,1983,L'Argent,year-mismatch
-9613,怪兽屋,Monster,2023,Monster House,"year-mismatch,language-country-mismatch"
-9637,Svadba Tui,Svadba Tui,2025,Three Weddings and One Escape,title-mismatch
-9669,玫瑰少年梦,My Life In Pink,2025,Camille Solari: Hello New Zealand My Life In Pink,language-country-mismatch
-9677,朱同在三年级丢失了超能力,Day Dreaming,2004,Day Dreaming,language-country-mismatch
-9692,姥姥的外孙,How To Make A Million Before Grandma Die,2024,How to make a scary story?,"title-mismatch,director-mismatch,runtime-mismatch"
-9771,玉蒲团之偷情宝鉴,Sex And Zen,2021,The Master of (Sex and) Zen,language-country-mismatch
+﻿id,中文名,英文名,年份,文件名,文件名年份,当前TMDB条目,冲突字段,库中值,条目值,候选条目,建议操作
+533,梅格雷的陷阱,Maigret Sets a Trap,2016,maigret sets a trap.[2016].[梅格雷的陷阱.bd.720p.中英双字幕.mkv,2016,"Maigret Sets a Trap (37454, 1958)",年份,2016,1958,1794889《Maigret Sets A Trap》(2016),疑似当前条目匹配错，建议改用候选 1794889《Maigret Sets A Trap》(2016)
+533,梅格雷的陷阱,Maigret Sets a Trap,2016,maigret sets a trap.[2016].[梅格雷的陷阱.bd.720p.中英双字幕.mkv,2016,"Maigret Sets a Trap (37454, 1958)",IMDb编号,tt5012394,tt0050669,1794889《Maigret Sets A Trap》(2016),疑似当前条目匹配错，建议改用候选 1794889《Maigret Sets A Trap》(2016)
+533,梅格雷的陷阱,Maigret Sets a Trap,2016,maigret sets a trap.[2016].[梅格雷的陷阱.bd.720p.中英双字幕.mkv,2016,"Maigret Sets a Trap (37454, 1958)",语言,English,fr,1794889《Maigret Sets A Trap》(2016),疑似当前条目匹配错，建议改用候选 1794889《Maigret Sets A Trap》(2016)
+533,梅格雷的陷阱,Maigret Sets a Trap,2016,maigret sets a trap.[2016].[梅格雷的陷阱.bd.720p.中英双字幕.mkv,2016,"Maigret Sets a Trap (37454, 1958)",国别,United Kingdom,"France, Italy",1794889《Maigret Sets A Trap》(2016),疑似当前条目匹配错，建议改用候选 1794889《Maigret Sets A Trap》(2016)
+533,梅格雷的陷阱,Maigret Sets a Trap,2016,maigret sets a trap.[2016].[梅格雷的陷阱.bd.720p.中英双字幕.mkv,2016,"Maigret Sets a Trap (37454, 1958)",导演,Ashley Pearce,Jean Delannoy,1794889《Maigret Sets A Trap》(2016),疑似当前条目匹配错，建议改用候选 1794889《Maigret Sets A Trap》(2016)
+533,梅格雷的陷阱,Maigret Sets a Trap,2016,maigret sets a trap.[2016].[梅格雷的陷阱.bd.720p.中英双字幕.mkv,2016,"Maigret Sets a Trap (37454, 1958)",片长,87分钟,119分钟,1794889《Maigret Sets A Trap》(2016),疑似当前条目匹配错，建议改用候选 1794889《Maigret Sets A Trap》(2016)
+687,新安妮日记,The Diary of Anne Frank,2009,das tagebuch der anne frank.[2016].[安妮日记bd中英双字.rmvb,2016,"The Diary of Anne Frank (377060, 2016)",年份,2009,2016,1204020《The Diary of Anne Frank》(2009),疑似当前条目匹配错，建议改用候选 1204020《The Diary of Anne Frank》(2009)；注意文件名年份为 2016，与库中 2009 不一致，先确认影片本身是哪一部
+687,新安妮日记,The Diary of Anne Frank,2009,das tagebuch der anne frank.[2016].[安妮日记bd中英双字.rmvb,2016,"The Diary of Anne Frank (377060, 2016)",IMDb编号,tt1127205,tt5277952,1204020《The Diary of Anne Frank》(2009),疑似当前条目匹配错，建议改用候选 1204020《The Diary of Anne Frank》(2009)；注意文件名年份为 2016，与库中 2009 不一致，先确认影片本身是哪一部
+687,新安妮日记,The Diary of Anne Frank,2009,das tagebuch der anne frank.[2016].[安妮日记bd中英双字.rmvb,2016,"The Diary of Anne Frank (377060, 2016)",语言,English,de,1204020《The Diary of Anne Frank》(2009),疑似当前条目匹配错，建议改用候选 1204020《The Diary of Anne Frank》(2009)；注意文件名年份为 2016，与库中 2009 不一致，先确认影片本身是哪一部
+687,新安妮日记,The Diary of Anne Frank,2009,das tagebuch der anne frank.[2016].[安妮日记bd中英双字.rmvb,2016,"The Diary of Anne Frank (377060, 2016)",国别,United Kingdom,Germany,1204020《The Diary of Anne Frank》(2009),疑似当前条目匹配错，建议改用候选 1204020《The Diary of Anne Frank》(2009)；注意文件名年份为 2016，与库中 2009 不一致，先确认影片本身是哪一部
+687,新安妮日记,The Diary of Anne Frank,2009,das tagebuch der anne frank.[2016].[安妮日记bd中英双字.rmvb,2016,"The Diary of Anne Frank (377060, 2016)",导演,Jon Jones,Hans Steinbichler,1204020《The Diary of Anne Frank》(2009),疑似当前条目匹配错，建议改用候选 1204020《The Diary of Anne Frank》(2009)；注意文件名年份为 2016，与库中 2009 不一致，先确认影片本身是哪一部
+687,新安妮日记,The Diary of Anne Frank,2009,das tagebuch der anne frank.[2016].[安妮日记bd中英双字.rmvb,2016,"The Diary of Anne Frank (377060, 2016)",片长,100分钟,128分钟,1204020《The Diary of Anne Frank》(2009),疑似当前条目匹配错，建议改用候选 1204020《The Diary of Anne Frank》(2009)；注意文件名年份为 2016，与库中 2009 不一致，先确认影片本身是哪一部
+2102,黑手党只在夏天杀人,La mafia uccide solo d'estate,2016,la.mafia.uccide.solo.destate.2013.黑手党只在夏天杀人.720p.chi.bd-mp4.mp4,2013,"The Mafia Kills Only in Summer (239877, 2013)",年份,2016,2013,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 2013，与库中 2016 不一致，先确认影片本身是哪一部
+2102,黑手党只在夏天杀人,La mafia uccide solo d'estate,2016,la.mafia.uccide.solo.destate.2013.黑手党只在夏天杀人.720p.chi.bd-mp4.mp4,2013,"The Mafia Kills Only in Summer (239877, 2013)",IMDb编号,tt6246232,tt3374966,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 2013，与库中 2016 不一致，先确认影片本身是哪一部
+2102,黑手党只在夏天杀人,La mafia uccide solo d'estate,2016,la.mafia.uccide.solo.destate.2013.黑手党只在夏天杀人.720p.chi.bd-mp4.mp4,2013,"The Mafia Kills Only in Summer (239877, 2013)",导演,Luca Ribuoli,Pif,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 2013，与库中 2016 不一致，先确认影片本身是哪一部
+2102,黑手党只在夏天杀人,La mafia uccide solo d'estate,2016,la.mafia.uccide.solo.destate.2013.黑手党只在夏天杀人.720p.chi.bd-mp4.mp4,2013,"The Mafia Kills Only in Summer (239877, 2013)",片长,60分钟,90分钟,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 2013，与库中 2016 不一致，先确认影片本身是哪一部
+2834,男孩遇见女孩,Boy Meets Girl,2014,boy.meets.girl.1984.男孩遇见女孩.720p.chi.bd-mp4.mp4,1984,"Boy Meets Girl (63418, 1984)",年份,2014,1984,263105《Boy Meets Girl》(2014),候选 263105《Boy Meets Girl》(2014) 可能更合适，请对比后确认；注意文件名年份为 1984，与库中 2014 不一致，先确认影片本身是哪一部
+2834,男孩遇见女孩,Boy Meets Girl,2014,boy.meets.girl.1984.男孩遇见女孩.720p.chi.bd-mp4.mp4,1984,"Boy Meets Girl (63418, 1984)",语言,English,fr,263105《Boy Meets Girl》(2014),候选 263105《Boy Meets Girl》(2014) 可能更合适，请对比后确认；注意文件名年份为 1984，与库中 2014 不一致，先确认影片本身是哪一部
+2834,男孩遇见女孩,Boy Meets Girl,2014,boy.meets.girl.1984.男孩遇见女孩.720p.chi.bd-mp4.mp4,1984,"Boy Meets Girl (63418, 1984)",国别,United States,France,263105《Boy Meets Girl》(2014),候选 263105《Boy Meets Girl》(2014) 可能更合适，请对比后确认；注意文件名年份为 1984，与库中 2014 不一致，先确认影片本身是哪一部
+2845,零城,Gorod Zero,1988,gorod.zero.1989.零城.中文字幕.hr-hdtv.ac3.794x576.x264.mkv,1989,"Zerograd (74711, 1990)",年份,1988,1990,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 1989，与库中 1988 不一致，先确认影片本身是哪一部
+2907,刑房,Grindhouse,2003,grindhouse.2007.刑房.双语字幕.hr-hdtv.ac3.1024x552.x264-人人影视制作.mkv,2007,"Grindhouse (285923, 2007)",年份,2003,2007,185295《Grindhouse》(2003),疑似当前条目匹配错，建议改用候选 185295《Grindhouse》(2003)；注意文件名年份为 2007，与库中 2003 不一致，先确认影片本身是哪一部
+2907,刑房,Grindhouse,2003,grindhouse.2007.刑房.双语字幕.hr-hdtv.ac3.1024x552.x264-人人影视制作.mkv,2007,"Grindhouse (285923, 2007)",IMDb编号,tt0380395,tt0462322,185295《Grindhouse》(2003),疑似当前条目匹配错，建议改用候选 185295《Grindhouse》(2003)；注意文件名年份为 2007，与库中 2003 不一致，先确认影片本身是哪一部
+2907,刑房,Grindhouse,2003,grindhouse.2007.刑房.双语字幕.hr-hdtv.ac3.1024x552.x264-人人影视制作.mkv,2007,"Grindhouse (285923, 2007)",导演,Stephen Tramontana,"Quentin Tarantino, Robert Rodriguez",185295《Grindhouse》(2003),疑似当前条目匹配错，建议改用候选 185295《Grindhouse》(2003)；注意文件名年份为 2007，与库中 2003 不一致，先确认影片本身是哪一部
+2907,刑房,Grindhouse,2003,grindhouse.2007.刑房.双语字幕.hr-hdtv.ac3.1024x552.x264-人人影视制作.mkv,2007,"Grindhouse (285923, 2007)",片长,106分钟,191分钟,185295《Grindhouse》(2003),疑似当前条目匹配错，建议改用候选 185295《Grindhouse》(2003)；注意文件名年份为 2007，与库中 2003 不一致，先确认影片本身是哪一部
+3242,只有你,Always,2011,always.2011.只有你.韩语中字.hr-hdtv.1024x576.x264-yyets_韩剧精灵.mkv,2011,"Always (86000, 2011)",语言,English,ko,,未找到更优候选，请人工确认库中信息或当前条目
+3242,只有你,Always,2011,always.2011.只有你.韩语中字.hr-hdtv.1024x576.x264-yyets_韩剧精灵.mkv,2011,"Always (86000, 2011)",国别,United States,South Korea,,未找到更优候选，请人工确认库中信息或当前条目
+3242,只有你,Always,2011,always.2011.只有你.韩语中字.hr-hdtv.1024x576.x264-yyets_韩剧精灵.mkv,2011,"Always (86000, 2011)",导演,"Il-Gon Song, Steven Spielberg",Song Il-gon,,未找到更优候选，请人工确认库中信息或当前条目
+3530,精疲力尽,Breathless,1964,bande.à.part.1964.法外之徒.中文字幕.hr-hdtv.ac3.768x576.x264.v2.mkv,1964,"Breathless (269, 1960)",年份,1964,1960,,未找到更优候选，请人工确认库中信息或当前条目
+3530,精疲力尽,Breathless,1964,bande.à.part.1964.法外之徒.中文字幕.hr-hdtv.ac3.768x576.x264.v2.mkv,1964,"Breathless (269, 1960)",IMDb编号,tt0057869,tt0053472,,未找到更优候选，请人工确认库中信息或当前条目
+3802,鬼玩人,The Evil Dead,1981,the.evil.dead.1981.鬼玩人.双语字幕.hr-hdtv.ac3.1024x550.x264-人人影视制作.mkv,1981,"The Evil Dead (764, 1983)",年份,1981,1983,,未找到更优候选，请人工确认库中信息或当前条目
+3862,梦幻狂杀,Clean Shaven,1993,clean.shaven.梦幻狂杀 1993.720p.bluray.x264-rusted [publichd].mkv,,"Clean, Shaven (1479, 1995)",年份,1993,1995,"1803766《CLEAN,SHAVEN》(1993)","候选 1803766《CLEAN,SHAVEN》(1993) 可能更合适，请对比后确认"
+3995,出租车,Taxi,2015,taxi  出租车bd1080p.mp4,,"Taxi (345628, 2015)",IMDb编号,tt4359416,tt3660078,320006《Taxi》(2015),疑似当前条目匹配错，建议改用候选 320006《Taxi》(2015)
+3995,出租车,Taxi,2015,taxi  出租车bd1080p.mp4,,"Taxi (345628, 2015)",语言,Persian,de,320006《Taxi》(2015),疑似当前条目匹配错，建议改用候选 320006《Taxi》(2015)
+3995,出租车,Taxi,2015,taxi  出租车bd1080p.mp4,,"Taxi (345628, 2015)",国别,Iran,Germany,320006《Taxi》(2015),疑似当前条目匹配错，建议改用候选 320006《Taxi》(2015)
+3995,出租车,Taxi,2015,taxi  出租车bd1080p.mp4,,"Taxi (345628, 2015)",导演,Jafar Panahi,Kerstin Ahlrichs,320006《Taxi》(2015),疑似当前条目匹配错，建议改用候选 320006《Taxi》(2015)
+4312,布达佩斯之恋,The Piano Player,1999,gloomy.sunday.[布达佩斯之恋].1999.xvid.ac3-waf.avi,1999,"Scrapbook (798383, 1999)",IMDb编号,tt0155722,tt0185664,1277《Gloomy Sunday》(1999),疑似当前条目匹配错，建议改用候选 1277《Gloomy Sunday》(1999)
+4312,布达佩斯之恋,The Piano Player,1999,gloomy.sunday.[布达佩斯之恋].1999.xvid.ac3-waf.avi,1999,"Scrapbook (798383, 1999)",语言,German,en,1277《Gloomy Sunday》(1999),疑似当前条目匹配错，建议改用候选 1277《Gloomy Sunday》(1999)
+4312,布达佩斯之恋,The Piano Player,1999,gloomy.sunday.[布达佩斯之恋].1999.xvid.ac3-waf.avi,1999,"Scrapbook (798383, 1999)",导演,Rolf Schübel,Kurt Kuenne,1277《Gloomy Sunday》(1999),疑似当前条目匹配错，建议改用候选 1277《Gloomy Sunday》(1999)
+4337,我爱的男人,The Man I Love,1997,the.man.i.love.[我爱的男人].1997.dvdrip.x264.aac-qafone.mkv,1997,"The Man I Love (19654, 1997)",语言,English,fr,,未找到更优候选，请人工确认库中信息或当前条目
+4337,我爱的男人,The Man I Love,1997,the.man.i.love.[我爱的男人].1997.dvdrip.x264.aac-qafone.mkv,1997,"The Man I Love (19654, 1997)",国别,United States,France,,未找到更优候选，请人工确认库中信息或当前条目
+4337,我爱的男人,The Man I Love,1997,the.man.i.love.[我爱的男人].1997.dvdrip.x264.aac-qafone.mkv,1997,"The Man I Love (19654, 1997)",导演,"Raoul Walsh, Stéphane Giusti",Stéphane Giusti,,未找到更优候选，请人工确认库中信息或当前条目
+4383,三艳嬉春,Boccaccio,1972,boccaccio.[三艳嬉春].70.1962.internal.bdrip.x264-librarians[rarbg].mkv,1962,"Boccaccio '70 (45267, 1962)",年份,1972,1962,225414《Nights of Boccaccio》(1972),疑似当前条目匹配错，建议改用候选 225414《Nights of Boccaccio》(1972)；注意文件名年份为 1962，与库中 1972 不一致，先确认影片本身是哪一部
+4383,三艳嬉春,Boccaccio,1972,boccaccio.[三艳嬉春].70.1962.internal.bdrip.x264-librarians[rarbg].mkv,1962,"Boccaccio '70 (45267, 1962)",IMDb编号,tt0068300,tt0055805,225414《Nights of Boccaccio》(1972),疑似当前条目匹配错，建议改用候选 225414《Nights of Boccaccio》(1972)；注意文件名年份为 1962，与库中 1972 不一致，先确认影片本身是哪一部
+4383,三艳嬉春,Boccaccio,1972,boccaccio.[三艳嬉春].70.1962.internal.bdrip.x264-librarians[rarbg].mkv,1962,"Boccaccio '70 (45267, 1962)",导演,Bruno Corbucci,"Vittorio De Sica, Federico Fellini, Luchino Visconti, Mario Monicelli",225414《Nights of Boccaccio》(1972),疑似当前条目匹配错，建议改用候选 225414《Nights of Boccaccio》(1972)；注意文件名年份为 1962，与库中 1972 不一致，先确认影片本身是哪一部
+4383,三艳嬉春,Boccaccio,1972,boccaccio.[三艳嬉春].70.1962.internal.bdrip.x264-librarians[rarbg].mkv,1962,"Boccaccio '70 (45267, 1962)",片长,102分钟,204分钟,225414《Nights of Boccaccio》(1972),疑似当前条目匹配错，建议改用候选 225414《Nights of Boccaccio》(1972)；注意文件名年份为 1962，与库中 1972 不一致，先确认影片本身是哪一部
+4414,丹尼斯的世界末日,Dommed,1952,ikiru.[生之欲].1952.中文字幕.hr-hdtv.ac3.784x576.x264-人人影视制作.mkv,1952,"Danny's Doomsday (296641, 2014)",年份,1952,2014,3782《Ikiru》(1952),疑似当前条目匹配错，建议改用候选 3782《Ikiru》(1952)
+4414,丹尼斯的世界末日,Dommed,1952,ikiru.[生之欲].1952.中文字幕.hr-hdtv.ac3.784x576.x264-人人影视制作.mkv,1952,"Danny's Doomsday (296641, 2014)",IMDb编号,tt0044741,tt3177800,3782《Ikiru》(1952),疑似当前条目匹配错，建议改用候选 3782《Ikiru》(1952)
+4414,丹尼斯的世界末日,Dommed,1952,ikiru.[生之欲].1952.中文字幕.hr-hdtv.ac3.784x576.x264-人人影视制作.mkv,1952,"Danny's Doomsday (296641, 2014)",语言,Japanese,da,3782《Ikiru》(1952),疑似当前条目匹配错，建议改用候选 3782《Ikiru》(1952)
+4414,丹尼斯的世界末日,Dommed,1952,ikiru.[生之欲].1952.中文字幕.hr-hdtv.ac3.784x576.x264-人人影视制作.mkv,1952,"Danny's Doomsday (296641, 2014)",国别,Japan,Denmark,3782《Ikiru》(1952),疑似当前条目匹配错，建议改用候选 3782《Ikiru》(1952)
+4414,丹尼斯的世界末日,Dommed,1952,ikiru.[生之欲].1952.中文字幕.hr-hdtv.ac3.784x576.x264-人人影视制作.mkv,1952,"Danny's Doomsday (296641, 2014)",导演,Akira Kurosawa,Martin Barnewitz,3782《Ikiru》(1952),疑似当前条目匹配错，建议改用候选 3782《Ikiru》(1952)
+4414,丹尼斯的世界末日,Dommed,1952,ikiru.[生之欲].1952.中文字幕.hr-hdtv.ac3.784x576.x264-人人影视制作.mkv,1952,"Danny's Doomsday (296641, 2014)",片长,143分钟,88分钟,3782《Ikiru》(1952),疑似当前条目匹配错，建议改用候选 3782《Ikiru》(1952)
+4635,无爱,The Loveless,1981,loveless.[无爱].mkv,,"The Loveless (36826, 1984)",年份,1981,1984,,未找到更优候选，请人工确认库中信息或当前条目
+4739,战争与和平,War and Peace,1965,war and peace (1968) - film 1.avi,1968,"War and Peace (29266, 1968)",年份,1965,1968,"147371《War and Peace, Part I: Andrei Bolkonsky》(1966)","未找到更优候选（最佳 147371《War and Peace, Part I: Andrei Bolkonsky》(1966)），请人工确认；注意文件名年份为 1968，与库中 1965 不一致，先确认影片本身是哪一部"
+4739,战争与和平,War and Peace,1965,war and peace (1968) - film 1.avi,1968,"War and Peace (29266, 1968)",导演,Sergey Bondarchuk,Sergei Bondarchuk,"147371《War and Peace, Part I: Andrei Bolkonsky》(1966)","未找到更优候选（最佳 147371《War and Peace, Part I: Andrei Bolkonsky》(1966)），请人工确认；注意文件名年份为 1968，与库中 1965 不一致，先确认影片本身是哪一部"
+4739,战争与和平,War and Peace,1965,war and peace (1968) - film 1.avi,1968,"War and Peace (29266, 1968)",片长,100分钟,422分钟,"147371《War and Peace, Part I: Andrei Bolkonsky》(1966)","未找到更优候选（最佳 147371《War and Peace, Part I: Andrei Bolkonsky》(1966)），请人工确认；注意文件名年份为 1968，与库中 1965 不一致，先确认影片本身是哪一部"
+4781,东邪西毒：终极版,Ashes Of Time,1994,ashes.of.time.[东邪西毒].redux.2008.720p.bluray.x264.dts-wiki.mkv,2008,"Ashes of Time Redux (1610150, 2008)",年份,1994,2008,40751《Ashes of Time》(1994),疑似当前条目匹配错，建议改用候选 40751《Ashes of Time》(1994)；注意文件名年份为 2008，与库中 1994 不一致，先确认影片本身是哪一部
+4781,东邪西毒：终极版,Ashes Of Time,1994,ashes.of.time.[东邪西毒].redux.2008.720p.bluray.x264.dts-wiki.mkv,2008,"Ashes of Time Redux (1610150, 2008)",导演,Kar-Wai Wong,Wong Kar-wai,40751《Ashes of Time》(1994),疑似当前条目匹配错，建议改用候选 40751《Ashes of Time》(1994)；注意文件名年份为 2008，与库中 1994 不一致，先确认影片本身是哪一部
+4928,乔琳娜,Jolene,2008,jolene.[乔琳娜].bd中英双字1024高清.mkv,,"Jolene (43727, 2010)",年份,2008,2010,,未找到更优候选，请人工确认库中信息或当前条目
+4970,卡里加里博士的小屋,The Cabinet of Dr Caligari,1948,the.cabinet.of.dr.caligari.[卡里加利博士的小屋].1919.dvdrip.xvid.cd1-ace.avi,1919,"The Cabinet of Dr. Caligari (234, 1920)",年份,1948,1920,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 1919，与库中 1948 不一致，先确认影片本身是哪一部
+4970,卡里加里博士的小屋,The Cabinet of Dr Caligari,1948,the.cabinet.of.dr.caligari.[卡里加利博士的小屋].1919.dvdrip.xvid.cd1-ace.avi,1919,"The Cabinet of Dr. Caligari (234, 1920)",IMDb编号,tt5444282,tt0010323,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 1919，与库中 1948 不一致，先确认影片本身是哪一部
+4970,卡里加里博士的小屋,The Cabinet of Dr Caligari,1948,the.cabinet.of.dr.caligari.[卡里加利博士的小屋].1919.dvdrip.xvid.cd1-ace.avi,1919,"The Cabinet of Dr. Caligari (234, 1920)",语言,English,de,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 1919，与库中 1948 不一致，先确认影片本身是哪一部
+4970,卡里加里博士的小屋,The Cabinet of Dr Caligari,1948,the.cabinet.of.dr.caligari.[卡里加利博士的小屋].1919.dvdrip.xvid.cd1-ace.avi,1919,"The Cabinet of Dr. Caligari (234, 1920)",国别,United Kingdom,Germany,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 1919，与库中 1948 不一致，先确认影片本身是哪一部
+4970,卡里加里博士的小屋,The Cabinet of Dr Caligari,1948,the.cabinet.of.dr.caligari.[卡里加利博士的小屋].1919.dvdrip.xvid.cd1-ace.avi,1919,"The Cabinet of Dr. Caligari (234, 1920)",片长,35分钟,76分钟,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 1919，与库中 1948 不一致，先确认影片本身是哪一部
+4980,乌龟也会飞,Lakposhtha parvaz mikonand,2004,turtles.can.fly.[乌龟也会飞].2004.ws.dvdrip.xvid.ac3-c00ldude.avi,2004,"Turtles Can Fly (8340, 2006)",年份,2004,2006,,未找到更优候选，请人工确认库中信息或当前条目
+4980,乌龟也会飞,Lakposhtha parvaz mikonand,2004,turtles.can.fly.[乌龟也会飞].2004.ws.dvdrip.xvid.ac3-c00ldude.avi,2004,"Turtles Can Fly (8340, 2006)",语言,Kurdish,ku,,未找到更优候选，请人工确认库中信息或当前条目
+5133,风柜来的人,The Boy From Fengkuei,1983,the.boys.from.fengkuei.1983.chinese.1080p.bluray.h264.aac-vxt.mp4,1983,"The Boy from Hell (109473, 1988)",年份,1983,1988,105703《The Boys from Fengkuei》(1983),疑似当前条目匹配错，建议改用候选 105703《The Boys from Fengkuei》(1983)
+5133,风柜来的人,The Boy From Fengkuei,1983,the.boys.from.fengkuei.1983.chinese.1080p.bluray.h264.aac-vxt.mp4,1983,"The Boy from Hell (109473, 1988)",IMDb编号,tt0085533,tt0122008,105703《The Boys from Fengkuei》(1983),疑似当前条目匹配错，建议改用候选 105703《The Boys from Fengkuei》(1983)
+5133,风柜来的人,The Boy From Fengkuei,1983,the.boys.from.fengkuei.1983.chinese.1080p.bluray.h264.aac-vxt.mp4,1983,"The Boy from Hell (109473, 1988)",片名,风柜来的人,The Boy from Hell,105703《The Boys from Fengkuei》(1983),疑似当前条目匹配错，建议改用候选 105703《The Boys from Fengkuei》(1983)
+5133,风柜来的人,The Boy From Fengkuei,1983,the.boys.from.fengkuei.1983.chinese.1080p.bluray.h264.aac-vxt.mp4,1983,"The Boy from Hell (109473, 1988)",语言,Mandarin,en,105703《The Boys from Fengkuei》(1983),疑似当前条目匹配错，建议改用候选 105703《The Boys from Fengkuei》(1983)
+5133,风柜来的人,The Boy From Fengkuei,1983,the.boys.from.fengkuei.1983.chinese.1080p.bluray.h264.aac-vxt.mp4,1983,"The Boy from Hell (109473, 1988)",国别,Taiwan,United States,105703《The Boys from Fengkuei》(1983),疑似当前条目匹配错，建议改用候选 105703《The Boys from Fengkuei》(1983)
+5133,风柜来的人,The Boy From Fengkuei,1983,the.boys.from.fengkuei.1983.chinese.1080p.bluray.h264.aac-vxt.mp4,1983,"The Boy from Hell (109473, 1988)",导演,Hsiao-Hsien Hou,Deryn Warren,105703《The Boys from Fengkuei》(1983),疑似当前条目匹配错，建议改用候选 105703《The Boys from Fengkuei》(1983)
+5143,天浴,Xiu Xiu,1998,xiu.xiu.[天浴].the.sent-down.girl.1998.subbed.dvdrip.x264-bipolar.mkv,1998,"Xiu Xiu: The Sent-Down Girl (33194, 1998)",语言,Chinese,en,,未找到更优候选，请人工确认库中信息或当前条目
+5143,天浴,Xiu Xiu,1998,xiu.xiu.[天浴].the.sent-down.girl.1998.subbed.dvdrip.x264-bipolar.mkv,1998,"Xiu Xiu: The Sent-Down Girl (33194, 1998)",国别,China,United States,,未找到更优候选，请人工确认库中信息或当前条目
+5157,忏悔,Monanieba,1984,monanieba.avi,,"Repentance (96920, 1987)",年份,1984,1987,,未找到更优候选，请人工确认库中信息或当前条目
+5157,忏悔,Monanieba,1984,monanieba.avi,,"Repentance (96920, 1987)",语言,Georgian,ka,,未找到更优候选，请人工确认库中信息或当前条目
+5233,阵雨,The Shower,1999,the shower.[洗澡].dvd国语中字.rmvb,,"The Shower (550439, 1992)",年份,1999,1992,1050《Shower》(1999),疑似当前条目匹配错，建议改用候选 1050《Shower》(1999)
+5233,阵雨,The Shower,1999,the shower.[洗澡].dvd国语中字.rmvb,,"The Shower (550439, 1992)",IMDb编号,tt0215369,tt0196951,1050《Shower》(1999),疑似当前条目匹配错，建议改用候选 1050《Shower》(1999)
+5233,阵雨,The Shower,1999,the shower.[洗澡].dvd国语中字.rmvb,,"The Shower (550439, 1992)",语言,Chinese,en,1050《Shower》(1999),疑似当前条目匹配错，建议改用候选 1050《Shower》(1999)
+5233,阵雨,The Shower,1999,the shower.[洗澡].dvd国语中字.rmvb,,"The Shower (550439, 1992)",国别,China,Canada,1050《Shower》(1999),疑似当前条目匹配错，建议改用候选 1050《Shower》(1999)
+5233,阵雨,The Shower,1999,the shower.[洗澡].dvd国语中字.rmvb,,"The Shower (550439, 1992)",导演,Yang Zhang,Gail Harvey,1050《Shower》(1999),疑似当前条目匹配错，建议改用候选 1050《Shower》(1999)
+5246,雨后,After The Rain,1999,ame agaru 1999 720p hdtv x264 aac-doa.mkv,,"After the Rain (466313, 1999)",IMDb编号,tt0181960,tt0202782,15319《After the Rain》(2000),疑似当前条目匹配错，建议改用候选 15319《After the Rain》(2000)
+5246,雨后,After The Rain,1999,ame agaru 1999 720p hdtv x264 aac-doa.mkv,,"After the Rain (466313, 1999)",语言,Japanese,en,15319《After the Rain》(2000),疑似当前条目匹配错，建议改用候选 15319《After the Rain》(2000)
+5246,雨后,After The Rain,1999,ame agaru 1999 720p hdtv x264 aac-doa.mkv,,"After the Rain (466313, 1999)",导演,Takashi Koizumi,Ross Kettle,15319《After the Rain》(2000),疑似当前条目匹配错，建议改用候选 15319《After the Rain》(2000)
+5365,水手的三枚硬币,Les trois couronnes du matelot,1983,three.crowns.of.the.sailor.1983.french.1080p.webrip.x264-vxt.mp4,1983,"Three Crowns of the Sailor (64441, 1991)",年份,1983,1991,,未找到更优候选，请人工确认库中信息或当前条目
+5365,水手的三枚硬币,Les trois couronnes du matelot,1983,three.crowns.of.the.sailor.1983.french.1080p.webrip.x264-vxt.mp4,1983,"Three Crowns of the Sailor (64441, 1991)",导演,Raoul Ruiz,Raúl Ruiz,,未找到更优候选，请人工确认库中信息或当前条目
+5540,哥斯拉1985,1985,2018,1985年bd中英双字.mkv,,"Godzilla 1985 (39256, 1985)",年份,2018,1985,502220《1985》(2018),疑似当前条目匹配错，建议改用候选 502220《1985》(2018)
+5540,哥斯拉1985,1985,2018,1985年bd中英双字.mkv,,"Godzilla 1985 (39256, 1985)",IMDb编号,tt6411590,tt0087344,502220《1985》(2018),疑似当前条目匹配错，建议改用候选 502220《1985》(2018)
+5540,哥斯拉1985,1985,2018,1985年bd中英双字.mkv,,"Godzilla 1985 (39256, 1985)",语言,English,ja,502220《1985》(2018),疑似当前条目匹配错，建议改用候选 502220《1985》(2018)
+5540,哥斯拉1985,1985,2018,1985年bd中英双字.mkv,,"Godzilla 1985 (39256, 1985)",导演,Yen Tan,"Koji Hashimoto, R.J. Kizer",502220《1985》(2018),疑似当前条目匹配错，建议改用候选 502220《1985》(2018)
+5545,朱莉娅,Julia,1977,julia.2008.limited.720p.webrip.x264-associate.mkv,2008,"Julia (7351, 2008)",年份,1977,2008,42222《Julia》(1977),疑似当前条目匹配错，建议改用候选 42222《Julia》(1977)；注意文件名年份为 2008，与库中 1977 不一致，先确认影片本身是哪一部
+5545,朱莉娅,Julia,1977,julia.2008.limited.720p.webrip.x264-associate.mkv,2008,"Julia (7351, 2008)",IMDb编号,tt0076245,tt0903627,42222《Julia》(1977),疑似当前条目匹配错，建议改用候选 42222《Julia》(1977)；注意文件名年份为 2008，与库中 1977 不一致，先确认影片本身是哪一部
+5545,朱莉娅,Julia,1977,julia.2008.limited.720p.webrip.x264-associate.mkv,2008,"Julia (7351, 2008)",导演,Fred Zinnemann,Erick Zonca,42222《Julia》(1977),疑似当前条目匹配错，建议改用候选 42222《Julia》(1977)；注意文件名年份为 2008，与库中 1977 不一致，先确认影片本身是哪一部
+5545,朱莉娅,Julia,1977,julia.2008.limited.720p.webrip.x264-associate.mkv,2008,"Julia (7351, 2008)",片长,117分钟,144分钟,42222《Julia》(1977),疑似当前条目匹配错，建议改用候选 42222《Julia》(1977)；注意文件名年份为 2008，与库中 1977 不一致，先确认影片本身是哪一部
+5584,突变,No Mercy,2010,no.mercy.2009.hd1080p.x264.aac.korean.chs.bde4.mp4,2009,"Break (55939, 2009)",IMDb编号,tt1662557,tt1433089,50475《No Mercy》(2010),疑似当前条目匹配错，建议改用候选 50475《No Mercy》(2010)；注意文件名年份为 2009，与库中 2010 不一致，先确认影片本身是哪一部
+5584,突变,No Mercy,2010,no.mercy.2009.hd1080p.x264.aac.korean.chs.bde4.mp4,2009,"Break (55939, 2009)",语言,Korean,en,50475《No Mercy》(2010),疑似当前条目匹配错，建议改用候选 50475《No Mercy》(2010)；注意文件名年份为 2009，与库中 2010 不一致，先确认影片本身是哪一部
+5584,突变,No Mercy,2010,no.mercy.2009.hd1080p.x264.aac.korean.chs.bde4.mp4,2009,"Break (55939, 2009)",国别,South Korea,Germany,50475《No Mercy》(2010),疑似当前条目匹配错，建议改用候选 50475《No Mercy》(2010)；注意文件名年份为 2009，与库中 2010 不一致，先确认影片本身是哪一部
+5584,突变,No Mercy,2010,no.mercy.2009.hd1080p.x264.aac.korean.chs.bde4.mp4,2009,"Break (55939, 2009)",导演,Hyeong-Joon Kim,Matthias Olof Eich,50475《No Mercy》(2010),疑似当前条目匹配错，建议改用候选 50475《No Mercy》(2010)；注意文件名年份为 2009，与库中 2010 不一致，先确认影片本身是哪一部
+5584,突变,No Mercy,2010,no.mercy.2009.hd1080p.x264.aac.korean.chs.bde4.mp4,2009,"Break (55939, 2009)",片长,123分钟,87分钟,50475《No Mercy》(2010),疑似当前条目匹配错，建议改用候选 50475《No Mercy》(2010)；注意文件名年份为 2009，与库中 2010 不一致，先确认影片本身是哪一部
+5704,青少年哪吒,Rebels of the Neon God,1992,rebels of the neon god.[青少年哪吒].1992.mkv,1992,"Rebels of the Neon God (57564, 1994)",年份,1992,1994,,未找到更优候选，请人工确认库中信息或当前条目
+5704,青少年哪吒,Rebels of the Neon God,1992,rebels of the neon god.[青少年哪吒].1992.mkv,1992,"Rebels of the Neon God (57564, 1994)",语言,Mandarin,zh,,未找到更优候选，请人工确认库中信息或当前条目
+5704,青少年哪吒,Rebels of the Neon God,1992,rebels of the neon god.[青少年哪吒].1992.mkv,1992,"Rebels of the Neon God (57564, 1994)",导演,Ming-Liang Tsai,Tsai Ming-liang,,未找到更优候选，请人工确认库中信息或当前条目
+5730,女人花,Leila,1997,leila (1997) (1080p bluray x265 afm72).mkv,1997,"Leila (45899, 1999)",年份,1997,1999,,未找到更优候选，请人工确认库中信息或当前条目
+5829,永不放弃,Door to Door,2002,door.to.door.2009.tvrip.divx.avi,2009,"Door To Door (225634, 2009)",年份,2002,2009,41712《Door to Door》(2002),疑似当前条目匹配错，建议改用候选 41712《Door to Door》(2002)；注意文件名年份为 2009，与库中 2002 不一致，先确认影片本身是哪一部
+5829,永不放弃,Door to Door,2002,door.to.door.2009.tvrip.divx.avi,2009,"Door To Door (225634, 2009)",IMDb编号,tt0274468,tt1523435,41712《Door to Door》(2002),疑似当前条目匹配错，建议改用候选 41712《Door to Door》(2002)；注意文件名年份为 2009，与库中 2002 不一致，先确认影片本身是哪一部
+5829,永不放弃,Door to Door,2002,door.to.door.2009.tvrip.divx.avi,2009,"Door To Door (225634, 2009)",语言,English,ja,41712《Door to Door》(2002),疑似当前条目匹配错，建议改用候选 41712《Door to Door》(2002)；注意文件名年份为 2009，与库中 2002 不一致，先确认影片本身是哪一部
+5829,永不放弃,Door to Door,2002,door.to.door.2009.tvrip.divx.avi,2009,"Door To Door (225634, 2009)",导演,Steven Schachter,Ken Yoshida,41712《Door to Door》(2002),疑似当前条目匹配错，建议改用候选 41712《Door to Door》(2002)；注意文件名年份为 2009，与库中 2002 不一致，先确认影片本身是哪一部
+5829,永不放弃,Door to Door,2002,door.to.door.2009.tvrip.divx.avi,2009,"Door To Door (225634, 2009)",片长,90分钟,123分钟,41712《Door to Door》(2002),疑似当前条目匹配错，建议改用候选 41712《Door to Door》(2002)；注意文件名年份为 2009，与库中 2002 不一致，先确认影片本身是哪一部
+5905,超时空佳丽选拔,Audition,1999,audition.[切肤之爱].1999.bd720p.日语中字.mp4,1999,"Auditions from Beyond (29545, 1999)",IMDb编号,tt0235198,tt0225126,11075《Audition》(2000),疑似当前条目匹配错，建议改用候选 11075《Audition》(2000)
+5905,超时空佳丽选拔,Audition,1999,audition.[切肤之爱].1999.bd720p.日语中字.mp4,1999,"Auditions from Beyond (29545, 1999)",语言,Japanese,en,11075《Audition》(2000),疑似当前条目匹配错，建议改用候选 11075《Audition》(2000)
+5905,超时空佳丽选拔,Audition,1999,audition.[切肤之爱].1999.bd720p.日语中字.mp4,1999,"Auditions from Beyond (29545, 1999)",国别,Japan,United States,11075《Audition》(2000),疑似当前条目匹配错，建议改用候选 11075《Audition》(2000)
+5905,超时空佳丽选拔,Audition,1999,audition.[切肤之爱].1999.bd720p.日语中字.mp4,1999,"Auditions from Beyond (29545, 1999)",导演,Takashi Miike,"Reed Richmond, Charles Band",11075《Audition》(2000),疑似当前条目匹配错，建议改用候选 11075《Audition》(2000)
+5905,超时空佳丽选拔,Audition,1999,audition.[切肤之爱].1999.bd720p.日语中字.mp4,1999,"Auditions from Beyond (29545, 1999)",片长,115分钟,88分钟,11075《Audition》(2000),疑似当前条目匹配错，建议改用候选 11075《Audition》(2000)
+6084,宇宙から来た美少女 SOLDIER COP アミ＆レイミ,Beautiful Girls,1996,beautiful girls.[1992].[美丽佳人].bd中字高清1280高清.rmvb,1992,"Beautiful Girls From Outer Space SOLDIER COP Ami & Reimi (935373, 1992)",年份,1996,1992,9283《Beautiful Girls》(1996),疑似当前条目匹配错，建议改用候选 9283《Beautiful Girls》(1996)；注意文件名年份为 1992，与库中 1996 不一致，先确认影片本身是哪一部
+6084,宇宙から来た美少女 SOLDIER COP アミ＆レイミ,Beautiful Girls,1996,beautiful girls.[1992].[美丽佳人].bd中字高清1280高清.rmvb,1992,"Beautiful Girls From Outer Space SOLDIER COP Ami & Reimi (935373, 1992)",语言,English,ja,9283《Beautiful Girls》(1996),疑似当前条目匹配错，建议改用候选 9283《Beautiful Girls》(1996)；注意文件名年份为 1992，与库中 1996 不一致，先确认影片本身是哪一部
+6084,宇宙から来た美少女 SOLDIER COP アミ＆レイミ,Beautiful Girls,1996,beautiful girls.[1992].[美丽佳人].bd中字高清1280高清.rmvb,1992,"Beautiful Girls From Outer Space SOLDIER COP Ami & Reimi (935373, 1992)",导演,Ted Demme,Yamasaki Isomi,9283《Beautiful Girls》(1996),疑似当前条目匹配错，建议改用候选 9283《Beautiful Girls》(1996)；注意文件名年份为 1992，与库中 1996 不一致，先确认影片本身是哪一部
+6125,鬼畜,The Demon,1979,the.demon.1978.1080p.bluray.x264-wiki.mp4,1978,"The Demon (137172, 1978)",IMDb编号,tt0074390,tt0202434,313466《Demon Strike》(1979),未找到更优候选（最佳 313466《Demon Strike》(1979)），请人工确认；注意文件名年份为 1978，与库中 1979 不一致，先确认影片本身是哪一部
+6125,鬼畜,The Demon,1979,the.demon.1978.1080p.bluray.x264-wiki.mp4,1978,"The Demon (137172, 1978)",语言,English,ja,313466《Demon Strike》(1979),未找到更优候选（最佳 313466《Demon Strike》(1979)），请人工确认；注意文件名年份为 1978，与库中 1979 不一致，先确认影片本身是哪一部
+6125,鬼畜,The Demon,1979,the.demon.1978.1080p.bluray.x264-wiki.mp4,1978,"The Demon (137172, 1978)",国别,South Africa,Japan,313466《Demon Strike》(1979),未找到更优候选（最佳 313466《Demon Strike》(1979)），请人工确认；注意文件名年份为 1978，与库中 1979 不一致，先确认影片本身是哪一部
+6125,鬼畜,The Demon,1979,the.demon.1978.1080p.bluray.x264-wiki.mp4,1978,"The Demon (137172, 1978)",导演,Percival Rubens,Yoshitarō Nomura,313466《Demon Strike》(1979),未找到更优候选（最佳 313466《Demon Strike》(1979)），请人工确认；注意文件名年份为 1978，与库中 1979 不一致，先确认影片本身是哪一部
+6342,Schatten der Zeit,Schatten der Zeit,2005,shadows of  time.avi,,"Shadows of Time (37471, 2005)",片名,Schatten der Zeit,Shadows of Time,,未找到更优候选，请人工确认库中信息或当前条目
+6342,Schatten der Zeit,Schatten der Zeit,2005,shadows of  time.avi,,"Shadows of Time (37471, 2005)",语言,Bangla,bn,,未找到更优候选，请人工确认库中信息或当前条目
+6356,一个都不能走,A Report on the Party and Guests,1966,o slavnosti a hostech.avi,,"A Report on the Party and the Guests (666232, 2020)",年份,1966,2020,105348《The Party and the Guests》(1966),疑似当前条目匹配错，建议改用候选 105348《The Party and the Guests》(1966)
+6356,一个都不能走,A Report on the Party and Guests,1966,o slavnosti a hostech.avi,,"A Report on the Party and the Guests (666232, 2020)",IMDb编号,tt0063371,tt13011526,105348《The Party and the Guests》(1966),疑似当前条目匹配错，建议改用候选 105348《The Party and the Guests》(1966)
+6356,一个都不能走,A Report on the Party and Guests,1966,o slavnosti a hostech.avi,,"A Report on the Party and the Guests (666232, 2020)",语言,Czech,da,105348《The Party and the Guests》(1966),疑似当前条目匹配错，建议改用候选 105348《The Party and the Guests》(1966)
+6356,一个都不能走,A Report on the Party and Guests,1966,o slavnosti a hostech.avi,,"A Report on the Party and the Guests (666232, 2020)",国别,Czechoslovakia,Denmark,105348《The Party and the Guests》(1966),疑似当前条目匹配错，建议改用候选 105348《The Party and the Guests》(1966)
+6356,一个都不能走,A Report on the Party and Guests,1966,o slavnosti a hostech.avi,,"A Report on the Party and the Guests (666232, 2020)",导演,Jan Nemec,Søren Peter Langkjær Bojsen,105348《The Party and the Guests》(1966),疑似当前条目匹配错，建议改用候选 105348《The Party and the Guests》(1966)
+6357,诺斯费拉图：夜晚的幽灵,Nosferatu,1922,nosferatu.the.vampyre.1979.1080p.bluray.h264.aac-rarbg.mp4,1979,"Nosferatu the Vampyre (6404, 1979)",年份,1922,1979,653《Nosferatu》(1922),疑似当前条目匹配错，建议改用候选 653《Nosferatu》(1922)；注意文件名年份为 1979，与库中 1922 不一致，先确认影片本身是哪一部
+6357,诺斯费拉图：夜晚的幽灵,Nosferatu,1922,nosferatu.the.vampyre.1979.1080p.bluray.h264.aac-rarbg.mp4,1979,"Nosferatu the Vampyre (6404, 1979)",IMDb编号,tt0013442,tt0079641,653《Nosferatu》(1922),疑似当前条目匹配错，建议改用候选 653《Nosferatu》(1922)；注意文件名年份为 1979，与库中 1922 不一致，先确认影片本身是哪一部
+6357,诺斯费拉图：夜晚的幽灵,Nosferatu,1922,nosferatu.the.vampyre.1979.1080p.bluray.h264.aac-rarbg.mp4,1979,"Nosferatu the Vampyre (6404, 1979)",导演,F.W. Murnau,Werner Herzog,653《Nosferatu》(1922),疑似当前条目匹配错，建议改用候选 653《Nosferatu》(1922)；注意文件名年份为 1979，与库中 1922 不一致，先确认影片本身是哪一部
+6402,美式晚宴,Dinner in America,2020,dinner.in.america.2020.brrip.xvid.ac3-xvid.avi,2020,"Dinner in America (653664, 2022)",年份,2020,2022,,未找到更优候选，请人工确认库中信息或当前条目
+6453,少棒闯天下之小小远征军,The Bad News Bears,1976,the.bad.news.bears.1979.ws.dvdrip.ac3.x264-rekode.mkv,1979,"The Bad News Bears Go to Japan (66946, 1978)",年份,1976,1978,23479《The Bad News Bears》(1976),疑似当前条目匹配错，建议改用候选 23479《The Bad News Bears》(1976)；注意文件名年份为 1979，与库中 1976 不一致，先确认影片本身是哪一部
+6453,少棒闯天下之小小远征军,The Bad News Bears,1976,the.bad.news.bears.1979.ws.dvdrip.ac3.x264-rekode.mkv,1979,"The Bad News Bears Go to Japan (66946, 1978)",IMDb编号,tt0074174,tt0077199,23479《The Bad News Bears》(1976),疑似当前条目匹配错，建议改用候选 23479《The Bad News Bears》(1976)；注意文件名年份为 1979，与库中 1976 不一致，先确认影片本身是哪一部
+6453,少棒闯天下之小小远征军,The Bad News Bears,1976,the.bad.news.bears.1979.ws.dvdrip.ac3.x264-rekode.mkv,1979,"The Bad News Bears Go to Japan (66946, 1978)",导演,Michael Ritchie,John Berry,23479《The Bad News Bears》(1976),疑似当前条目匹配错，建议改用候选 23479《The Bad News Bears》(1976)；注意文件名年份为 1979，与库中 1976 不一致，先确认影片本身是哪一部
+6571,目击事件,The Sight,2015,drishyam.the.sight.[视觉].2015.bd720p.中英双字.mp4,2015,"The Sighting (333683, 2015)",IMDb编号,tt4430212,tt3249034,352173《Drishyam》(2015),疑似当前条目匹配错，建议改用候选 352173《Drishyam》(2015)
+6571,目击事件,The Sight,2015,drishyam.the.sight.[视觉].2015.bd720p.中英双字.mp4,2015,"The Sighting (333683, 2015)",语言,Hindi,en,352173《Drishyam》(2015),疑似当前条目匹配错，建议改用候选 352173《Drishyam》(2015)
+6571,目击事件,The Sight,2015,drishyam.the.sight.[视觉].2015.bd720p.中英双字.mp4,2015,"The Sighting (333683, 2015)",国别,India,United States,352173《Drishyam》(2015),疑似当前条目匹配错，建议改用候选 352173《Drishyam》(2015)
+6571,目击事件,The Sight,2015,drishyam.the.sight.[视觉].2015.bd720p.中英双字.mp4,2015,"The Sighting (333683, 2015)",导演,Nishikant Kamat,Doug Dezzani,352173《Drishyam》(2015),疑似当前条目匹配错，建议改用候选 352173《Drishyam》(2015)
+6571,目击事件,The Sight,2015,drishyam.the.sight.[视觉].2015.bd720p.中英双字.mp4,2015,"The Sighting (333683, 2015)",片长,163分钟,81分钟,352173《Drishyam》(2015),疑似当前条目匹配错，建议改用候选 352173《Drishyam》(2015)
+6628,格里芬与菲尼克斯,Griffin and Phoenix,1976,griffin.and.phoenix.2006.1080p.webrip.dd5.1.x264-fgt.mkv,2006,"Griffin & Phoenix (15534, 2006)",年份,1976,2006,252735《Griffin and Phoenix》(1976),疑似当前条目匹配错，建议改用候选 252735《Griffin and Phoenix》(1976)；注意文件名年份为 2006，与库中 1976 不一致，先确认影片本身是哪一部
+6628,格里芬与菲尼克斯,Griffin and Phoenix,1976,griffin.and.phoenix.2006.1080p.webrip.dd5.1.x264-fgt.mkv,2006,"Griffin & Phoenix (15534, 2006)",IMDb编号,tt0074592,tt0460812,252735《Griffin and Phoenix》(1976),疑似当前条目匹配错，建议改用候选 252735《Griffin and Phoenix》(1976)；注意文件名年份为 2006，与库中 1976 不一致，先确认影片本身是哪一部
+6628,格里芬与菲尼克斯,Griffin and Phoenix,1976,griffin.and.phoenix.2006.1080p.webrip.dd5.1.x264-fgt.mkv,2006,"Griffin & Phoenix (15534, 2006)",导演,Daryl Duke,Ed Stone,252735《Griffin and Phoenix》(1976),疑似当前条目匹配错，建议改用候选 252735《Griffin and Phoenix》(1976)；注意文件名年份为 2006，与库中 1976 不一致，先确认影片本身是哪一部
+6671,纽伦堡,Nuremberg,2000,[纽伦堡审判].nuremberg.2000.cd1.ac3.ws.dvdrip.xvid-finale.avi,2000,"Nuremberg (1214931, 2025)",年份,2000,2025,,未找到更优候选，请人工确认库中信息或当前条目
+6671,纽伦堡,Nuremberg,2000,[纽伦堡审判].nuremberg.2000.cd1.ac3.ws.dvdrip.xvid-finale.avi,2000,"Nuremberg (1214931, 2025)",IMDb编号,tt0208629,tt29567915,,未找到更优候选，请人工确认库中信息或当前条目
+6671,纽伦堡,Nuremberg,2000,[纽伦堡审判].nuremberg.2000.cd1.ac3.ws.dvdrip.xvid-finale.avi,2000,"Nuremberg (1214931, 2025)",片长,180分钟,149分钟,,未找到更优候选，请人工确认库中信息或当前条目
+6676,灵动：鬼影实录,Paranormal Activity,2007,[灵动：鬼影实录].paranormal.activity.limited.dvdrip.xvid-jumanji.avi,,"Paranormal Activity (23827, 2009)",年份,2007,2009,,未找到更优候选，请人工确认库中信息或当前条目
+6767,爱的新世界,Tokyo Decadence,1992,tokyo.decadence.[堕落东京].[德版.未删节].1992.bd.1080p.x265.10bit.aac.japanese.内封中简-ffansbd.mkv,1992,"A New Love in Tokyo (108433, 1994)",年份,1992,1994,,未找到更优候选，请人工确认库中信息或当前条目
+6767,爱的新世界,Tokyo Decadence,1992,tokyo.decadence.[堕落东京].[德版.未删节].1992.bd.1080p.x265.10bit.aac.japanese.内封中简-ffansbd.mkv,1992,"A New Love in Tokyo (108433, 1994)",IMDb编号,tt0105622,tt0109059,,未找到更优候选，请人工确认库中信息或当前条目
+6767,爱的新世界,Tokyo Decadence,1992,tokyo.decadence.[堕落东京].[德版.未删节].1992.bd.1080p.x265.10bit.aac.japanese.内封中简-ffansbd.mkv,1992,"A New Love in Tokyo (108433, 1994)",导演,Ryû Murakami,Banmei Takahashi,,未找到更优候选，请人工确认库中信息或当前条目
+7012,猛犸复活,Mammoth,2009,[猛犸象].mammoth.2008.x264.dts-waf.mkv,2008,"Mammoth (41419, 2006)",年份,2009,2006,33974《Mammoth》(2009),疑似当前条目匹配错，建议改用候选 33974《Mammoth》(2009)；注意文件名年份为 2008，与库中 2009 不一致，先确认影片本身是哪一部
+7012,猛犸复活,Mammoth,2009,[猛犸象].mammoth.2008.x264.dts-waf.mkv,2008,"Mammoth (41419, 2006)",IMDb编号,tt1038043,tt0487037,33974《Mammoth》(2009),疑似当前条目匹配错，建议改用候选 33974《Mammoth》(2009)；注意文件名年份为 2008，与库中 2009 不一致，先确认影片本身是哪一部
+7012,猛犸复活,Mammoth,2009,[猛犸象].mammoth.2008.x264.dts-waf.mkv,2008,"Mammoth (41419, 2006)",导演,Lukas Moodysson,Abram Cox,33974《Mammoth》(2009),疑似当前条目匹配错，建议改用候选 33974《Mammoth》(2009)；注意文件名年份为 2008，与库中 2009 不一致，先确认影片本身是哪一部
+7012,猛犸复活,Mammoth,2009,[猛犸象].mammoth.2008.x264.dts-waf.mkv,2008,"Mammoth (41419, 2006)",片长,125分钟,90分钟,33974《Mammoth》(2009),疑似当前条目匹配错，建议改用候选 33974《Mammoth》(2009)；注意文件名年份为 2008，与库中 2009 不一致，先确认影片本身是哪一部
+7030,坠入,The Fall,2006,[坠入].the.fall.2006.limited.dvdrip.xvid-nodlabs.cd1.avi,2006,"The Fall (14784, 2008)",年份,2006,2008,,未找到更优候选，请人工确认库中信息或当前条目
+7100,龙争虎斗,Ejdeha Vared Mishavad!,2016,a.dragon.arrives.[龙来了].2016.hd720p.x264.aac.farsi.chs.mp4,2016,"Enter the Dragon (9461, 1973)",年份,2016,1973,,未找到更优候选，请人工确认库中信息或当前条目
+7100,龙争虎斗,Ejdeha Vared Mishavad!,2016,a.dragon.arrives.[龙来了].2016.hd720p.x264.aac.farsi.chs.mp4,2016,"Enter the Dragon (9461, 1973)",IMDb编号,tt5463378,tt0070034,,未找到更优候选，请人工确认库中信息或当前条目
+7100,龙争虎斗,Ejdeha Vared Mishavad!,2016,a.dragon.arrives.[龙来了].2016.hd720p.x264.aac.farsi.chs.mp4,2016,"Enter the Dragon (9461, 1973)",语言,Persian,en,,未找到更优候选，请人工确认库中信息或当前条目
+7100,龙争虎斗,Ejdeha Vared Mishavad!,2016,a.dragon.arrives.[龙来了].2016.hd720p.x264.aac.farsi.chs.mp4,2016,"Enter the Dragon (9461, 1973)",国别,Iran,"Hong Kong SAR China, United States",,未找到更优候选，请人工确认库中信息或当前条目
+7100,龙争虎斗,Ejdeha Vared Mishavad!,2016,a.dragon.arrives.[龙来了].2016.hd720p.x264.aac.farsi.chs.mp4,2016,"Enter the Dragon (9461, 1973)",导演,Mani Haghighi,Robert Clouse,,未找到更优候选，请人工确认库中信息或当前条目
+7294,玛尔塔,Martha,1974,martha.[玛尔塔].1974.german.1080p.bluray.h264.aac-vxt.mp4,1974,"Martha (1165994, 1974)",IMDb编号,tt0070374,tt1661406,10311《Martha》(1974),疑似当前条目匹配错，建议改用候选 10311《Martha》(1974)
+7294,玛尔塔,Martha,1974,martha.[玛尔塔].1974.german.1080p.bluray.h264.aac-vxt.mp4,1974,"Martha (1165994, 1974)",语言,German,nl,10311《Martha》(1974),疑似当前条目匹配错，建议改用候选 10311《Martha》(1974)
+7294,玛尔塔,Martha,1974,martha.[玛尔塔].1974.german.1080p.bluray.h264.aac-vxt.mp4,1974,"Martha (1165994, 1974)",国别,West Germany,Netherlands,10311《Martha》(1974),疑似当前条目匹配错，建议改用候选 10311《Martha》(1974)
+7294,玛尔塔,Martha,1974,martha.[玛尔塔].1974.german.1080p.bluray.h264.aac-vxt.mp4,1974,"Martha (1165994, 1974)",导演,Rainer Werner Fassbinder,Berend Boudewijn,10311《Martha》(1974),疑似当前条目匹配错，建议改用候选 10311《Martha》(1974)
+7294,玛尔塔,Martha,1974,martha.[玛尔塔].1974.german.1080p.bluray.h264.aac-vxt.mp4,1974,"Martha (1165994, 1974)",片长,116分钟,57分钟,10311《Martha》(1974),疑似当前条目匹配错，建议改用候选 10311《Martha》(1974)
+7361,铁达尼邮轮沉浸记,Titanic,1997,titanic.[铁达尼邮轮沉浸记].1953.1080p.bluray.x265-rarbg.mp4,1953,"Titanic (16535, 1953)",年份,1997,1953,597《Titanic》(1997),疑似当前条目匹配错，建议改用候选 597《Titanic》(1997)；注意文件名年份为 1953，与库中 1997 不一致，先确认影片本身是哪一部
+7361,铁达尼邮轮沉浸记,Titanic,1997,titanic.[铁达尼邮轮沉浸记].1953.1080p.bluray.x265-rarbg.mp4,1953,"Titanic (16535, 1953)",IMDb编号,tt0120338,tt0046435,597《Titanic》(1997),疑似当前条目匹配错，建议改用候选 597《Titanic》(1997)；注意文件名年份为 1953，与库中 1997 不一致，先确认影片本身是哪一部
+7361,铁达尼邮轮沉浸记,Titanic,1997,titanic.[铁达尼邮轮沉浸记].1953.1080p.bluray.x265-rarbg.mp4,1953,"Titanic (16535, 1953)",导演,James Cameron,Jean Negulesco,597《Titanic》(1997),疑似当前条目匹配错，建议改用候选 597《Titanic》(1997)；注意文件名年份为 1953，与库中 1997 不一致，先确认影片本身是哪一部
+7361,铁达尼邮轮沉浸记,Titanic,1997,titanic.[铁达尼邮轮沉浸记].1953.1080p.bluray.x265-rarbg.mp4,1953,"Titanic (16535, 1953)",片长,194分钟,98分钟,597《Titanic》(1997),疑似当前条目匹配错，建议改用候选 597《Titanic》(1997)；注意文件名年份为 1953，与库中 1997 不一致，先确认影片本身是哪一部
+7383,万箭穿心,Feng Shui,2004,feng shui.[万箭穿心].2012.hd国语中字1024高清.mkv,2012,"Feng Shui (265439, 2012)",年份,2004,2012,127642《Feng Shui》(2004),疑似当前条目匹配错，建议改用候选 127642《Feng Shui》(2004)；注意文件名年份为 2012，与库中 2004 不一致，先确认影片本身是哪一部
+7383,万箭穿心,Feng Shui,2004,feng shui.[万箭穿心].2012.hd国语中字1024高清.mkv,2012,"Feng Shui (265439, 2012)",IMDb编号,tt0430082,tt2513344,127642《Feng Shui》(2004),疑似当前条目匹配错，建议改用候选 127642《Feng Shui》(2004)；注意文件名年份为 2012，与库中 2004 不一致，先确认影片本身是哪一部
+7383,万箭穿心,Feng Shui,2004,feng shui.[万箭穿心].2012.hd国语中字1024高清.mkv,2012,"Feng Shui (265439, 2012)",语言,Filipino,zh,127642《Feng Shui》(2004),疑似当前条目匹配错，建议改用候选 127642《Feng Shui》(2004)；注意文件名年份为 2012，与库中 2004 不一致，先确认影片本身是哪一部
+7383,万箭穿心,Feng Shui,2004,feng shui.[万箭穿心].2012.hd国语中字1024高清.mkv,2012,"Feng Shui (265439, 2012)",国别,Philippines,China,127642《Feng Shui》(2004),疑似当前条目匹配错，建议改用候选 127642《Feng Shui》(2004)；注意文件名年份为 2012，与库中 2004 不一致，先确认影片本身是哪一部
+7383,万箭穿心,Feng Shui,2004,feng shui.[万箭穿心].2012.hd国语中字1024高清.mkv,2012,"Feng Shui (265439, 2012)",导演,Chito S. Roño,Jing Wang,127642《Feng Shui》(2004),疑似当前条目匹配错，建议改用候选 127642《Feng Shui》(2004)；注意文件名年份为 2012，与库中 2004 不一致，先确认影片本身是哪一部
+7388,红辣椒,Paprika,1991,paprika.[红辣椒].1991.bd.1080p.x265.10bit.aac.italian.内封特效中英双字-ffansbd.mkv,1991,"Paprika (4977, 2006)",年份,1991,2006,,未找到更优候选，请人工确认库中信息或当前条目
+7388,红辣椒,Paprika,1991,paprika.[红辣椒].1991.bd.1080p.x265.10bit.aac.italian.内封特效中英双字-ffansbd.mkv,1991,"Paprika (4977, 2006)",IMDb编号,tt0098063,tt0851578,,未找到更优候选，请人工确认库中信息或当前条目
+7388,红辣椒,Paprika,1991,paprika.[红辣椒].1991.bd.1080p.x265.10bit.aac.italian.内封特效中英双字-ffansbd.mkv,1991,"Paprika (4977, 2006)",语言,Italian,ja,,未找到更优候选，请人工确认库中信息或当前条目
+7388,红辣椒,Paprika,1991,paprika.[红辣椒].1991.bd.1080p.x265.10bit.aac.italian.内封特效中英双字-ffansbd.mkv,1991,"Paprika (4977, 2006)",国别,Italy,Japan,,未找到更优候选，请人工确认库中信息或当前条目
+7388,红辣椒,Paprika,1991,paprika.[红辣椒].1991.bd.1080p.x265.10bit.aac.italian.内封特效中英双字-ffansbd.mkv,1991,"Paprika (4977, 2006)",导演,Tinto Brass,Satoshi Kon,,未找到更优候选，请人工确认库中信息或当前条目
+7499,芳华,Youth,2015,youth.[芳华].2017.hd720p.x264.aac.mandarin.chs.mp4,2017,"Youth (457251, 2017)",年份,2015,2017,310593《Youth》(2015),疑似当前条目匹配错，建议改用候选 310593《Youth》(2015)；注意文件名年份为 2017，与库中 2015 不一致，先确认影片本身是哪一部
+7499,芳华,Youth,2015,youth.[芳华].2017.hd720p.x264.aac.mandarin.chs.mp4,2017,"Youth (457251, 2017)",IMDb编号,tt3312830,tt6654316,310593《Youth》(2015),疑似当前条目匹配错，建议改用候选 310593《Youth》(2015)；注意文件名年份为 2017，与库中 2015 不一致，先确认影片本身是哪一部
+7499,芳华,Youth,2015,youth.[芳华].2017.hd720p.x264.aac.mandarin.chs.mp4,2017,"Youth (457251, 2017)",语言,English,zh,310593《Youth》(2015),疑似当前条目匹配错，建议改用候选 310593《Youth》(2015)；注意文件名年份为 2017，与库中 2015 不一致，先确认影片本身是哪一部
+7499,芳华,Youth,2015,youth.[芳华].2017.hd720p.x264.aac.mandarin.chs.mp4,2017,"Youth (457251, 2017)",导演,Paolo Sorrentino,Feng Xiaogang,310593《Youth》(2015),疑似当前条目匹配错，建议改用候选 310593《Youth》(2015)；注意文件名年份为 2017，与库中 2015 不一致，先确认影片本身是哪一部
+7511,天使行动2：火凤狂龙,Dong feng po,2010,dong feng po.[2010].[东风破bd粤语中字1024高清.rmvb,2010,"Iron Angels 2 (75694, 1988)",年份,2010,1988,,未找到更优候选，请人工确认库中信息或当前条目
+7511,天使行动2：火凤狂龙,Dong feng po,2010,dong feng po.[2010].[东风破bd粤语中字1024高清.rmvb,2010,"Iron Angels 2 (75694, 1988)",IMDb编号,tt1756487,tt0098474,,未找到更优候选，请人工确认库中信息或当前条目
+7511,天使行动2：火凤狂龙,Dong feng po,2010,dong feng po.[2010].[东风破bd粤语中字1024高清.rmvb,2010,"Iron Angels 2 (75694, 1988)",导演,"Clement Sze-Kit Cheng, Yan Yan Mak",Teresa Woo San,,未找到更优候选，请人工确认库中信息或当前条目
+7511,天使行动2：火凤狂龙,Dong feng po,2010,dong feng po.[2010].[东风破bd粤语中字1024高清.rmvb,2010,"Iron Angels 2 (75694, 1988)",片长,126分钟,97分钟,,未找到更优候选，请人工确认库中信息或当前条目
+7545,向日葵,Sunflower,2006,haebaragi.[2004].[向日葵.hd1280高清韩语中字.mp4,2004,"Sunflower (38019, 2005)",IMDb编号,tt0923714,tt0401808,49283《Sunflower》(2006),疑似当前条目匹配错，建议改用候选 49283《Sunflower》(2006)；注意文件名年份为 2004，与库中 2006 不一致，先确认影片本身是哪一部
+7545,向日葵,Sunflower,2006,haebaragi.[2004].[向日葵.hd1280高清韩语中字.mp4,2004,"Sunflower (38019, 2005)",语言,Korean,zh,49283《Sunflower》(2006),疑似当前条目匹配错，建议改用候选 49283《Sunflower》(2006)；注意文件名年份为 2004，与库中 2006 不一致，先确认影片本身是哪一部
+7545,向日葵,Sunflower,2006,haebaragi.[2004].[向日葵.hd1280高清韩语中字.mp4,2004,"Sunflower (38019, 2005)",国别,South Korea,China,49283《Sunflower》(2006),疑似当前条目匹配错，建议改用候选 49283《Sunflower》(2006)；注意文件名年份为 2004，与库中 2006 不一致，先确认影片本身是哪一部
+7545,向日葵,Sunflower,2006,haebaragi.[2004].[向日葵.hd1280高清韩语中字.mp4,2004,"Sunflower (38019, 2005)",导演,Seok-Beom Kang,Zhang Yang,49283《Sunflower》(2006),疑似当前条目匹配错，建议改用候选 49283《Sunflower》(2006)；注意文件名年份为 2004，与库中 2006 不一致，先确认影片本身是哪一部
+7581,失翼灵雀,Larks on a String,1969,skrivánci na nitir .[1969].[失翼灵雀 被拴住的云雀][dvd-rmvb][中文字幕].rmvb,1969,"Larks on a String (12078, 1990)",年份,1969,1990,,未找到更优候选，请人工确认库中信息或当前条目
+7581,失翼灵雀,Larks on a String,1969,skrivánci na nitir .[1969].[失翼灵雀 被拴住的云雀][dvd-rmvb][中文字幕].rmvb,1969,"Larks on a String (12078, 1990)",语言,Czech,cs,,未找到更优候选，请人工确认库中信息或当前条目
+7581,失翼灵雀,Larks on a String,1969,skrivánci na nitir .[1969].[失翼灵雀 被拴住的云雀][dvd-rmvb][中文字幕].rmvb,1969,"Larks on a String (12078, 1990)",导演,Jirí Menzel,Jiří Menzel,,未找到更优候选，请人工确认库中信息或当前条目
+7600,带一片风景走,Leaving Gracefully,2011,leaving gracefully.[2011].[带一片风景走dvd国语中字.rmvb,2011,"Leaving Gracefully (113946, 2011)",语言,Mandarin,zh,,未找到更优候选，请人工确认库中信息或当前条目
+7600,带一片风景走,Leaving Gracefully,2011,leaving gracefully.[2011].[带一片风景走dvd国语中字.rmvb,2011,"Leaving Gracefully (113946, 2011)",国别,Taiwan,China,,未找到更优候选，请人工确认库中信息或当前条目
+7600,带一片风景走,Leaving Gracefully,2011,leaving gracefully.[2011].[带一片风景走dvd国语中字.rmvb,2011,"Leaving Gracefully (113946, 2011)",导演,Chia-Chia Peng,Peng Chia-chia,,未找到更优候选，请人工确认库中信息或当前条目
+7601,我生命中的男人,The Happiest Thime Of My Life,2003,the happiest time of my life.[2003].[恋爱进行时_hd.mp4,2003,"The Man of My Life (12840, 2006)",年份,2003,2006,41091《...ing》(2003),疑似当前条目匹配错，建议改用候选 41091《...ing》(2003)
+7601,我生命中的男人,The Happiest Thime Of My Life,2003,the happiest time of my life.[2003].[恋爱进行时_hd.mp4,2003,"The Man of My Life (12840, 2006)",IMDb编号,tt0381838,tt0462683,41091《...ing》(2003),疑似当前条目匹配错，建议改用候选 41091《...ing》(2003)
+7601,我生命中的男人,The Happiest Thime Of My Life,2003,the happiest time of my life.[2003].[恋爱进行时_hd.mp4,2003,"The Man of My Life (12840, 2006)",语言,Korean,fr,41091《...ing》(2003),疑似当前条目匹配错，建议改用候选 41091《...ing》(2003)
+7601,我生命中的男人,The Happiest Thime Of My Life,2003,the happiest time of my life.[2003].[恋爱进行时_hd.mp4,2003,"The Man of My Life (12840, 2006)",国别,South Korea,France,41091《...ing》(2003),疑似当前条目匹配错，建议改用候选 41091《...ing》(2003)
+7601,我生命中的男人,The Happiest Thime Of My Life,2003,the happiest time of my life.[2003].[恋爱进行时_hd.mp4,2003,"The Man of My Life (12840, 2006)",导演,Eon-Hie Lee,Zabou Breitman,41091《...ing》(2003),疑似当前条目匹配错，建议改用候选 41091《...ing》(2003)
+7666,百鸟朝凤,Song of the Phoenix,2013,song of the phoenix.[2013].[百鸟朝凤.720p.hd国语中字.mkv,2013,"Song of the Phoenix (308924, 2016)",年份,2013,2016,,未找到更优候选，请人工确认库中信息或当前条目
+7666,百鸟朝凤,Song of the Phoenix,2013,song of the phoenix.[2013].[百鸟朝凤.720p.hd国语中字.mkv,2013,"Song of the Phoenix (308924, 2016)",导演,Tian-Ming Wu,Wu Tianming,,未找到更优候选，请人工确认库中信息或当前条目
+7733,雷贝格与塔可夫斯基：《潜行者》的反面,The Reverse,2009,rewers.[2009].[颠倒黑白bd中英双字1024高清.rmvb,2009,"Rerberg and Tarkovsky. The Reverse Side of 'Stalker' (182659, 2009)",IMDb编号,tt1514837,tt1373300,36405《Reverse》(2009),疑似当前条目匹配错，建议改用候选 36405《Reverse》(2009)
+7733,雷贝格与塔可夫斯基：《潜行者》的反面,The Reverse,2009,rewers.[2009].[颠倒黑白bd中英双字1024高清.rmvb,2009,"Rerberg and Tarkovsky. The Reverse Side of 'Stalker' (182659, 2009)",语言,Polish,ru,36405《Reverse》(2009),疑似当前条目匹配错，建议改用候选 36405《Reverse》(2009)
+7733,雷贝格与塔可夫斯基：《潜行者》的反面,The Reverse,2009,rewers.[2009].[颠倒黑白bd中英双字1024高清.rmvb,2009,"Rerberg and Tarkovsky. The Reverse Side of 'Stalker' (182659, 2009)",国别,Poland,Russia,36405《Reverse》(2009),疑似当前条目匹配错，建议改用候选 36405《Reverse》(2009)
+7733,雷贝格与塔可夫斯基：《潜行者》的反面,The Reverse,2009,rewers.[2009].[颠倒黑白bd中英双字1024高清.rmvb,2009,"Rerberg and Tarkovsky. The Reverse Side of 'Stalker' (182659, 2009)",导演,Borys Lankosz,Igor Maiboroda,36405《Reverse》(2009),疑似当前条目匹配错，建议改用候选 36405《Reverse》(2009)
+7733,雷贝格与塔可夫斯基：《潜行者》的反面,The Reverse,2009,rewers.[2009].[颠倒黑白bd中英双字1024高清.rmvb,2009,"Rerberg and Tarkovsky. The Reverse Side of 'Stalker' (182659, 2009)",片长,99分钟,140分钟,36405《Reverse》(2009),疑似当前条目匹配错，建议改用候选 36405《Reverse》(2009)
+7738,回到海岸,The Dark House,2009,the dark house.[2009].[黑暗之家bd中英双字1024高清.rmvb,2009,"The Dark House (32860, 2009)",IMDb编号,tt1485698,tt1388411,36142《The Dark House》(2009),疑似当前条目匹配错，建议改用候选 36142《The Dark House》(2009)
+7738,回到海岸,The Dark House,2009,the dark house.[2009].[黑暗之家bd中英双字1024高清.rmvb,2009,"The Dark House (32860, 2009)",语言,Polish,en,36142《The Dark House》(2009),疑似当前条目匹配错，建议改用候选 36142《The Dark House》(2009)
+7738,回到海岸,The Dark House,2009,the dark house.[2009].[黑暗之家bd中英双字1024高清.rmvb,2009,"The Dark House (32860, 2009)",国别,Poland,Netherlands,36142《The Dark House》(2009),疑似当前条目匹配错，建议改用候选 36142《The Dark House》(2009)
+7738,回到海岸,The Dark House,2009,the dark house.[2009].[黑暗之家bd中英双字1024高清.rmvb,2009,"The Dark House (32860, 2009)",导演,Wojciech Smarzowski,Will Koopman,36142《The Dark House》(2009),疑似当前条目匹配错，建议改用候选 36142《The Dark House》(2009)
+7744,过年好,Guo nian,1991,the spring festival.[1991].[过年hd国语1280高清.rmvb,1991,"The New Year's Eve Of Old Lee (382054, 2016)",年份,1991,2016,341564《The Spring Festival》(1991),疑似当前条目匹配错，建议改用候选 341564《The Spring Festival》(1991)
+7744,过年好,Guo nian,1991,the spring festival.[1991].[过年hd国语1280高清.rmvb,1991,"The New Year's Eve Of Old Lee (382054, 2016)",IMDb编号,tt0206313,tt5515022,341564《The Spring Festival》(1991),疑似当前条目匹配错，建议改用候选 341564《The Spring Festival》(1991)
+7744,过年好,Guo nian,1991,the spring festival.[1991].[过年hd国语1280高清.rmvb,1991,"The New Year's Eve Of Old Lee (382054, 2016)",导演,Jian-Zhong Huang,Gao Qunshu,341564《The Spring Festival》(1991),疑似当前条目匹配错，建议改用候选 341564《The Spring Festival》(1991)
+7753,不死鸟,Phoenix‎,2014,phoenix‎.[不死鸟].2014.bd1280超清中德双字.mp4,2014,"Phoenix (1525682, 2014)",语言,German,hu,254578《Phoenix》(2014),疑似当前条目匹配错，建议改用候选 254578《Phoenix》(2014)
+7753,不死鸟,Phoenix‎,2014,phoenix‎.[不死鸟].2014.bd1280超清中德双字.mp4,2014,"Phoenix (1525682, 2014)",导演,Christian Petzold,Desire Dubounet,254578《Phoenix》(2014),疑似当前条目匹配错，建议改用候选 254578《Phoenix》(2014)
+7809,你是下一个,You're Next,2011,you're next.[2011].[你是下一个.bd.720p.中英双字幕.rmvb,2011,"You're Next (83899, 2013)",年份,2011,2013,,未找到更优候选，请人工确认库中信息或当前条目
+8320,Scratch,Scratch,2001,scratch.[2015].[黑吃黑.hd.720p.英语中字.mkv,2015,"Scratch (350382, 2015)",年份,2001,2015,18984《Scratch》(2001),疑似当前条目匹配错，建议改用候选 18984《Scratch》(2001)；注意文件名年份为 2015，与库中 2001 不一致，先确认影片本身是哪一部
+8320,Scratch,Scratch,2001,scratch.[2015].[黑吃黑.hd.720p.英语中字.mkv,2015,"Scratch (350382, 2015)",IMDb编号,tt0143861,tt4270242,18984《Scratch》(2001),疑似当前条目匹配错，建议改用候选 18984《Scratch》(2001)；注意文件名年份为 2015，与库中 2001 不一致，先确认影片本身是哪一部
+8320,Scratch,Scratch,2001,scratch.[2015].[黑吃黑.hd.720p.英语中字.mkv,2015,"Scratch (350382, 2015)",国别,United States,Canada,18984《Scratch》(2001),疑似当前条目匹配错，建议改用候选 18984《Scratch》(2001)；注意文件名年份为 2015，与库中 2001 不一致，先确认影片本身是哪一部
+8320,Scratch,Scratch,2001,scratch.[2015].[黑吃黑.hd.720p.英语中字.mkv,2015,"Scratch (350382, 2015)",导演,Doug Pray,Sebastien Godron,18984《Scratch》(2001),疑似当前条目匹配错，建议改用候选 18984《Scratch》(2001)；注意文件名年份为 2015，与库中 2001 不一致，先确认影片本身是哪一部
+8361,枪王之王,Cheung wong,2000,double tap.[枪王].2000.bd1080p.国粤双语中字.mp4,2000,"Triple Tap (44245, 2010)",年份,2000,2010,,未找到更优候选，请人工确认库中信息或当前条目
+8361,枪王之王,Cheung wong,2000,double tap.[枪王].2000.bd1080p.国粤双语中字.mp4,2000,"Triple Tap (44245, 2010)",IMDb编号,tt0258489,tt1535495,,未找到更优候选，请人工确认库中信息或当前条目
+8361,枪王之王,Cheung wong,2000,double tap.[枪王].2000.bd1080p.国粤双语中字.mp4,2000,"Triple Tap (44245, 2010)",导演,Chi-Leung Law,Derek Yee Tung-Sing,,未找到更优候选，请人工确认库中信息或当前条目
+8403,暴风骤雨,Feng bao,2013,firestorm.[2013].[风暴.hd.720p.国语中字.rmvb,2013,"Bao feng zhou yu (836744, 1961)",年份,2013,1961,,未找到更优候选，请人工确认库中信息或当前条目
+8403,暴风骤雨,Feng bao,2013,firestorm.[2013].[风暴.hd.720p.国语中字.rmvb,2013,"Bao feng zhou yu (836744, 1961)",IMDb编号,tt3341072,tt6619606,,未找到更优候选，请人工确认库中信息或当前条目
+8403,暴风骤雨,Feng bao,2013,firestorm.[2013].[风暴.hd.720p.国语中字.rmvb,2013,"Bao feng zhou yu (836744, 1961)",语言,Cantonese,zh,,未找到更优候选，请人工确认库中信息或当前条目
+8403,暴风骤雨,Feng bao,2013,firestorm.[2013].[风暴.hd.720p.国语中字.rmvb,2013,"Bao feng zhou yu (836744, 1961)",导演,Alan Yuen,Xie Tieli,,未找到更优候选，请人工确认库中信息或当前条目
+8473,西伯利亚，我的爱,Monamour,2006,无,,"Siberia, Monamour (80670, 2011)",年份,2006,2011,,未找到更优候选，请人工确认库中信息或当前条目
+8473,西伯利亚，我的爱,Monamour,2006,无,,"Siberia, Monamour (80670, 2011)",IMDb编号,tt0480919,tt1823202,,未找到更优候选，请人工确认库中信息或当前条目
+8473,西伯利亚，我的爱,Monamour,2006,无,,"Siberia, Monamour (80670, 2011)",语言,Italian,ru,,未找到更优候选，请人工确认库中信息或当前条目
+8473,西伯利亚，我的爱,Monamour,2006,无,,"Siberia, Monamour (80670, 2011)",国别,Italy,Russia,,未找到更优候选，请人工确认库中信息或当前条目
+8473,西伯利亚，我的爱,Monamour,2006,无,,"Siberia, Monamour (80670, 2011)",导演,Tinto Brass,Slava Ross,,未找到更优候选，请人工确认库中信息或当前条目
+8520,重振球风,Bong ga,2007,无,,"Gridiron Gang (9766, 2006)",IMDb编号,tt1045818,tt0421206,,未找到更优候选，请人工确认库中信息或当前条目
+8520,重振球风,Bong ga,2007,无,,"Gridiron Gang (9766, 2006)",语言,Cantonese,en,,未找到更优候选，请人工确认库中信息或当前条目
+8520,重振球风,Bong ga,2007,无,,"Gridiron Gang (9766, 2006)",国别,Hong Kong,United States,,未找到更优候选，请人工确认库中信息或当前条目
+8520,重振球风,Bong ga,2007,无,,"Gridiron Gang (9766, 2006)",导演,Chi-Leung Law,Phil Joanou,,未找到更优候选，请人工确认库中信息或当前条目
+8520,重振球风,Bong ga,2007,无,,"Gridiron Gang (9766, 2006)",片长,93分钟,126分钟,,未找到更优候选，请人工确认库中信息或当前条目
+8532,夺命手机,Echelon Conspiracy,2011,无,,"Echelon Conspiracy (16325, 2009)",年份,2011,2009,,未找到更优候选，请人工确认库中信息或当前条目
+8532,夺命手机,Echelon Conspiracy,2011,无,,"Echelon Conspiracy (16325, 2009)",导演,"Henry Todd, Greg Marcks",Greg Marcks,,未找到更优候选，请人工确认库中信息或当前条目
+8532,夺命手机,Echelon Conspiracy,2011,无,,"Echelon Conspiracy (16325, 2009)",片长,68分钟,105分钟,,未找到更优候选，请人工确认库中信息或当前条目
+8572,炎热的夜晚,One Night In The Supermarket,2009,无,,"In the Heat of the Night (10633, 1967)",年份,2009,1967,64377《One Night in Supermarket》(2009),疑似当前条目匹配错，建议改用候选 64377《One Night in Supermarket》(2009)
+8572,炎热的夜晚,One Night In The Supermarket,2009,无,,"In the Heat of the Night (10633, 1967)",IMDb编号,tt1514426,tt0061811,64377《One Night in Supermarket》(2009),疑似当前条目匹配错，建议改用候选 64377《One Night in Supermarket》(2009)
+8572,炎热的夜晚,One Night In The Supermarket,2009,无,,"In the Heat of the Night (10633, 1967)",语言,Chinese,en,64377《One Night in Supermarket》(2009),疑似当前条目匹配错，建议改用候选 64377《One Night in Supermarket》(2009)
+8572,炎热的夜晚,One Night In The Supermarket,2009,无,,"In the Heat of the Night (10633, 1967)",国别,China,United States,64377《One Night in Supermarket》(2009),疑似当前条目匹配错，建议改用候选 64377《One Night in Supermarket》(2009)
+8572,炎热的夜晚,One Night In The Supermarket,2009,无,,"In the Heat of the Night (10633, 1967)",导演,Qing Yang,Norman Jewison,64377《One Night in Supermarket》(2009),疑似当前条目匹配错，建议改用候选 64377《One Night in Supermarket》(2009)
+8703,达摩神功,Mo gong,2006,无,,"Grand Master Of Kung Fu (170380, 1981)",年份,2006,1981,14808《Battle of the Warriors》(2006),疑似当前条目匹配错，建议改用候选 14808《Battle of the Warriors》(2006)
+8703,达摩神功,Mo gong,2006,无,,"Grand Master Of Kung Fu (170380, 1981)",IMDb编号,tt0485863,tt0082470,14808《Battle of the Warriors》(2006),疑似当前条目匹配错，建议改用候选 14808《Battle of the Warriors》(2006)
+8703,达摩神功,Mo gong,2006,无,,"Grand Master Of Kung Fu (170380, 1981)",语言,Chinese,en,14808《Battle of the Warriors》(2006),疑似当前条目匹配错，建议改用候选 14808《Battle of the Warriors》(2006)
+8703,达摩神功,Mo gong,2006,无,,"Grand Master Of Kung Fu (170380, 1981)",导演,Chi Leung 'Jacob' Cheung,Godfrey Ho,14808《Battle of the Warriors》(2006),疑似当前条目匹配错，建议改用候选 14808《Battle of the Warriors》(2006)
+8740,太太的情人,Ching yan,2008,无,,"My Wife's Lover (82849, 1992)",年份,2008,1992,,未找到更优候选，请人工确认库中信息或当前条目
+8740,太太的情人,Ching yan,2008,无,,"My Wife's Lover (82849, 1992)",IMDb编号,tt1330525,tt0122182,,未找到更优候选，请人工确认库中信息或当前条目
+8740,太太的情人,Ching yan,2008,无,,"My Wife's Lover (82849, 1992)",导演,Dante Lam,Kevin Chu,,未找到更优候选，请人工确认库中信息或当前条目
+8740,太太的情人,Ching yan,2008,无,,"My Wife's Lover (82849, 1992)",片长,109分钟,83分钟,,未找到更优候选，请人工确认库中信息或当前条目
+8871,金枝玉叶2,Gam chi yuk yip,1994,无,,"Who's the Woman, Who's the Man? (133578, 1996)",年份,1994,1996,,未找到更优候选，请人工确认库中信息或当前条目
+8871,金枝玉叶2,Gam chi yuk yip,1994,无,,"Who's the Woman, Who's the Man? (133578, 1996)",IMDb编号,tt0109958,tt0116462,,未找到更优候选，请人工确认库中信息或当前条目
+8871,金枝玉叶2,Gam chi yuk yip,1994,无,,"Who's the Woman, Who's the Man? (133578, 1996)",导演,"Peter Ho-Sun Chan, Chi Lee",Peter Chan,,未找到更优候选，请人工确认库中信息或当前条目
+9184,肉体的恶魔,Devil In The Door Step,2000,无,,"Devil in the Flesh (35705, 1986)",年份,2000,1986,25838《Devils on the Doorstep》(2001),疑似当前条目匹配错，建议改用候选 25838《Devils on the Doorstep》(2001)
+9184,肉体的恶魔,Devil In The Door Step,2000,无,,"Devil in the Flesh (35705, 1986)",IMDb编号,tt0245929,tt0090944,25838《Devils on the Doorstep》(2001),疑似当前条目匹配错，建议改用候选 25838《Devils on the Doorstep》(2001)
+9184,肉体的恶魔,Devil In The Door Step,2000,无,,"Devil in the Flesh (35705, 1986)",语言,Chinese,it,25838《Devils on the Doorstep》(2001),疑似当前条目匹配错，建议改用候选 25838《Devils on the Doorstep》(2001)
+9184,肉体的恶魔,Devil In The Door Step,2000,无,,"Devil in the Flesh (35705, 1986)",国别,China,"France, Italy",25838《Devils on the Doorstep》(2001),疑似当前条目匹配错，建议改用候选 25838《Devils on the Doorstep》(2001)
+9184,肉体的恶魔,Devil In The Door Step,2000,无,,"Devil in the Flesh (35705, 1986)",导演,Wen Jiang,Marco Bellocchio,25838《Devils on the Doorstep》(2001),疑似当前条目匹配错，建议改用候选 25838《Devils on the Doorstep》(2001)
+9263,小城故事,Shuang Cheng Gu Shi,1991,双城故事dvd粤语中字数码修复版cd1.rmvb,,"The Story of a Small Town (316942, 1980)",年份,1991,1980,,未找到更优候选，请人工确认库中信息或当前条目
+9263,小城故事,Shuang Cheng Gu Shi,1991,双城故事dvd粤语中字数码修复版cd1.rmvb,,"The Story of a Small Town (316942, 1980)",IMDb编号,tt0102886,tt0314907,,未找到更优候选，请人工确认库中信息或当前条目
+9263,小城故事,Shuang Cheng Gu Shi,1991,双城故事dvd粤语中字数码修复版cd1.rmvb,,"The Story of a Small Town (316942, 1980)",语言,Cantonese,zh,,未找到更优候选，请人工确认库中信息或当前条目
+9263,小城故事,Shuang Cheng Gu Shi,1991,双城故事dvd粤语中字数码修复版cd1.rmvb,,"The Story of a Small Town (316942, 1980)",国别,Hong Kong,Taiwan,,未找到更优候选，请人工确认库中信息或当前条目
+9263,小城故事,Shuang Cheng Gu Shi,1991,双城故事dvd粤语中字数码修复版cd1.rmvb,,"The Story of a Small Town (316942, 1980)",导演,Peter Ho-Sun Chan,Lee Hsing,,未找到更优候选，请人工确认库中信息或当前条目
+9288,万尼亚舅舅,Uncle Vanya,1970,uncle_vanya_1970.mp4,,"Uncle Vanya (120192, 1970)",IMDb编号,tt0065671,tt0066504,143887《Uncle Vanya》(1970),疑似当前条目匹配错，建议改用候选 143887《Uncle Vanya》(1970)
+9288,万尼亚舅舅,Uncle Vanya,1970,uncle_vanya_1970.mp4,,"Uncle Vanya (120192, 1970)",语言,Russian,en,143887《Uncle Vanya》(1970),疑似当前条目匹配错，建议改用候选 143887《Uncle Vanya》(1970)
+9288,万尼亚舅舅,Uncle Vanya,1970,uncle_vanya_1970.mp4,,"Uncle Vanya (120192, 1970)",国别,Soviet Union,United Kingdom,143887《Uncle Vanya》(1970),疑似当前条目匹配错，建议改用候选 143887《Uncle Vanya》(1970)
+9288,万尼亚舅舅,Uncle Vanya,1970,uncle_vanya_1970.mp4,,"Uncle Vanya (120192, 1970)",导演,Andrey Konchalovskiy,Christopher Morahan,143887《Uncle Vanya》(1970),疑似当前条目匹配错，建议改用候选 143887《Uncle Vanya》(1970)
+9319,智慧树,Tree Of Knowledge,1981,Tree.of.Knowledge.1981.DANISH.1080p.WEBRip.AAC2.0.x264-NOGRP.mkv,1981,"Tree of Knowledge (453164, 1981)",IMDb编号,tt0082633,tt10840626,16029《Tree of Knowledge》(1981),疑似当前条目匹配错，建议改用候选 16029《Tree of Knowledge》(1981)
+9319,智慧树,Tree Of Knowledge,1981,Tree.of.Knowledge.1981.DANISH.1080p.WEBRip.AAC2.0.x264-NOGRP.mkv,1981,"Tree of Knowledge (453164, 1981)",语言,Danish,en,16029《Tree of Knowledge》(1981),疑似当前条目匹配错，建议改用候选 16029《Tree of Knowledge》(1981)
+9319,智慧树,Tree Of Knowledge,1981,Tree.of.Knowledge.1981.DANISH.1080p.WEBRip.AAC2.0.x264-NOGRP.mkv,1981,"Tree of Knowledge (453164, 1981)",国别,Denmark,United States,16029《Tree of Knowledge》(1981),疑似当前条目匹配错，建议改用候选 16029《Tree of Knowledge》(1981)
+9319,智慧树,Tree Of Knowledge,1981,Tree.of.Knowledge.1981.DANISH.1080p.WEBRip.AAC2.0.x264-NOGRP.mkv,1981,"Tree of Knowledge (453164, 1981)",导演,Nils Malmros,Larry Gottheim,16029《Tree of Knowledge》(1981),疑似当前条目匹配错，建议改用候选 16029《Tree of Knowledge》(1981)
+9319,智慧树,Tree Of Knowledge,1981,Tree.of.Knowledge.1981.DANISH.1080p.WEBRip.AAC2.0.x264-NOGRP.mkv,1981,"Tree of Knowledge (453164, 1981)",片长,110分钟,58分钟,16029《Tree of Knowledge》(1981),疑似当前条目匹配错，建议改用候选 16029《Tree of Knowledge》(1981)
+9341,最后一夜,Last Night,2010,last.night.1998.1080p.webrip.x264-rarbg.mp4,1998,"Last Night (16129, 1998)",年份,2010,1998,23830《Last Night》(2010),疑似当前条目匹配错，建议改用候选 23830《Last Night》(2010)；注意文件名年份为 1998，与库中 2010 不一致，先确认影片本身是哪一部
+9341,最后一夜,Last Night,2010,last.night.1998.1080p.webrip.x264-rarbg.mp4,1998,"Last Night (16129, 1998)",IMDb编号,tt1294688,tt0156729,23830《Last Night》(2010),疑似当前条目匹配错，建议改用候选 23830《Last Night》(2010)；注意文件名年份为 1998，与库中 2010 不一致，先确认影片本身是哪一部
+9341,最后一夜,Last Night,2010,last.night.1998.1080p.webrip.x264-rarbg.mp4,1998,"Last Night (16129, 1998)",导演,Massy Tadjedin,Don McKellar,23830《Last Night》(2010),疑似当前条目匹配错，建议改用候选 23830《Last Night》(2010)；注意文件名年份为 1998，与库中 2010 不一致，先确认影片本身是哪一部
+9343,拓荒者,Heartland,1979,Heartland.1979.1080p.WEBRip.x264-RARBG.mp4,1979,"Heartland (49427, 1981)",年份,1979,1981,,未找到更优候选，请人工确认库中信息或当前条目
+9428,小妇人,Little Women,1994,little.women.[小妇人].1994.bd-1080p.x264.aac.chs-99mp4.mp4,1994,"Little Women (331482, 2019)",年份,1994,2019,9587《Little Women》(1994),候选 9587《Little Women》(1994) 可能更合适，请对比后确认
+9429,外卖,Take Out,2004,Take.Out.2004.CHINESE.1080p.BluRay.H264.AAC-VXT.mp4,2004,"Take Out (37736, 2008)",年份,2004,2008,,未找到更优候选，请人工确认库中信息或当前条目
+9429,外卖,Take Out,2004,Take.Out.2004.CHINESE.1080p.BluRay.H264.AAC-VXT.mp4,2004,"Take Out (37736, 2008)",语言,Mandarin,zh,,未找到更优候选，请人工确认库中信息或当前条目
+9440,地铁惊魂,The Taking Of Pelham One Two Three,1974,The.Taking.of.Pelham.One.Two.Three.1974.REMASTERED.1080p.BluRay.x265-RARBG.mp4,1974,"The Taking of Pelham 1 2 3 (18487, 2009)",年份,1974,2009,8333《The Taking of Pelham One Two Three》(1974),候选 8333《The Taking of Pelham One Two Three》(1974) 可能更合适，请对比后确认
+9441,圣诞颂歌,A Christmas Carol,1999,A.Christmas.Carol.1999.1080p.WEBRip.x264-RARBG.mp4,1999,"A Christmas Carol (17979, 2009)",年份,1999,2009,16716《A Christmas Carol》(1999),候选 16716《A Christmas Carol》(1999) 可能更合适，请对比后确认
+9447,安娜的情欲,The Passion Of Anna,1969,The.Passion.of.Anna.1969.720p.BluRay.x264-DEPTH.mkv,1969,"The Passion of Anna Magnani (597899, 2019)",年份,1969,2019,42602《The Passion of Anna》(1969),候选 42602《The Passion of Anna》(1969) 可能更合适，请对比后确认
+9447,安娜的情欲,The Passion Of Anna,1969,The.Passion.of.Anna.1969.720p.BluRay.x264-DEPTH.mkv,1969,"The Passion of Anna Magnani (597899, 2019)",语言,Swedish,it,42602《The Passion of Anna》(1969),候选 42602《The Passion of Anna》(1969) 可能更合适，请对比后确认
+9447,安娜的情欲,The Passion Of Anna,1969,The.Passion.of.Anna.1969.720p.BluRay.x264-DEPTH.mkv,1969,"The Passion of Anna Magnani (597899, 2019)",国别,Sweden,"France, Italy",42602《The Passion of Anna》(1969),候选 42602《The Passion of Anna》(1969) 可能更合适，请对比后确认
+9447,安娜的情欲,The Passion Of Anna,1969,The.Passion.of.Anna.1969.720p.BluRay.x264-DEPTH.mkv,1969,"The Passion of Anna Magnani (597899, 2019)",片长,101分钟,52分钟,42602《The Passion of Anna》(1969),候选 42602《The Passion of Anna》(1969) 可能更合适，请对比后确认
+9448,帖木儿,Rise,2022,encore.2022.french.1080p.webrip.x264-vxt.mp4,2022,"Rise of the Conqueror (1207162, 2026)",年份,2022,2026,771077《Rise》(2022),候选 771077《Rise》(2022) 可能更合适，请对比后确认
+9448,帖木儿,Rise,2022,encore.2022.french.1080p.webrip.x264-vxt.mp4,2022,"Rise of the Conqueror (1207162, 2026)",语言,French,en,771077《Rise》(2022),候选 771077《Rise》(2022) 可能更合适，请对比后确认
+9452,还是觉得你最好2,Table For Six,2022,Table.For.Six.2022.CHINESE.1080p.WEBRip.x264-VXT.mp4,2022,"Table for Six 2 (1187970, 2024)",年份,2022,2024,851800《Table for Six》(2022),候选 851800《Table for Six》(2022) 可能更合适，请对比后确认
+9452,还是觉得你最好2,Table For Six,2022,Table.For.Six.2022.CHINESE.1080p.WEBRip.x264-VXT.mp4,2022,"Table for Six 2 (1187970, 2024)",导演,Sunny Chan Wing-Sun,Sunny Chan Wing-san,851800《Table for Six》(2022),候选 851800《Table for Six》(2022) 可能更合适，请对比后确认
+9468,领先者,The Front,1976,The.Front.1976.1080p.BluRay.H264.AAC-RARBG.mp4,1976,"The Front Runner (476764, 2018)",年份,1976,2018,1723《The Front》(1976),候选 1723《The Front》(1976) 可能更合适，请对比后确认
+9470,土耳其狂欢,Turkish Delight,1973,Turkish.Delight.1973.DUTCH.1080p.WEBRip.x264-VXT.mp4,1973,"Turkish Delight (1639308, 1927)",年份,1973,1927,21035《Turkish Delight》(1973),候选 21035《Turkish Delight》(1973) 可能更合适，请对比后确认
+9470,土耳其狂欢,Turkish Delight,1973,Turkish.Delight.1973.DUTCH.1080p.WEBRip.x264-VXT.mp4,1973,"Turkish Delight (1639308, 1927)",语言,Dutch,en,21035《Turkish Delight》(1973),候选 21035《Turkish Delight》(1973) 可能更合适，请对比后确认
+9470,土耳其狂欢,Turkish Delight,1973,Turkish.Delight.1973.DUTCH.1080p.WEBRip.x264-VXT.mp4,1973,"Turkish Delight (1639308, 1927)",国别,Netherlands,United States,21035《Turkish Delight》(1973),候选 21035《Turkish Delight》(1973) 可能更合适，请对比后确认
+9470,土耳其狂欢,Turkish Delight,1973,Turkish.Delight.1973.DUTCH.1080p.WEBRip.x264-VXT.mp4,1973,"Turkish Delight (1639308, 1927)",片长,108分钟,60分钟,21035《Turkish Delight》(1973),候选 21035《Turkish Delight》(1973) 可能更合适，请对比后确认
+9489,名人百态,Celebrity,1993,celebrity.[名人百态].1998.bd1080p.中英字幕.mkv,1998,"Celebrity (9466, 1998)",年份,1993,1998,1433786《Playboy Celebrity Centerfold: Jessica Hahn》(1993),未找到更优候选（最佳 1433786《Playboy Celebrity Centerfold: Jessica Hahn》(1993)），请人工确认；注意文件名年份为 1998，与库中 1993 不一致，先确认影片本身是哪一部
+9494,我当你兄弟,Alice,1990,Alice.1990.1080p.BluRay.H264.AAC-RARBG.mp4,1990,"Mike & Nick & Nick & Alice (1115544, 2026)",年份,1990,2026,8217《Alice》(1990),疑似当前条目匹配错，建议改用候选 8217《Alice》(1990)
+9494,我当你兄弟,Alice,1990,Alice.1990.1080p.BluRay.H264.AAC-RARBG.mp4,1990,"Mike & Nick & Nick & Alice (1115544, 2026)",导演,Woody Allen,BenDavid Grabinski,8217《Alice》(1990),疑似当前条目匹配错，建议改用候选 8217《Alice》(1990)
+9497,血婚,Blood Wedding,1981,Blood.Wedding.1981.SPANISH.1080p.BluRay.H264.AAC-VXT.mp4,1981,"Bodas de sangre (595239, 1938)",年份,1981,1938,42139《Blood Wedding》(1981),候选 42139《Blood Wedding》(1981) 可能更合适，请对比后确认
+9497,血婚,Blood Wedding,1981,Blood.Wedding.1981.SPANISH.1080p.BluRay.H264.AAC-VXT.mp4,1981,"Bodas de sangre (595239, 1938)",国别,Spain,Argentina,42139《Blood Wedding》(1981),候选 42139《Blood Wedding》(1981) 可能更合适，请对比后确认
+9498,校园风云,Election,2005,election.[黑社会].2005.bluray.720p.x264.2audio.aac-iscg.mp4,2005,"Election (9451, 1999)",年份,2005,1999,18747《Election》(2005),候选 18747《Election》(2005) 可能更合适，请对比后确认
+9498,校园风云,Election,2005,election.[黑社会].2005.bluray.720p.x264.2audio.aac-iscg.mp4,2005,"Election (9451, 1999)",语言,Cantonese,en,18747《Election》(2005),候选 18747《Election》(2005) 可能更合适，请对比后确认
+9498,校园风云,Election,2005,election.[黑社会].2005.bluray.720p.x264.2audio.aac-iscg.mp4,2005,"Election (9451, 1999)",国别,Hong Kong,United States,18747《Election》(2005),候选 18747《Election》(2005) 可能更合适，请对比后确认
+9500,童一个世界,Playground,2021,Un.monde.2021.720p.FRENCH.HDTS.MD.x264.mkv,2021,"Playground (24035, 2007)",年份,2021,2007,785209《Playground》(2021),候选 785209《Playground》(2021) 可能更合适，请对比后确认
+9500,童一个世界,Playground,2021,Un.monde.2021.720p.FRENCH.HDTS.MD.x264.mkv,2021,"Playground (24035, 2007)",语言,French,en,785209《Playground》(2021),候选 785209《Playground》(2021) 可能更合适，请对比后确认
+9500,童一个世界,Playground,2021,Un.monde.2021.720p.FRENCH.HDTS.MD.x264.mkv,2021,"Playground (24035, 2007)",片长,72分钟,100分钟,785209《Playground》(2021),候选 785209《Playground》(2021) 可能更合适，请对比后确认
+9501,去日苦多,As Time Goes By,1997,As.time.goes.by.1997.subbed.1080p.bluray.x264-bipolar.mkv,1997,"As Time Goes By (1397131, 2024)",年份,1997,2024,571314《As Time Goes By》(1997),疑似当前条目匹配错，建议改用候选 571314《As Time Goes By》(1997)
+9501,去日苦多,As Time Goes By,1997,As.time.goes.by.1997.subbed.1080p.bluray.x264-bipolar.mkv,1997,"As Time Goes By (1397131, 2024)",语言,Cantonese,en,571314《As Time Goes By》(1997),疑似当前条目匹配错，建议改用候选 571314《As Time Goes By》(1997)
+9501,去日苦多,As Time Goes By,1997,As.time.goes.by.1997.subbed.1080p.bluray.x264-bipolar.mkv,1997,"As Time Goes By (1397131, 2024)",国别,Hong Kong,France,571314《As Time Goes By》(1997),疑似当前条目匹配错，建议改用候选 571314《As Time Goes By》(1997)
+9501,去日苦多,As Time Goes By,1997,As.time.goes.by.1997.subbed.1080p.bluray.x264-bipolar.mkv,1997,"As Time Goes By (1397131, 2024)",片长,58分钟,6分钟,571314《As Time Goes By》(1997),疑似当前条目匹配错，建议改用候选 571314《As Time Goes By》(1997)
+9517,喋血杀机,Martin,1976,Martin.1976.REMASTERED.1080p.BluRay.x265-RARBG.mp4,1976,"Martin (861451, 2024)",年份,1976,2024,326710《Steve Martin: On Location with Steve Martin》(1976),候选 326710《Steve Martin: On Location with Steve Martin》(1976) 可能更合适，请对比后确认
+9517,喋血杀机,Martin,1976,Martin.1976.REMASTERED.1080p.BluRay.x265-RARBG.mp4,1976,"Martin (861451, 2024)",语言,English,kn,326710《Steve Martin: On Location with Steve Martin》(1976),候选 326710《Steve Martin: On Location with Steve Martin》(1976) 可能更合适，请对比后确认
+9517,喋血杀机,Martin,1976,Martin.1976.REMASTERED.1080p.BluRay.x265-RARBG.mp4,1976,"Martin (861451, 2024)",国别,United States,India,326710《Steve Martin: On Location with Steve Martin》(1976),候选 326710《Steve Martin: On Location with Steve Martin》(1976) 可能更合适，请对比后确认
+9517,喋血杀机,Martin,1976,Martin.1976.REMASTERED.1080p.BluRay.x265-RARBG.mp4,1976,"Martin (861451, 2024)",片长,95分钟,147分钟,326710《Steve Martin: On Location with Steve Martin》(1976),候选 326710《Steve Martin: On Location with Steve Martin》(1976) 可能更合适，请对比后确认
+9521,兄弟的监护人,Brothers Keeper,2021,Brothers.Keeper.2021.TURKISH.1080p.WEBRip.x264-VXT.mp4,2021,"Brother's Keeper (231616, 2013)",年份,2021,2013,776659《Brother's Keeper》(2021),候选 776659《Brother's Keeper》(2021) 可能更合适，请对比后确认
+9521,兄弟的监护人,Brothers Keeper,2021,Brothers.Keeper.2021.TURKISH.1080p.WEBRip.x264-VXT.mp4,2021,"Brother's Keeper (231616, 2013)",语言,Turkish,en,776659《Brother's Keeper》(2021),候选 776659《Brother's Keeper》(2021) 可能更合适，请对比后确认
+9521,兄弟的监护人,Brothers Keeper,2021,Brothers.Keeper.2021.TURKISH.1080p.WEBRip.x264-VXT.mp4,2021,"Brother's Keeper (231616, 2013)",国别,Turkey,United States,776659《Brother's Keeper》(2021),候选 776659《Brother's Keeper》(2021) 可能更合适，请对比后确认
+9521,兄弟的监护人,Brothers Keeper,2021,Brothers.Keeper.2021.TURKISH.1080p.WEBRip.x264-VXT.mp4,2021,"Brother's Keeper (231616, 2013)",片长,85分钟,118分钟,776659《Brother's Keeper》(2021),候选 776659《Brother's Keeper》(2021) 可能更合适，请对比后确认
+9524,凯特·威廉姆斯：第三次世界大战,World War III,2022,World.War.III.2022.PERSIAN.1080p.WEBRip.x264-VXT.mp4,2022,"Katt Williams: World War III (972009, 2022)",语言,Persian,en,,未找到更优候选，请人工确认库中信息或当前条目
+9524,凯特·威廉姆斯：第三次世界大战,World War III,2022,World.War.III.2022.PERSIAN.1080p.WEBRip.x264-VXT.mp4,2022,"Katt Williams: World War III (972009, 2022)",国别,Iran,United States,,未找到更优候选，请人工确认库中信息或当前条目
+9524,凯特·威廉姆斯：第三次世界大战,World War III,2022,World.War.III.2022.PERSIAN.1080p.WEBRip.x264-VXT.mp4,2022,"Katt Williams: World War III (972009, 2022)",片长,117分钟,59分钟,,未找到更优候选，请人工确认库中信息或当前条目
+9531,铁人,Man Of Iron,1981,Man.Of.Iron.1981.POLISH.1080p.BluRay.x265-VXT.mp4,1981,"Man of Iron (357503, 1935)",年份,1981,1935,225《Man of Iron》(1981),候选 225《Man of Iron》(1981) 可能更合适，请对比后确认
+9531,铁人,Man Of Iron,1981,Man.Of.Iron.1981.POLISH.1080p.BluRay.x265-VXT.mp4,1981,"Man of Iron (357503, 1935)",语言,Polish,en,225《Man of Iron》(1981),候选 225《Man of Iron》(1981) 可能更合适，请对比后确认
+9531,铁人,Man Of Iron,1981,Man.Of.Iron.1981.POLISH.1080p.BluRay.x265-VXT.mp4,1981,"Man of Iron (357503, 1935)",国别,Poland,United States,225《Man of Iron》(1981),候选 225《Man of Iron》(1981) 可能更合适，请对比后确认
+9531,铁人,Man Of Iron,1981,Man.Of.Iron.1981.POLISH.1080p.BluRay.x265-VXT.mp4,1981,"Man of Iron (357503, 1935)",片长,156分钟,61分钟,225《Man of Iron》(1981),候选 225《Man of Iron》(1981) 可能更合适，请对比后确认
+9536,再见，我的灵魂伴侣,Soulmate,2023,Soulmate.2023.KOREAN.1080p.WEBRip.x265-VXT.mp4,2023,"Soulmate (1201835, 2025)",年份,2023,2025,617882《Soulmate》(2023),候选 617882《Soulmate》(2023) 可能更合适，请对比后确认
+9536,再见，我的灵魂伴侣,Soulmate,2023,Soulmate.2023.KOREAN.1080p.WEBRip.x265-VXT.mp4,2023,"Soulmate (1201835, 2025)",语言,Korean,en,617882《Soulmate》(2023),候选 617882《Soulmate》(2023) 可能更合适，请对比后确认
+9536,再见，我的灵魂伴侣,Soulmate,2023,Soulmate.2023.KOREAN.1080p.WEBRip.x265-VXT.mp4,2023,"Soulmate (1201835, 2025)",片长,124分钟,15分钟,617882《Soulmate》(2023),候选 617882《Soulmate》(2023) 可能更合适，请对比后确认
+9541,宇宙探索编辑部,Journey To The West,2021,journey to the west.[宇宙探索编辑部].2023.hd.1080p.国语中英双字.mp4,2023,"Journey to the West (589022, None)",语言,Chinese,fr,878202《Journey to the West: The Bhikkhu Land》(2021),候选 878202《Journey to the West: The Bhikkhu Land》(2021) 可能更合适，请对比后确认；注意文件名年份为 2023，与库中 2021 不一致，先确认影片本身是哪一部
+9541,宇宙探索编辑部,Journey To The West,2021,journey to the west.[宇宙探索编辑部].2023.hd.1080p.国语中英双字.mp4,2023,"Journey to the West (589022, None)",国别,China,"France, Japan",878202《Journey to the West: The Bhikkhu Land》(2021),候选 878202《Journey to the West: The Bhikkhu Land》(2021) 可能更合适，请对比后确认；注意文件名年份为 2023，与库中 2021 不一致，先确认影片本身是哪一部
+9541,宇宙探索编辑部,Journey To The West,2021,journey to the west.[宇宙探索编辑部].2023.hd.1080p.国语中英双字.mp4,2023,"Journey to the West (589022, None)",片长,118分钟,90分钟,878202《Journey to the West: The Bhikkhu Land》(2021),候选 878202《Journey to the West: The Bhikkhu Land》(2021) 可能更合适，请对比后确认；注意文件名年份为 2023，与库中 2021 不一致，先确认影片本身是哪一部
+9546,红楼梦,The Dream Of The Red Chamber,1977,the dream of the red chamber.[金玉良缘红楼梦].1977.hd1080p.国语中字.mp4,1977,"The Dream of the Red Chamber (388506, 1962)",年份,1977,1962,66016《The Dream of the Red Chamber》(1977),候选 66016《The Dream of the Red Chamber》(1977) 可能更合适，请对比后确认
+9546,红楼梦,The Dream Of The Red Chamber,1977,the dream of the red chamber.[金玉良缘红楼梦].1977.hd1080p.国语中字.mp4,1977,"The Dream of the Red Chamber (388506, 1962)",语言,Mandarin,zh,66016《The Dream of the Red Chamber》(1977),候选 66016《The Dream of the Red Chamber》(1977) 可能更合适，请对比后确认
+9546,红楼梦,The Dream Of The Red Chamber,1977,the dream of the red chamber.[金玉良缘红楼梦].1977.hd1080p.国语中字.mp4,1977,"The Dream of the Red Chamber (388506, 1962)",国别,Taiwan,Hong Kong SAR China,66016《The Dream of the Red Chamber》(1977),候选 66016《The Dream of the Red Chamber》(1977) 可能更合适，请对比后确认
+9547,童军手册之僵尸启示录,The Guide,2014,The.Guide.2014.UKRAINIAN.1080p.WEBRip.x265-VXT.mp4,2014,"Scouts Guide to the Zombie Apocalypse (273477, 2015)",语言,Ukrainian,en,293122《The Guide》(2014),未找到更优候选（最佳 293122《The Guide》(2014)），请人工确认
+9547,童军手册之僵尸启示录,The Guide,2014,The.Guide.2014.UKRAINIAN.1080p.WEBRip.x265-VXT.mp4,2014,"Scouts Guide to the Zombie Apocalypse (273477, 2015)",国别,Ukraine,United States,293122《The Guide》(2014),未找到更优候选（最佳 293122《The Guide》(2014)），请人工确认
+9547,童军手册之僵尸启示录,The Guide,2014,The.Guide.2014.UKRAINIAN.1080p.WEBRip.x265-VXT.mp4,2014,"Scouts Guide to the Zombie Apocalypse (273477, 2015)",片长,122分钟,93分钟,293122《The Guide》(2014),未找到更优候选（最佳 293122《The Guide》(2014)），请人工确认
+9548,工作与时日,The Works And Days Of Tayoko Shiojiri In The Shiotani Basin,2020,The.Works.And.Days.Of.Tayoko.Shiojiri.In.The.Shiotani.Basin.2020.JAPANESE.WEBRip.x264-VXT.mp4,2020,"The Works and Days (of Tayoko Shiojiri in the Shiotani Basin) (664591, 2022)",年份,2020,2022,,未找到更优候选，请人工确认库中信息或当前条目
+9552,心中天网岛,Double Suicide,1969,Double.Suicide.1969.JAPANESE.ENSUBBED.1080p.WEBRip.x264-VXT.mp4,1969,"Double Suicide Story (1587881, 1983)",年份,1969,1983,45713《Double Suicide》(1969),疑似当前条目匹配错，建议改用候选 45713《Double Suicide》(1969)
+9552,心中天网岛,Double Suicide,1969,Double.Suicide.1969.JAPANESE.ENSUBBED.1080p.WEBRip.x264-VXT.mp4,1969,"Double Suicide Story (1587881, 1983)",片长,105分钟,16分钟,45713《Double Suicide》(1969),疑似当前条目匹配错，建议改用候选 45713《Double Suicide》(1969)
+9555,秘密花园,The Garden,1995,Zahrada 1995 (The Garden) DvdRip x264 DD 2.0 multisub-HighCode.mkv,,"The Secret Garden (11236, 1993)",年份,1995,1993,19008《The Garden》(1995),候选 19008《The Garden》(1995) 可能更合适，请对比后确认
+9555,秘密花园,The Garden,1995,Zahrada 1995 (The Garden) DvdRip x264 DD 2.0 multisub-HighCode.mkv,,"The Secret Garden (11236, 1993)",语言,Slovak,en,19008《The Garden》(1995),候选 19008《The Garden》(1995) 可能更合适，请对比后确认
+9555,秘密花园,The Garden,1995,Zahrada 1995 (The Garden) DvdRip x264 DD 2.0 multisub-HighCode.mkv,,"The Secret Garden (11236, 1993)",国别,Slovakia,"United States, United Kingdom",19008《The Garden》(1995),候选 19008《The Garden》(1995) 可能更合适，请对比后确认
+9557,新天龙八部之天山童姥,The Eight Mountains,2022,The.Eight.Mountains.2022.ITALIAN.1080p.BluRay.x265-VXT.mp4,2022,"The Maidens of Heavenly Mountains (66015, 1994)",年份,2022,1994,803700《The Eight Mountains》(2022),候选 803700《The Eight Mountains》(2022) 可能更合适，请对比后确认
+9557,新天龙八部之天山童姥,The Eight Mountains,2022,The.Eight.Mountains.2022.ITALIAN.1080p.BluRay.x265-VXT.mp4,2022,"The Maidens of Heavenly Mountains (66015, 1994)",语言,Italian,zh,803700《The Eight Mountains》(2022),候选 803700《The Eight Mountains》(2022) 可能更合适，请对比后确认
+9557,新天龙八部之天山童姥,The Eight Mountains,2022,The.Eight.Mountains.2022.ITALIAN.1080p.BluRay.x265-VXT.mp4,2022,"The Maidens of Heavenly Mountains (66015, 1994)",国别,Italy,Hong Kong SAR China,803700《The Eight Mountains》(2022),候选 803700《The Eight Mountains》(2022) 可能更合适，请对比后确认
+9557,新天龙八部之天山童姥,The Eight Mountains,2022,The.Eight.Mountains.2022.ITALIAN.1080p.BluRay.x265-VXT.mp4,2022,"The Maidens of Heavenly Mountains (66015, 1994)",片长,147分钟,96分钟,803700《The Eight Mountains》(2022),候选 803700《The Eight Mountains》(2022) 可能更合适，请对比后确认
+9559,椒麻堂会,A New Old Play,2021,rusted-a.new.old.play.2021.bdrip.x264.mkv,2021,"A New Old Play (513305, 2022)",语言,Mandarin,zh,,未找到更优候选，请人工确认库中信息或当前条目
+9559,椒麻堂会,A New Old Play,2021,rusted-a.new.old.play.2021.bdrip.x264.mkv,2021,"A New Old Play (513305, 2022)",国别,Taiwan,"China, France, Hong Kong SAR China",,未找到更优候选，请人工确认库中信息或当前条目
+9559,椒麻堂会,A New Old Play,2021,rusted-a.new.old.play.2021.bdrip.x264.mkv,2021,"A New Old Play (513305, 2022)",片长,219分钟,179分钟,,未找到更优候选，请人工确认库中信息或当前条目
+9571,戏剧训练营,Theater Camp,2023,Theater.camp.2023.1080p.web.h264-accomplishedyak.mkv,2023,"Theater Camp (723919, 2020)",年份,2023,2020,986054《Theater Camp》(2023),候选 986054《Theater Camp》(2023) 可能更合适，请对比后确认
+9571,戏剧训练营,Theater Camp,2023,Theater.camp.2023.1080p.web.h264-accomplishedyak.mkv,2023,"Theater Camp (723919, 2020)",片长,92分钟,18分钟,986054《Theater Camp》(2023),候选 986054《Theater Camp》(2023) 可能更合适，请对比后确认
+9574,沃尔科诺戈夫上尉逃亡记,Captain Volkonogov Escaped,2021,captain volkonogov escaped 10bit 720p av1tester.mkv,,"Captain Volkonogov Escaped (818621, 2023)",年份,2021,2023,,未找到更优候选，请人工确认库中信息或当前条目
+9579,雏菊,Daisies,1966,daisies.[雏菊].1966.bluray.720p.x264.ac3-cnscg[捷克语中字2.3g].mkv,1966,"Daisies (1404004, 2013)",年份,1966,2013,46919《Daisies》(1966),候选 46919《Daisies》(1966) 可能更合适，请对比后确认
+9579,雏菊,Daisies,1966,daisies.[雏菊].1966.bluray.720p.x264.ac3-cnscg[捷克语中字2.3g].mkv,1966,"Daisies (1404004, 2013)",语言,Czech,en,46919《Daisies》(1966),候选 46919《Daisies》(1966) 可能更合适，请对比后确认
+9579,雏菊,Daisies,1966,daisies.[雏菊].1966.bluray.720p.x264.ac3-cnscg[捷克语中字2.3g].mkv,1966,"Daisies (1404004, 2013)",国别,Czechoslovakia,Canada,46919《Daisies》(1966),候选 46919《Daisies》(1966) 可能更合适，请对比后确认
+9579,雏菊,Daisies,1966,daisies.[雏菊].1966.bluray.720p.x264.ac3-cnscg[捷克语中字2.3g].mkv,1966,"Daisies (1404004, 2013)",片长,75分钟,7分钟,46919《Daisies》(1966),候选 46919《Daisies》(1966) 可能更合适，请对比后确认
+9585,公主与出租车司机,The Cabbie,2000,The Cabbie.2000.BD-1080p.X264.AAC.CHS.mkv,2000,"The Princess and the Cabbie (358195, 1981)",年份,2000,1981,314444《The Cabbie》(2000),候选 314444《The Cabbie》(2000) 可能更合适，请对比后确认
+9585,公主与出租车司机,The Cabbie,2000,The Cabbie.2000.BD-1080p.X264.AAC.CHS.mkv,2000,"The Princess and the Cabbie (358195, 1981)",语言,Mandarin,en,314444《The Cabbie》(2000),候选 314444《The Cabbie》(2000) 可能更合适，请对比后确认
+9585,公主与出租车司机,The Cabbie,2000,The Cabbie.2000.BD-1080p.X264.AAC.CHS.mkv,2000,"The Princess and the Cabbie (358195, 1981)",国别,Taiwan,United States,314444《The Cabbie》(2000),候选 314444《The Cabbie》(2000) 可能更合适，请对比后确认
+9585,公主与出租车司机,The Cabbie,2000,The Cabbie.2000.BD-1080p.X264.AAC.CHS.mkv,2000,"The Princess and the Cabbie (358195, 1981)",片长,94分钟,120分钟,314444《The Cabbie》(2000),候选 314444《The Cabbie》(2000) 可能更合适，请对比后确认
+9589,黑雨,Black Rain,1989,black.rain.1989.japanese.1080p.webrip.x264-vxt.mp4,1989,"Black Rain (4105, 1989)",语言,Japanese,en,,未找到更优候选，请人工确认库中信息或当前条目
+9589,黑雨,Black Rain,1989,black.rain.1989.japanese.1080p.webrip.x264-vxt.mp4,1989,"Black Rain (4105, 1989)",国别,Japan,United States,,未找到更优候选，请人工确认库中信息或当前条目
+9592,长大成人,The Making Of Steel,1997,the.making.of.steel.[长大成人].2009.dvdrip.h.264.mp4,2009,"Flesh + Steel: The Making of 'RoboCop' (574832, 2001)",年份,1997,2001,308703《The Making of Steel》(1997),疑似当前条目匹配错，建议改用候选 308703《The Making of Steel》(1997)；注意文件名年份为 2009，与库中 1997 不一致，先确认影片本身是哪一部
+9592,长大成人,The Making Of Steel,1997,the.making.of.steel.[长大成人].2009.dvdrip.h.264.mp4,2009,"Flesh + Steel: The Making of 'RoboCop' (574832, 2001)",片名,长大成人,Flesh + Steel: The Making of 'RoboCop',308703《The Making of Steel》(1997),疑似当前条目匹配错，建议改用候选 308703《The Making of Steel》(1997)；注意文件名年份为 2009，与库中 1997 不一致，先确认影片本身是哪一部
+9592,长大成人,The Making Of Steel,1997,the.making.of.steel.[长大成人].2009.dvdrip.h.264.mp4,2009,"Flesh + Steel: The Making of 'RoboCop' (574832, 2001)",语言,Mandarin,en,308703《The Making of Steel》(1997),疑似当前条目匹配错，建议改用候选 308703《The Making of Steel》(1997)；注意文件名年份为 2009，与库中 1997 不一致，先确认影片本身是哪一部
+9592,长大成人,The Making Of Steel,1997,the.making.of.steel.[长大成人].2009.dvdrip.h.264.mp4,2009,"Flesh + Steel: The Making of 'RoboCop' (574832, 2001)",国别,China,United States,308703《The Making of Steel》(1997),疑似当前条目匹配错，建议改用候选 308703《The Making of Steel》(1997)；注意文件名年份为 2009，与库中 1997 不一致，先确认影片本身是哪一部
+9592,长大成人,The Making Of Steel,1997,the.making.of.steel.[长大成人].2009.dvdrip.h.264.mp4,2009,"Flesh + Steel: The Making of 'RoboCop' (574832, 2001)",片长,108分钟,37分钟,308703《The Making of Steel》(1997),疑似当前条目匹配错，建议改用候选 308703《The Making of Steel》(1997)；注意文件名年份为 2009，与库中 1997 不一致，先确认影片本身是哪一部
+9593,天狗,The Forest Ranger,2006,tiangou.[天狗].hd国语中字1280高清.rmvb,,"The Forest Ranger (928809, 1910)",年份,2006,1910,317222《The Forest Ranger》(2006),候选 317222《The Forest Ranger》(2006) 可能更合适，请对比后确认
+9593,天狗,The Forest Ranger,2006,tiangou.[天狗].hd国语中字1280高清.rmvb,,"The Forest Ranger (928809, 1910)",语言,Mandarin,en,317222《The Forest Ranger》(2006),候选 317222《The Forest Ranger》(2006) 可能更合适，请对比后确认
+9593,天狗,The Forest Ranger,2006,tiangou.[天狗].hd国语中字1280高清.rmvb,,"The Forest Ranger (928809, 1910)",国别,China,United States,317222《The Forest Ranger》(2006),候选 317222《The Forest Ranger》(2006) 可能更合适，请对比后确认
+9593,天狗,The Forest Ranger,2006,tiangou.[天狗].hd国语中字1280高清.rmvb,,"The Forest Ranger (928809, 1910)",片长,101分钟,16分钟,317222《The Forest Ranger》(2006),候选 317222《The Forest Ranger》(2006) 可能更合适，请对比后确认
+9595,钱,L'argent,1983,l'argent.1983.dvdrip-avc.ac3.[rutracker.org].mkv,1983,"L'Argent (470466, 1936)",年份,1983,1936,42112《L'Argent》(1983),候选 42112《L'Argent》(1983) 可能更合适，请对比后确认
+9613,怪兽屋,Monster,2023,Kaibutsu.2023.HD1080P.X264.AAC.Japanese.CHS-ENG.BDYS.mp4,2023,"Monster House (9297, 2006)",年份,2023,2006,1050035《Monster》(2023),候选 1050035《Monster》(2023) 可能更合适，请对比后确认
+9613,怪兽屋,Monster,2023,Kaibutsu.2023.HD1080P.X264.AAC.Japanese.CHS-ENG.BDYS.mp4,2023,"Monster House (9297, 2006)",语言,Japanese,en,1050035《Monster》(2023),候选 1050035《Monster》(2023) 可能更合适，请对比后确认
+9613,怪兽屋,Monster,2023,Kaibutsu.2023.HD1080P.X264.AAC.Japanese.CHS-ENG.BDYS.mp4,2023,"Monster House (9297, 2006)",国别,Japan,United States,1050035《Monster》(2023),候选 1050035《Monster》(2023) 可能更合适，请对比后确认
+9613,怪兽屋,Monster,2023,Kaibutsu.2023.HD1080P.X264.AAC.Japanese.CHS-ENG.BDYS.mp4,2023,"Monster House (9297, 2006)",片长,127分钟,91分钟,1050035《Monster》(2023),候选 1050035《Monster》(2023) 可能更合适，请对比后确认
+9637,Svadba Tui,Svadba Tui,2025,Svadba.Tui.2006.x264.DVDRip.mkv,2006,"Three Weddings and One Escape (1525315, 2025)",片名,Svadba Tui,Three Weddings and One Escape,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 2006，与库中 2025 不一致，先确认影片本身是哪一部
+9669,玫瑰少年梦,My Life In Pink,2025,my.life.in.pink.[玫瑰少年梦].1997.1080p.bluray.x265.10bit.dts-sonyhd.mkv,1997,"Camille Solari: Hello New Zealand My Life In Pink (1436689, 2025)",语言,fr,en,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 1997，与库中 2025 不一致，先确认影片本身是哪一部
+9677,朱同在三年级丢失了超能力,Day Dreaming,2004,day dreaming.[.朱同在三年级丢失了超能力].2023.hd.1080p.国语中英双字.mkv,2023,"Day Dreaming (506278, 2004)",语言,zh,en,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 2023，与库中 2004 不一致，先确认影片本身是哪一部
+9692,姥姥的外孙,How To Make A Million Before Grandma Die,2024,how to make a million before grandma die.[姥姥的外孙].2024.hd.1080p.泰国双语中字.mkv,2024,"How to make a scary story? (1386115, 2024)",片名,姥姥的外孙,How to make a scary story?,1103621《How to Make Millions Before Grandma Dies》(2024),疑似当前条目匹配错，建议改用候选 1103621《How to Make Millions Before Grandma Dies》(2024)
+9692,姥姥的外孙,How To Make A Million Before Grandma Die,2024,how to make a million before grandma die.[姥姥的外孙].2024.hd.1080p.泰国双语中字.mkv,2024,"How to make a scary story? (1386115, 2024)",导演,Pat Boonnitipat,Kim Young-jun,1103621《How to Make Millions Before Grandma Dies》(2024),疑似当前条目匹配错，建议改用候选 1103621《How to Make Millions Before Grandma Dies》(2024)
+9692,姥姥的外孙,How To Make A Million Before Grandma Die,2024,how to make a million before grandma die.[姥姥的外孙].2024.hd.1080p.泰国双语中字.mkv,2024,"How to make a scary story? (1386115, 2024)",片长,126分钟,15分钟,1103621《How to Make Millions Before Grandma Dies》(2024),疑似当前条目匹配错，建议改用候选 1103621《How to Make Millions Before Grandma Dies》(2024)
+9771,玉蒲团之偷情宝鉴,Sex And Zen,2021,sex.and.zen.[玉蒲团之偷情宝鉴].1991.720p.bluray.x264-ac3.粤语中英字幕.mkv,1991,"The Master of (Sex and) Zen (1440369, 2021)",语言,cn,en,,未找到更优候选，请人工确认库中信息或当前条目；注意文件名年份为 1991，与库中 2021 不一致，先确认影片本身是哪一部
