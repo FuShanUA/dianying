@@ -1,0 +1,588 @@
+{
+  "flagged": 150,
+  "repairs": [
+    {
+      "id": 687,
+      "title": "新安妮日记",
+      "old_tmdb": "377060",
+      "new_tmdb": "1204020",
+      "new_title_zh": "安妮日记",
+      "year": 2009,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 2907,
+      "title": "刑房",
+      "old_tmdb": "285923",
+      "new_tmdb": "185295",
+      "new_title_zh": "刑房",
+      "year": 2003,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 3107,
+      "title": "节拍救赎",
+      "old_tmdb": "603519",
+      "new_tmdb": "493141",
+      "new_title_zh": "狂躁节拍",
+      "year": 2019,
+      "reasons": [
+        "imdb-conflict"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 3995,
+      "title": "出租车",
+      "old_tmdb": "345628",
+      "new_tmdb": "320006",
+      "new_title_zh": "出租车",
+      "year": 2015,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 4312,
+      "title": "布达佩斯之恋",
+      "old_tmdb": "798383",
+      "new_tmdb": "1277",
+      "new_title_zh": "布达佩斯之恋",
+      "year": 1999,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 4383,
+      "title": "三艳嬉春",
+      "old_tmdb": "45267",
+      "new_tmdb": "225414",
+      "new_title_zh": "三艳嬉春",
+      "year": 1972,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 4414,
+      "title": "丹尼斯的世界末日",
+      "old_tmdb": "296641",
+      "new_tmdb": "3782",
+      "new_title_zh": "生之欲",
+      "year": 1952,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 4781,
+      "title": "东邪西毒：终极版",
+      "old_tmdb": "1610150",
+      "new_tmdb": "40751",
+      "new_title_zh": "东邪西毒",
+      "year": 1994,
+      "reasons": [
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 5162,
+      "title": "午夜交换：危险的游戏",
+      "old_tmdb": "173075",
+      "new_tmdb": "32616",
+      "new_title_zh": "摇摆吉普赛",
+      "year": 2002,
+      "reasons": [
+        "imdb-conflict"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 5233,
+      "title": "阵雨",
+      "old_tmdb": "550439",
+      "new_tmdb": "1050",
+      "new_title_zh": "洗澡",
+      "year": 1999,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 5246,
+      "title": "雨后",
+      "old_tmdb": "466313",
+      "new_tmdb": "15319",
+      "new_title_zh": "雨停了",
+      "year": 2000,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 5271,
+      "title": "边缘",
+      "old_tmdb": "282970",
+      "new_tmdb": "80070",
+      "new_title_zh": "叛逆边缘",
+      "year": 2001,
+      "reasons": [
+        "imdb-conflict"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 5540,
+      "title": "哥斯拉1985",
+      "old_tmdb": "39256",
+      "new_tmdb": "502220",
+      "new_title_zh": "哥斯拉1985",
+      "year": 2018,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 5545,
+      "title": "朱莉娅",
+      "old_tmdb": "7351",
+      "new_tmdb": "42222",
+      "new_title_zh": "茱莉亚",
+      "year": 1977,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 5584,
+      "title": "突变",
+      "old_tmdb": "55939",
+      "new_tmdb": "50475",
+      "new_title_zh": "不可饶恕",
+      "year": 2010,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 5829,
+      "title": "永不放弃",
+      "old_tmdb": "225634",
+      "new_tmdb": "41712",
+      "new_title_zh": "永不放弃",
+      "year": 2002,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 5905,
+      "title": "超时空佳丽选拔",
+      "old_tmdb": "29545",
+      "new_tmdb": "11075",
+      "new_title_zh": "切肤之爱",
+      "year": 2000,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 6084,
+      "title": "宇宙から来た美少女 SOLDIER COP アミ＆レイミ",
+      "old_tmdb": "935373",
+      "new_tmdb": "9283",
+      "new_title_zh": "美丽女孩",
+      "year": 1996,
+      "reasons": [
+        "year-mismatch",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 6357,
+      "title": "诺斯费拉图：夜晚的幽灵",
+      "old_tmdb": "6404",
+      "new_tmdb": "653",
+      "new_title_zh": "诺斯费拉图",
+      "year": 1922,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 6453,
+      "title": "少棒闯天下之小小远征军",
+      "old_tmdb": "66946",
+      "new_tmdb": "23479",
+      "new_title_zh": "少棒闯天下",
+      "year": 1976,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 6571,
+      "title": "目击事件",
+      "old_tmdb": "333683",
+      "new_tmdb": "352173",
+      "new_title_zh": "误杀瞒天记",
+      "year": 2015,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 6628,
+      "title": "格里芬与菲尼克斯",
+      "old_tmdb": "15534",
+      "new_tmdb": "252735",
+      "new_title_zh": "两心痴",
+      "year": 1976,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7012,
+      "title": "猛犸复活",
+      "old_tmdb": "41419",
+      "new_tmdb": "33974",
+      "new_title_zh": "猛犸象",
+      "year": 2009,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7294,
+      "title": "玛尔塔",
+      "old_tmdb": "1165994",
+      "new_tmdb": "10311",
+      "new_title_zh": "玛尔塔",
+      "year": 1974,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7361,
+      "title": "铁达尼邮轮沉浸记",
+      "old_tmdb": "16535",
+      "new_tmdb": "597",
+      "new_title_zh": "泰坦尼克号",
+      "year": 1997,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7383,
+      "title": "万箭穿心",
+      "old_tmdb": "265439",
+      "new_tmdb": "127642",
+      "new_title_zh": "风水八卦镜",
+      "year": 2004,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7475,
+      "title": "超级8",
+      "old_tmdb": "37686",
+      "new_tmdb": "45132",
+      "new_title_zh": "超级英雄",
+      "year": 2010,
+      "reasons": [
+        "imdb-conflict"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7499,
+      "title": "芳华",
+      "old_tmdb": "457251",
+      "new_tmdb": "310593",
+      "new_title_zh": "年轻气盛",
+      "year": 2015,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7545,
+      "title": "向日葵",
+      "old_tmdb": "38019",
+      "new_tmdb": "49283",
+      "new_title_zh": "向日葵",
+      "year": 2006,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7574,
+      "title": "松鼠和箭-星狗",
+      "old_tmdb": "36696",
+      "new_tmdb": "43908",
+      "new_title_zh": "宇宙",
+      "year": 2010,
+      "reasons": [
+        "imdb-conflict"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7601,
+      "title": "我生命中的男人",
+      "old_tmdb": "12840",
+      "new_tmdb": "41091",
+      "new_title_zh": "恋爱进行时",
+      "year": 2003,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7733,
+      "title": "雷贝格与塔可夫斯基：《潜行者》的反面",
+      "old_tmdb": "182659",
+      "new_tmdb": "36405",
+      "new_title_zh": "颠倒黑白",
+      "year": 2009,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7738,
+      "title": "回到海岸",
+      "old_tmdb": "32860",
+      "new_tmdb": "36142",
+      "new_title_zh": "黑暗之家",
+      "year": 2009,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7744,
+      "title": "过年好",
+      "old_tmdb": "382054",
+      "new_tmdb": "341564",
+      "new_title_zh": "过年",
+      "year": 1991,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 7753,
+      "title": "不死鸟",
+      "old_tmdb": "1525682",
+      "new_tmdb": "254578",
+      "new_title_zh": "不死鸟",
+      "year": 2014,
+      "reasons": [
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 8320,
+      "title": "Scratch",
+      "old_tmdb": "350382",
+      "new_tmdb": "18984",
+      "new_title_zh": "",
+      "year": 2001,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 8572,
+      "title": "炎热的夜晚",
+      "old_tmdb": "10633",
+      "new_tmdb": "64377",
+      "new_title_zh": "夜·店",
+      "year": 2009,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 8703,
+      "title": "达摩神功",
+      "old_tmdb": "170380",
+      "new_tmdb": "14808",
+      "new_title_zh": "墨攻",
+      "year": 2006,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 9184,
+      "title": "肉体的恶魔",
+      "old_tmdb": "35705",
+      "new_tmdb": "25838",
+      "new_title_zh": "鬼子来了",
+      "year": 2001,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 9288,
+      "title": "万尼亚舅舅",
+      "old_tmdb": "120192",
+      "new_tmdb": "143887",
+      "new_title_zh": "万尼亚舅舅",
+      "year": 1970,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 9319,
+      "title": "智慧树",
+      "old_tmdb": "453164",
+      "new_tmdb": "16029",
+      "new_title_zh": "智慧树",
+      "year": 1981,
+      "reasons": [
+        "imdb-conflict",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 9341,
+      "title": "最后一夜",
+      "old_tmdb": "16129",
+      "new_tmdb": "23830",
+      "new_title_zh": "一夜迷情",
+      "year": 2010,
+      "reasons": [
+        "imdb-conflict",
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 9494,
+      "title": "我当你兄弟",
+      "old_tmdb": "1115544",
+      "new_tmdb": "8217",
+      "new_title_zh": "爱丽丝",
+      "year": 1990,
+      "reasons": [
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 9501,
+      "title": "去日苦多",
+      "old_tmdb": "1397131",
+      "new_tmdb": "571314",
+      "new_title_zh": "去日苦多",
+      "year": 1997,
+      "reasons": [
+        "year-mismatch",
+        "language-country-mismatch"
+      ],
+      "verdict": "score+title"
+    },
+    {
+      "id": 9552,
+      "title": "心中天网岛",
+      "old_tmdb": "1587881",
+      "new_tmdb": "45713",
+      "new_title_zh": "心中天网岛",
+      "year": 1969,
+      "reasons": [
+        "year-mismatch"
+      ],
+      "verdict": "score+title"
+    }
+  ]
+}

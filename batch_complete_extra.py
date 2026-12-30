@@ -38,6 +38,18 @@ def load_tmdb_key():
             pass
     return ""
 
+def order_countries_by_origin(details):
+    """Country credits with TMDB's origin country first (the primary country)."""
+    pc = details.get('production_countries') or []
+    names = [c.get('name') for c in pc if c.get('name')]
+    origin = details.get('origin_country') or []
+    primary = next((c.get('name') for c in pc if c.get('iso_3166_1') == origin[0]), None) if origin else None
+    if not primary and names:
+        primary = names[0]
+    if primary:
+        names = [primary] + [n for n in names if n != primary]
+    return names
+
 def clean_movie_filename(filename):
     base, _ = os.path.splitext(filename)
     cleaned = re.sub(r'[\._\-\[\]\(\)]', ' ', base)
@@ -760,7 +772,7 @@ def main():
                 actors_zh = ", ".join(cast_names_zh) if cast_names_zh else ""
                 
                 plot_zh = (details_zh or details).get('overview')
-                countries = [c.get('name') for c in details.get('production_countries', [])]
+                countries = order_countries_by_origin(details)
                 country = ", ".join(countries) if countries else ""
                 orig_lang = details.get('original_language', '')
                 

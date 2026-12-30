@@ -156,7 +156,9 @@ COUNTRY_MAP_ZH = {
     "Canada": "加拿大",
     "Cayman Islands": "开曼群岛",
     "Chile": "智利",
-    "China": "中国",
+    "China": "中国大陆",
+    "中国": "中国大陆",
+    "China Mainland": "中国大陆",
     "Colombia": "哥伦比亚",
     "Cuba": "古巴",
     "Cyprus": "塞浦路斯",
@@ -244,6 +246,8 @@ COUNTRY_MAP_ZH = {
     "Switzerland": "瑞士",
     "Taiwan": "中国台湾",
     "China Taiwan Province": "中国台湾",
+    "Hong Kong SAR China": "中国香港",
+    "Macao SAR China": "中国澳门",
     "Tajikistan": "塔吉克斯坦",
     "Thailand": "泰国",
     "Tunisia": "突尼斯",
@@ -266,6 +270,14 @@ COUNTRY_MAP_ZH = {
     "Palestinian Territory": "巴勒斯坦",
     "Saudi Arabia": "沙特阿拉伯"
 }
+
+# Preferred English display names per country entity, for entities whose stored
+# spellings are not the name we want to show (mainland China).
+COUNTRY_MAP_EN = {"中国大陆": "China Mainland"}
+
+# Historical spellings that denote the same country for matching purposes only;
+# display keeps the stored spelling.
+COUNTRY_MATCH_ALIASES = {"西德": "德国", "东德": "德国"}
 
 LANGUAGE_MAP_ZH = {
     "English": "英语",
@@ -443,6 +455,29 @@ def get_country_zh(c):
         if k in COUNTRY_MAP_ZH:
             return COUNTRY_MAP_ZH[k]
     return val
+
+def get_country_display(c):
+    """Country name in the current UI language, normalized per entity."""
+    canonical = get_country_zh(c)
+    if st.session_state.lang == 'zh':
+        return canonical
+    return COUNTRY_MAP_EN.get(canonical, c)
+
+def country_match_entity(name):
+    entity = get_country_zh(name)
+    return COUNTRY_MATCH_ALIASES.get(entity, entity)
+
+def order_countries_by_origin(details):
+    """Country credits with TMDB's origin country first (the primary country)."""
+    pc = details.get("production_countries") or []
+    names = [c.get("name") for c in pc if c.get("name")]
+    origin = details.get("origin_country") or []
+    primary = next((c.get("name") for c in pc if c.get("iso_3166_1") == origin[0]), None) if origin else None
+    if not primary and names:
+        primary = names[0]
+    if primary:
+        names = [primary] + [n for n in names if country_match_entity(n) != country_match_entity(primary)]
+    return names
 
 def get_language_zh(l):
     if not l:
@@ -1728,7 +1763,8 @@ def get_db_connection():
     
     # Auto-initialize database schema if tables don't exist
     cur = conn.cursor()
-    cur.execute("PRAGMA table_info(movies)")
+    # table_xinfo, not table_info: generated columns are hidden from table_info.
+    cur.execute("PRAGMA table_xinfo(movies)")
     columns = [info[1] for info in cur.fetchall()]
     if columns:
         if 'title_zh' not in columns:
@@ -1739,6 +1775,18 @@ def get_db_connection():
             conn.commit()
         if 'physical_path_mac' not in columns:
             cur.execute("ALTER TABLE movies ADD COLUMN physical_path_mac TEXT")
+            conn.commit()
+        if 'country_primary' not in columns:
+            # Single primary country = first credit of the country list, with
+            # separators normalized. Generated so every write stays in sync.
+            # VIRTUAL because SQLite cannot add a STORED column to a populated table.
+            norm = "REPLACE(REPLACE(REPLACE(REPLACE(country, ',', '/'), ' / ', '/'), '/ ', '/'), ' /', '/')"
+            cur.execute(f"""
+                ALTER TABLE movies ADD COLUMN country_primary TEXT
+                GENERATED ALWAYS AS (
+                    TRIM(SUBSTR({norm} || '/', 1, INSTR({norm} || '/', '/') - 1))
+                ) VIRTUAL
+            """)
             conn.commit()
         
     cur.execute("SELECT name FROM sqlite_master WHERE type='table' AND name='movies'")
@@ -1951,13 +1999,13 @@ def load_country_options():
     """
     conn = get_db_connection()
     cur = conn.cursor()
-    cur.execute("SELECT country FROM movies WHERE country IS NOT NULL AND country != ''")
+    cur.execute("SELECT country_primary FROM movies WHERE country_primary IS NOT NULL AND country_primary != ''")
     rows = cur.fetchall()
     conn.close()
 
     counts = {}
     for row in rows:
-        for p in re.split(r'[,/]', row['country']):
+        for p in re.split(r'[,/]', row['country_primary']):
             p = p.strip()
             if p:
                 counts[p] = counts.get(p, 0) + 1
@@ -2087,12 +2135,12 @@ def search_movies(query, genre_filter, status_filter, country_filter, year_filte
                 for en, zh in COUNTRY_MAP_ZH.items():
                     if zh == canonical_zh:
                         equivalents.add(en)
+                equivalents.add(COUNTRY_MAP_EN.get(canonical_zh, canonical_zh))
         
-        country_clauses = []
-        for eq in sorted(equivalents):
-            country_clauses.append("country LIKE ?")
-            params.append(f"%{eq}%")
-        sql += " AND (" + " OR ".join(country_clauses) + ")"
+        # Exact match on the primary country: co-production credits must not
+        # pull a film into every country it lists.
+        sql += " AND LOWER(TRIM(country_primary)) IN (" + ",".join("?" for _ in equivalents) + ")"
+        params.extend(sorted({e.lower() for e in equivalents}))
         
     year_values = _filter_values(year_filter)
     if year_values:
@@ -2410,6 +2458,7 @@ def get_tmdb_tv_as_movie(tv_id, api_key, lang=None):
                 "original_language": d.get("original_language"),
                 "genres": d.get("genres", []),
                 "production_countries": d.get("production_countries", []),
+                "origin_country": d.get("origin_country", []),
                 "spoken_languages": d.get("spoken_languages", []),
                 "credits": d.get("credits", {}),
                 "external_ids": d.get("external_ids", {}),
@@ -3306,7 +3355,7 @@ def score_details_against_signals(details, signals, director_provenance=False):
     lang = signals.get('language')
     if lang and details.get('original_language') == lang:
         score += 80
-    countries = [c.get('name') for c in details.get('production_countries', [])]
+    countries = order_countries_by_origin(details)
     sig_country = signals.get('country')
     if sig_country and countries:
         if any(sig_country.lower() in c.lower() or c.lower() in sig_country.lower() for c in countries):
@@ -3750,6 +3799,7 @@ def autocomplete_movie_metadata_if_needed(m_id, db_movie, force=False, preselect
         or not m_dict.get("imdb_rating") or float(m_dict.get("imdb_rating") or 0.0) == 0.0
         or not m_dict.get("runtime")
         or not m_dict.get("country")
+        or not m_dict.get("original_language")
     )
     # Supplementary fields check
     missing_extra = (
@@ -3886,7 +3936,7 @@ def autocomplete_movie_metadata_if_needed(m_id, db_movie, force=False, preselect
                 _web = web_chinese_fallback(m_dict, not title_zh, not plot_zh)
                 title_zh = title_zh or _web.get('title_zh', '')
                 plot_zh = plot_zh or _web.get('plot_zh', '')
-            countries = [c.get('name') for c in details.get('production_countries', [])]
+            countries = order_countries_by_origin(details)
             country = ", ".join(countries) if countries else ""
             if country:
                 country = re.sub(r'(?<!中国)台湾', '中国台湾', country)
@@ -4970,7 +5020,7 @@ def batch_metadata_dialog(covers_dir):
                     actors_zh = ""
                 if not contains_chinese(plot_zh):
                     plot_zh = ""
-                countries = [c.get('name') for c in details.get('production_countries', [])]
+                countries = order_countries_by_origin(details)
                 country = ", ".join(countries) if countries else ""
                 if country:
                     country = re.sub(r'(?<!中国)台湾', '中国台湾', country)
@@ -6763,9 +6813,7 @@ with st.container():
                 )
             with col_c:
                 def format_country(c):
-                    if st.session_state.lang == 'zh':
-                        return get_country_zh(c)
-                    return c
+                    return get_country_display(c)
 
                 country_filter = _render_filter_multiselect(
                     t("filter_country"), "f_countries", "filter_country_multi", load_country_options(), format_country,
@@ -7382,14 +7430,10 @@ with col_details:
                 runtime_val = f"{movie['runtime']} Mins" if movie['runtime'] else t("unknown_runtime")
                 
                 # Dynamic translation of multiple countries/regions (comma-separated)
-                raw_country = movie['country'] if movie['country'] else ""
-                if st.session_state.lang == 'zh' and raw_country:
-                    import re
-                    parts = [c.strip() for c in re.split(r'[,/]', raw_country) if c.strip()]
-                    translated_countries = [get_country_zh(c) for c in parts]
-                    country_val = " / ".join(translated_countries)
-                else:
-                    country_val = raw_country if raw_country else t("unknown_country")
+                raw_country = movie['country_primary'] if movie['country_primary'] else ""
+                country_val = get_country_display(raw_country) if raw_country else t("unknown_country")
+                full_credits = movie['country'] or ""
+                credit_parts = [c.strip() for c in re.split(r'[,/]', full_credits) if c.strip()]
                     
                 lang_data = dict(movie).get('original_language', '')
                 audio_data = dict(movie).get('languages', '')
@@ -7411,6 +7455,9 @@ with col_details:
                     <span class="custom-badge badge-language">🗣️ {language_val}</span>
                 </div>
                 """, unsafe_allow_html=True)
+                if len(credit_parts) > 1:
+                    st.caption(("合拍署名：" if st.session_state.lang == 'zh' else "Co-production credits: ")
+                               + " / ".join(get_country_display(c) for c in credit_parts))
             
                 # Director
                 st.markdown(f'<p class="movie-metadata-label">{t("director_label")}</p>', unsafe_allow_html=True)
