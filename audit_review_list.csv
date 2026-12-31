@@ -119,7 +119,7 @@ IMDb编号：库中 tt0274468 / 条目 tt1523435
 国别：库中 South Africa / 条目 Japan
 导演：库中 Percival Rubens / 条目 Yoshitarō Nomura",库中字段旧，TMDB条目正确,保留当前条目，按条目值更新库中字段,当前关联条目《The Demon》(1978) 与库中的片名、年份一致，冲突的是语言、国别、导演等字段，库中记录较旧。 文件名年份为 1978，与库中 1979 不一致。,313466《Demon Strike》(1979),同意建议
 6342,Schatten der Zeit,Schatten der Zeit,2005,shadows of  time.avi,,"Shadows of Time (37471, 2005)","片名：库中 Schatten der Zeit / 条目 Shadows of Time
-语言：库中 Bangla / 条目 bn",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 669679《H.P. Lovecraft: The Shadow Out of Time》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,669679《H.P. Lovecraft: The Shadow Out of Time》(1975),
+语言：库中 Bangla / 条目 bn",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 669679《H.P. Lovecraft: The Shadow Out of Time》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,669679《H.P. Lovecraft: The Shadow Out of Time》(1975),保留当前条目（按条目年份修正）
 6356,一个都不能走,A Report on the Party and Guests,1966,o slavnosti a hostech.avi,,"A Report on the Party and the Guests (666232, 2020)","年份：库中 1966 / 条目 2020
 IMDb编号：库中 tt0063371 / 条目 tt13011526
 语言：库中 Czech / 条目 da
@@ -128,7 +128,7 @@ IMDb编号：库中 tt0063371 / 条目 tt13011526
 6357,诺斯费拉图：夜晚的幽灵,Nosferatu,1922,nosferatu.the.vampyre.1979.1080p.bluray.h264.aac-rarbg.mp4,1979,"Nosferatu the Vampyre (6404, 1979)","年份：库中 1922 / 条目 1979
 IMDb编号：库中 tt0013442 / 条目 tt0079641
 导演：库中 F.W. Murnau / 条目 Werner Herzog",TMDB条目错，库中信息正确,改用候选 653《Nosferatu》(1922),库中记录的是《诺斯费拉图：夜晚的幽灵》(1922)，但当前关联的条目是《Nosferatu the Vampyre》(1979)，不是同一部片；候选条目与库中的片名、年份一致。 条目值里的 IMDb 编号属于错配的那部片，不是本片的。 文件名年份为 1979，与库中 1922 不一致。 文件名年份 1979 与库中 1922 不一致，库中年份建议一并修正。 TMDB 评分：当前条目 7.3，候选 7.6。,653《Nosferatu》(1922),按年份保留当前条目（文件名年份 1979）
-6402,美式晚宴,Dinner in America,2020,dinner.in.america.2020.brrip.xvid.ac3-xvid.avi,2020,"Dinner in America (653664, 2022)",年份：库中 2020 / 条目 2022,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 410982《Brett Gelman's Dinner in America》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,410982《Brett Gelman's Dinner in America》(2016),
+6402,美式晚宴,Dinner in America,2020,dinner.in.america.2020.brrip.xvid.ac3-xvid.avi,2020,"Dinner in America (653664, 2022)",年份：库中 2020 / 条目 2022,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 410982《Brett Gelman's Dinner in America》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,410982《Brett Gelman's Dinner in America》(2016),保留当前条目（按条目年份修正）
 6453,少棒闯天下之小小远征军,The Bad News Bears,1976,the.bad.news.bears.1979.ws.dvdrip.ac3.x264-rekode.mkv,1979,"The Bad News Bears Go to Japan (66946, 1978)","年份：库中 1976 / 条目 1978
 IMDb编号：库中 tt0074174 / 条目 tt0077199
 导演：库中 Michael Ritchie / 条目 John Berry",TMDB条目错，库中信息正确,改用候选 23479《The Bad News Bears》(1976),库中记录的是《少棒闯天下之小小远征军》(1976)，但当前关联的条目是《The Bad News Bears Go to Japan》(1978)，不是同一部片；候选条目与库中的片名、年份一致。 条目值里的 IMDb 编号属于错配的那部片，不是本片的。 文件名年份为 1979，与库中 1976 不一致。 文件名年份 1979 与库中 1976 不一致，库中年份建议一并修正。 TMDB 评分：当前条目 4.8，候选 6.9。,23479《The Bad News Bears》(1976),按年份保留当前条目（文件名年份 1979）
@@ -142,21 +142,21 @@ IMDb编号：库中 tt0074592 / 条目 tt0460812
 导演：库中 Daryl Duke / 条目 Ed Stone",TMDB条目错，库中信息正确,改用候选 252735《Griffin and Phoenix》(1976),库中记录的是《格里芬与菲尼克斯》(1976)，但当前关联的条目是《Griffin & Phoenix》(2006)，不是同一部片；候选条目与库中的片名、年份一致。 条目值里的 IMDb 编号属于错配的那部片，不是本片的。 文件名年份为 2006，与库中 1976 不一致。 文件名年份 2006 与库中 1976 不一致，库中年份建议一并修正。 TMDB 评分：当前条目 7.1，候选 5.3。,252735《Griffin and Phoenix》(1976),按年份保留当前条目（文件名年份 2006）
 6671,纽伦堡,Nuremberg,2000,[纽伦堡审判].nuremberg.2000.cd1.ac3.ws.dvdrip.xvid-finale.avi,2000,"Nuremberg (1214931, 2025)","年份：库中 2000 / 条目 2025
 IMDb编号：库中 tt0208629 / 条目 tt29567915
-片长：库中 180分钟 / 条目 149分钟",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1045933《Nuremberg》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1045933《Nuremberg》(1996),
-6676,灵动：鬼影实录,Paranormal Activity,2007,[灵动：鬼影实录].paranormal.activity.limited.dvdrip.xvid-jumanji.avi,,"Paranormal Activity (23827, 2009)",年份：库中 2007 / 条目 2009,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1592452《Paranormal Activity》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1592452《Paranormal Activity》(2027),
+片长：库中 180分钟 / 条目 149分钟",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1045933《Nuremberg》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1045933《Nuremberg》(1996),改用候选（IMDb tt0208629）
+6676,灵动：鬼影实录,Paranormal Activity,2007,[灵动：鬼影实录].paranormal.activity.limited.dvdrip.xvid-jumanji.avi,,"Paranormal Activity (23827, 2009)",年份：库中 2007 / 条目 2009,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1592452《Paranormal Activity》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1592452《Paranormal Activity》(2027),保留当前条目（按条目年份修正）
 6767,爱的新世界,Tokyo Decadence,1992,tokyo.decadence.[堕落东京].[德版.未删节].1992.bd.1080p.x265.10bit.aac.japanese.内封中简-ffansbd.mkv,1992,"A New Love in Tokyo (108433, 1994)","年份：库中 1992 / 条目 1994
 IMDb编号：库中 tt0105622 / 条目 tt0109059
-导演：库中 Ryû Murakami / 条目 Banmei Takahashi",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 65180《New Tokyo Decadence: The Slave》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,65180《New Tokyo Decadence: The Slave》(2007),
+导演：库中 Ryû Murakami / 条目 Banmei Takahashi",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 65180《New Tokyo Decadence: The Slave》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,65180《New Tokyo Decadence: The Slave》(2007),改用候选（IMDb tt0105622）
 7012,猛犸复活,Mammoth,2009,[猛犸象].mammoth.2008.x264.dts-waf.mkv,2008,"Mammoth (41419, 2006)","年份：库中 2009 / 条目 2006
 IMDb编号：库中 tt1038043 / 条目 tt0487037
 导演：库中 Lukas Moodysson / 条目 Abram Cox
 片长：库中 125分钟 / 条目 90分钟",TMDB条目错，库中信息正确,改用候选 33974《Mammoth》(2009),库中记录的是《猛犸复活》(2009)，但当前关联的条目是《Mammoth》(2006)，不是同一部片；候选条目与库中的片名、年份一致。 条目值里的 IMDb 编号属于错配的那部片，不是本片的。 文件名年份为 2008，与库中 2009 不一致。 文件名年份 2008 与库中 2009 不一致，库中年份建议一并修正。 TMDB 评分：当前条目 4.5，候选 6.2。,33974《Mammoth》(2009),按年份改用候选（文件名年份 2008）
-7030,坠入,The Fall,2006,[坠入].the.fall.2006.limited.dvdrip.xvid-nodlabs.cd1.avi,2006,"The Fall (14784, 2008)",年份：库中 2006 / 条目 2008,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 207467《The Fall》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,207467《The Fall》(2009),
+7030,坠入,The Fall,2006,[坠入].the.fall.2006.limited.dvdrip.xvid-nodlabs.cd1.avi,2006,"The Fall (14784, 2008)",年份：库中 2006 / 条目 2008,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 207467《The Fall》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,207467《The Fall》(2009),保留当前条目（按条目年份修正）
 7100,龙争虎斗,Ejdeha Vared Mishavad!,2016,a.dragon.arrives.[龙来了].2016.hd720p.x264.aac.farsi.chs.mp4,2016,"Enter the Dragon (9461, 1973)","年份：库中 2016 / 条目 1973
 IMDb编号：库中 tt5463378 / 条目 tt0070034
 语言：库中 Persian / 条目 en
 国别：库中 Iran / 条目 Hong Kong SAR China, United States
-导演：库中 Mani Haghighi / 条目 Robert Clouse",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1074178《Chasing the Dragon》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1074178《Chasing the Dragon》(2023),
+导演：库中 Mani Haghighi / 条目 Robert Clouse",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1074178《Chasing the Dragon》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1074178《Chasing the Dragon》(2023),改用候选 377150《A Dragon Arrives!》(2016)
 7294,玛尔塔,Martha,1974,martha.[玛尔塔].1974.german.1080p.bluray.h264.aac-vxt.mp4,1974,"Martha (1165994, 1974)","IMDb编号：库中 tt0070374 / 条目 tt1661406
 语言：库中 German / 条目 nl
 国别：库中 West Germany / 条目 Netherlands
@@ -175,7 +175,7 @@ IMDb编号：库中 tt0430082 / 条目 tt2513344
 IMDb编号：库中 tt0098063 / 条目 tt0851578
 语言：库中 Italian / 条目 ja
 国别：库中 Italy / 条目 Japan
-导演：库中 Tinto Brass / 条目 Satoshi Kon",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1179987《Paprika》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1179987《Paprika》(1933),
+导演：库中 Tinto Brass / 条目 Satoshi Kon",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1179987《Paprika》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1179987《Paprika》(1933),改用候选（IMDb tt0098063）
 7499,芳华,Youth,2015,youth.[芳华].2017.hd720p.x264.aac.mandarin.chs.mp4,2017,"Youth (457251, 2017)","年份：库中 2015 / 条目 2017
 IMDb编号：库中 tt3312830 / 条目 tt6654316
 语言：库中 English / 条目 zh
@@ -183,14 +183,14 @@ IMDb编号：库中 tt3312830 / 条目 tt6654316
 7511,天使行动2：火凤狂龙,Dong feng po,2010,dong feng po.[2010].[东风破bd粤语中字1024高清.rmvb,2010,"Iron Angels 2 (75694, 1988)","年份：库中 2010 / 条目 1988
 IMDb编号：库中 tt1756487 / 条目 tt0098474
 导演：库中 Clement Sze-Kit Cheng, Yan Yan Mak / 条目 Teresa Woo San
-片长：库中 126分钟 / 条目 97分钟",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,
+片长：库中 126分钟 / 条目 97分钟",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,保留当前条目（按条目年份修正）
 7545,向日葵,Sunflower,2006,haebaragi.[2004].[向日葵.hd1280高清韩语中字.mp4,2004,"Sunflower (38019, 2005)","IMDb编号：库中 tt0923714 / 条目 tt0401808
 语言：库中 Korean / 条目 zh
 国别：库中 South Korea / 条目 China
 导演：库中 Seok-Beom Kang / 条目 Zhang Yang",TMDB条目错，库中信息正确,改用候选 49283《Sunflower》(2006),库中记录的是《向日葵》(2006)，但当前关联的条目是《Sunflower》(2005)，不是同一部片；候选条目与库中的片名、年份一致。 条目值里的 IMDb 编号属于错配的那部片，不是本片的。 文件名年份为 2004，与库中 2006 不一致。 文件名年份 2004 与库中 2006 不一致，库中年份建议一并修正。 TMDB 评分：当前条目 6.1，候选 6.9。,49283《Sunflower》(2006),按年份保留当前条目（文件名年份 2004）
 7581,失翼灵雀,Larks on a String,1969,skrivánci na nitir .[1969].[失翼灵雀 被拴住的云雀][dvd-rmvb][中文字幕].rmvb,1969,"Larks on a String (12078, 1990)","年份：库中 1969 / 条目 1990
 语言：库中 Czech / 条目 cs
-导演：库中 Jirí Menzel / 条目 Jiří Menzel",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,
+导演：库中 Jirí Menzel / 条目 Jiří Menzel",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,保留当前条目（按条目年份修正）
 7600,带一片风景走,Leaving Gracefully,2011,leaving gracefully.[2011].[带一片风景走dvd国语中字.rmvb,2011,"Leaving Gracefully (113946, 2011)","语言：库中 Mandarin / 条目 zh
 国别：库中 Taiwan / 条目 China
 导演：库中 Chia-Chia Peng / 条目 Peng Chia-chia",库中字段旧，TMDB条目正确,保留当前条目，按条目值更新库中字段,当前关联条目《Leaving Gracefully》(2011) 与库中的片名、年份一致，冲突的是语言、国别、导演等字段，库中记录较旧。,,同意建议
@@ -200,7 +200,7 @@ IMDb编号：库中 tt0381838 / 条目 tt0462683
 国别：库中 South Korea / 条目 France
 导演：库中 Eon-Hie Lee / 条目 Zabou Breitman",TMDB条目错，库中信息正确,改用候选 41091《...ing》(2003),库中记录的是《我生命中的男人》(2003)，但当前关联的条目是《The Man of My Life》(2006)，不是同一部片；候选条目与库中的片名、年份一致。 条目值里的 IMDb 编号属于错配的那部片，不是本片的。 TMDB 评分：当前条目 5.9，候选 6.8。,41091《...ing》(2003),按年份改用候选（文件名年份 2003）
 7666,百鸟朝凤,Song of the Phoenix,2013,song of the phoenix.[2013].[百鸟朝凤.720p.hd国语中字.mkv,2013,"Song of the Phoenix (308924, 2016)","年份：库中 2013 / 条目 2016
-导演：库中 Tian-Ming Wu / 条目 Wu Tianming",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,
+导演：库中 Tian-Ming Wu / 条目 Wu Tianming",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,保留当前条目（按条目年份修正）
 7733,雷贝格与塔可夫斯基：《潜行者》的反面,The Reverse,2009,rewers.[2009].[颠倒黑白bd中英双字1024高清.rmvb,2009,"Rerberg and Tarkovsky. The Reverse Side of 'Stalker' (182659, 2009)","IMDb编号：库中 tt1514837 / 条目 tt1373300
 语言：库中 Polish / 条目 ru
 国别：库中 Poland / 条目 Russia
@@ -215,23 +215,23 @@ IMDb编号：库中 tt0206313 / 条目 tt5515022
 导演：库中 Jian-Zhong Huang / 条目 Gao Qunshu",TMDB条目错，库中信息正确,改用候选 341564《The Spring Festival》(1991),库中记录的是《过年好》(1991)，但当前关联的条目是《The New Year's Eve Of Old Lee》(2016)，不是同一部片；候选条目与库中的片名、年份一致。 条目值里的 IMDb 编号属于错配的那部片，不是本片的。 TMDB 评分：当前条目 5.2，候选 7.5。,341564《The Spring Festival》(1991),按年份改用候选（文件名年份 1991）
 7753,不死鸟,Phoenix‎,2014,phoenix‎.[不死鸟].2014.bd1280超清中德双字.mp4,2014,"Phoenix (1525682, 2014)","语言：库中 German / 条目 hu
 导演：库中 Christian Petzold / 条目 Desire Dubounet",TMDB条目错，库中信息正确,改用候选 254578《Phoenix》(2014),库中记录的是《不死鸟》(2014)，但当前关联的条目是《Phoenix》(2014)，不是同一部片；候选条目与库中的片名、年份一致。 TMDB 评分：当前条目 未知，候选 6.9。两边评分相同、均不高于 7 或无法获取，暂不自动判断。,254578《Phoenix》(2014),改用候选 254578《Phoenix》(2014)
-7809,你是下一个,You're Next,2011,you're next.[2011].[你是下一个.bd.720p.中英双字幕.rmvb,2011,"You're Next (83899, 2013)",年份：库中 2011 / 条目 2013,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1825627《You're Next》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1825627《You're Next》(1921),
+7809,你是下一个,You're Next,2011,you're next.[2011].[你是下一个.bd.720p.中英双字幕.rmvb,2011,"You're Next (83899, 2013)",年份：库中 2011 / 条目 2013,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1825627《You're Next》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1825627《You're Next》(1921),保留当前条目（按条目年份修正）
 8320,Scratch,Scratch,2001,scratch.[2015].[黑吃黑.hd.720p.英语中字.mkv,2015,"Scratch (350382, 2015)","年份：库中 2001 / 条目 2015
 IMDb编号：库中 tt0143861 / 条目 tt4270242
 国别：库中 United States / 条目 Canada
 导演：库中 Doug Pray / 条目 Sebastien Godron",TMDB条目错，库中信息正确,改用候选 18984《Scratch》(2001),库中记录的是《Scratch》(2001)，但当前关联的条目是《Scratch》(2015)，不是同一部片；候选条目与库中的片名、年份一致。 条目值里的 IMDb 编号属于错配的那部片，不是本片的。 文件名年份为 2015，与库中 2001 不一致。 文件名年份 2015 与库中 2001 不一致，库中年份建议一并修正。 TMDB 评分：当前条目 5.5，候选 7.8。,18984《Scratch》(2001),按年份保留当前条目（文件名年份 2015）
 8361,枪王之王,Cheung wong,2000,double tap.[枪王].2000.bd1080p.国粤双语中字.mp4,2000,"Triple Tap (44245, 2010)","年份：库中 2000 / 条目 2010
 IMDb编号：库中 tt0258489 / 条目 tt1535495
-导演：库中 Chi-Leung Law / 条目 Derek Yee Tung-Sing",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 52451《The Three Musketeers》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,52451《The Three Musketeers》(2011),
+导演：库中 Chi-Leung Law / 条目 Derek Yee Tung-Sing",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 52451《The Three Musketeers》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,52451《The Three Musketeers》(2011),改用候选 127849《Double Tap》(2000)
 8403,暴风骤雨,Feng bao,2013,firestorm.[2013].[风暴.hd.720p.国语中字.rmvb,2013,"Bao feng zhou yu (836744, 1961)","年份：库中 2013 / 条目 1961
 IMDb编号：库中 tt3341072 / 条目 tt6619606
 语言：库中 Cantonese / 条目 zh
-导演：库中 Alan Yuen / 条目 Xie Tieli",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 112437《Somebody Up There Likes Me》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,112437《Somebody Up There Likes Me》(1996),
+导演：库中 Alan Yuen / 条目 Xie Tieli",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 112437《Somebody Up There Likes Me》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,112437《Somebody Up There Likes Me》(1996),改用候选 244114《Firestorm》(2013)
 8473,西伯利亚，我的爱,Monamour,2006,无,,"Siberia, Monamour (80670, 2011)","年份：库中 2006 / 条目 2011
 IMDb编号：库中 tt0480919 / 条目 tt1823202
 语言：库中 Italian / 条目 ru
 国别：库中 Italy / 条目 Russia
-导演：库中 Tinto Brass / 条目 Slava Ross",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1289608《Taxi Monamour》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1289608《Taxi Monamour》(2024),
+导演：库中 Tinto Brass / 条目 Slava Ross",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1289608《Taxi Monamour》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1289608《Taxi Monamour》(2024),保留当前条目（按条目年份修正）
 8520,重振球风,Bong ga,2007,无,,"Gridiron Gang (9766, 2006)","IMDb编号：库中 tt1045818 / 条目 tt0421206
 语言：库中 Cantonese / 条目 en
 国别：库中 Hong Kong / 条目 United States
@@ -239,7 +239,7 @@ IMDb编号：库中 tt0480919 / 条目 tt1823202
 片长：库中 93分钟 / 条目 126分钟",库中字段旧，TMDB条目正确,保留当前条目，按条目值更新库中字段,当前关联条目《Gridiron Gang》(2006) 与库中的片名、年份一致，冲突的是语言、国别、导演等字段，库中记录较旧。,462455《Haikara-san: Here Comes Miss Modern Part 1》(2017),同意建议
 8532,夺命手机,Echelon Conspiracy,2011,无,,"Echelon Conspiracy (16325, 2009)","年份：库中 2011 / 条目 2009
 导演：库中 Henry Todd, Greg Marcks / 条目 Greg Marcks
-片长：库中 68分钟 / 条目 105分钟",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,
+片长：库中 68分钟 / 条目 105分钟",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,保留当前条目（按条目年份修正）
 8572,炎热的夜晚,One Night In The Supermarket,2009,无,,"In the Heat of the Night (10633, 1967)","年份：库中 2009 / 条目 1967
 IMDb编号：库中 tt1514426 / 条目 tt0061811
 语言：库中 Chinese / 条目 en
@@ -252,10 +252,10 @@ IMDb编号：库中 tt0485863 / 条目 tt0082470
 8740,太太的情人,Ching yan,2008,无,,"My Wife's Lover (82849, 1992)","年份：库中 2008 / 条目 1992
 IMDb编号：库中 tt1330525 / 条目 tt0122182
 导演：库中 Dante Lam / 条目 Kevin Chu
-片长：库中 109分钟 / 条目 83分钟",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 566993《Hong Kong Show Girls》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,566993《Hong Kong Show Girls》(1996),
+片长：库中 109分钟 / 条目 83分钟",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 566993《Hong Kong Show Girls》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,566993《Hong Kong Show Girls》(1996),保留当前条目（1992）
 8871,金枝玉叶2,Gam chi yuk yip,1994,无,,"Who's the Woman, Who's the Man? (133578, 1996)","年份：库中 1994 / 条目 1996
 IMDb编号：库中 tt0109958 / 条目 tt0116462
-导演：库中 Peter Ho-Sun Chan, Chi Lee / 条目 Peter Chan",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,
+导演：库中 Peter Ho-Sun Chan, Chi Lee / 条目 Peter Chan",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,保留当前条目（按条目年份修正）
 9184,肉体的恶魔,Devil In The Door Step,2000,无,,"Devil in the Flesh (35705, 1986)","年份：库中 2000 / 条目 1986
 IMDb编号：库中 tt0245929 / 条目 tt0090944
 语言：库中 Chinese / 条目 it
@@ -265,7 +265,7 @@ IMDb编号：库中 tt0245929 / 条目 tt0090944
 IMDb编号：库中 tt0102886 / 条目 tt0314907
 语言：库中 Cantonese / 条目 zh
 国别：库中 Hong Kong / 条目 Taiwan
-导演：库中 Peter Ho-Sun Chan / 条目 Lee Hsing",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 356875《Small Town Story》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,356875《Small Town Story》(1953),
+导演：库中 Peter Ho-Sun Chan / 条目 Lee Hsing",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 356875《Small Town Story》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,356875《Small Town Story》(1953),改用候选 256077《双城故事》(1991)
 9288,万尼亚舅舅,Uncle Vanya,1970,uncle_vanya_1970.mp4,,"Uncle Vanya (120192, 1970)","IMDb编号：库中 tt0065671 / 条目 tt0066504
 语言：库中 Russian / 条目 en
 国别：库中 Soviet Union / 条目 United Kingdom
@@ -278,7 +278,7 @@ IMDb编号：库中 tt0102886 / 条目 tt0314907
 9341,最后一夜,Last Night,2010,last.night.1998.1080p.webrip.x264-rarbg.mp4,1998,"Last Night (16129, 1998)","年份：库中 2010 / 条目 1998
 IMDb编号：库中 tt1294688 / 条目 tt0156729
 导演：库中 Massy Tadjedin / 条目 Don McKellar",TMDB条目错，库中信息正确,改用候选 23830《Last Night》(2010),库中记录的是《最后一夜》(2010)，但当前关联的条目是《Last Night》(1998)，不是同一部片；候选条目与库中的片名、年份一致。 条目值里的 IMDb 编号属于错配的那部片，不是本片的。 文件名年份为 1998，与库中 2010 不一致。 文件名年份 1998 与库中 2010 不一致，库中年份建议一并修正。 TMDB 评分：当前条目 6.6，候选 6.2。,23830《Last Night》(2010),按年份保留当前条目（文件名年份 1998）
-9343,拓荒者,Heartland,1979,Heartland.1979.1080p.WEBRip.x264-RARBG.mp4,1979,"Heartland (49427, 1981)",年份：库中 1979 / 条目 1981,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1543469《Heartland》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1543469《Heartland》(2026),
+9343,拓荒者,Heartland,1979,Heartland.1979.1080p.WEBRip.x264-RARBG.mp4,1979,"Heartland (49427, 1981)",年份：库中 1979 / 条目 1981,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 去掉年份过滤后搜到候选 1543469《Heartland》，但两边年份都无法与文件名年份对应，请人工确认是否同一部片。,1543469《Heartland》(2026),保留当前条目（按条目年份修正）
 9428,小妇人,Little Women,1994,little.women.[小妇人].1994.bd-1080p.x264.aac.chs-99mp4.mp4,1994,"Little Women (331482, 2019)",年份：库中 1994 / 条目 2019,需人工确认,对比候选 9587《Little Women》(1994) 后确认,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 TMDB 评分：当前条目 7.8，候选 7.3。,9587《Little Women》(1994),按年份改用候选（文件名年份 1994）
 9429,外卖,Take Out,2004,Take.Out.2004.CHINESE.1080p.BluRay.H264.AAC-VXT.mp4,2004,"Take Out (37736, 2008)","年份：库中 2004 / 条目 2008
 语言：库中 Mandarin / 条目 zh",需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 TMDB 评分：当前条目 7.0，候选 5.0。,1006006《Take Out》(2005),按年份改用候选（文件名年份 2004）
@@ -339,7 +339,7 @@ IMDb编号：库中 tt1294688 / 条目 tt0156729
 9547,童军手册之僵尸启示录,The Guide,2014,The.Guide.2014.UKRAINIAN.1080p.WEBRip.x265-VXT.mp4,2014,"Scouts Guide to the Zombie Apocalypse (273477, 2015)","语言：库中 Ukrainian / 条目 en
 国别：库中 Ukraine / 条目 United States
 片长：库中 122分钟 / 条目 93分钟",库中字段旧，TMDB条目正确,保留当前条目，按条目值更新库中字段,当前关联条目《Scouts Guide to the Zombie Apocalypse》(2015) 与库中的片名、年份一致，冲突的是语言、国别、导演等字段，库中记录较旧。,293122《The Guide》(2014),同意建议
-9548,工作与时日,The Works And Days Of Tayoko Shiojiri In The Shiotani Basin,2020,The.Works.And.Days.Of.Tayoko.Shiojiri.In.The.Shiotani.Basin.2020.JAPANESE.WEBRip.x264-VXT.mp4,2020,"The Works and Days (of Tayoko Shiojiri in the Shiotani Basin) (664591, 2022)",年份：库中 2020 / 条目 2022,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,
+9548,工作与时日,The Works And Days Of Tayoko Shiojiri In The Shiotani Basin,2020,The.Works.And.Days.Of.Tayoko.Shiojiri.In.The.Shiotani.Basin.2020.JAPANESE.WEBRip.x264-VXT.mp4,2020,"The Works and Days (of Tayoko Shiojiri in the Shiotani Basin) (664591, 2022)",年份：库中 2020 / 条目 2022,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,保留当前条目（按条目年份修正）
 9552,心中天网岛,Double Suicide,1969,Double.Suicide.1969.JAPANESE.ENSUBBED.1080p.WEBRip.x264-VXT.mp4,1969,"Double Suicide Story (1587881, 1983)","年份：库中 1969 / 条目 1983
 片长：库中 105分钟 / 条目 16分钟",TMDB条目错，库中信息正确,改用候选 45713《Double Suicide》(1969),库中记录的是《心中天网岛》(1969)，但当前关联的条目是《Double Suicide Story》(1983)，不是同一部片；候选条目与库中的片名、年份一致。 TMDB 评分：当前条目 未知，候选 7.1。,45713《Double Suicide》(1969),按年份改用候选（文件名年份 1969）
 9555,秘密花园,The Garden,1995,Zahrada 1995 (The Garden) DvdRip x264 DD 2.0 multisub-HighCode.mkv,,"The Secret Garden (11236, 1993)","年份：库中 1995 / 条目 1993
@@ -354,7 +354,7 @@ IMDb编号：库中 tt1294688 / 条目 tt0156729
 片长：库中 219分钟 / 条目 179分钟",库中字段旧，TMDB条目正确,保留当前条目，按条目值更新库中字段,当前关联条目《A New Old Play》(2022) 与库中的片名、年份一致，冲突的是语言、国别、导演等字段，库中记录较旧。,,同意建议
 9571,戏剧训练营,Theater Camp,2023,Theater.camp.2023.1080p.web.h264-accomplishedyak.mkv,2023,"Theater Camp (723919, 2020)","年份：库中 2023 / 条目 2020
 片长：库中 92分钟 / 条目 18分钟",需人工确认,对比候选 986054《Theater Camp》(2023) 后确认,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 TMDB 评分：当前条目 10.0，候选 6.4。,986054《Theater Camp》(2023),按年份改用候选（文件名年份 2023）
-9574,沃尔科诺戈夫上尉逃亡记,Captain Volkonogov Escaped,2021,captain volkonogov escaped 10bit 720p av1tester.mkv,,"Captain Volkonogov Escaped (818621, 2023)",年份：库中 2021 / 条目 2023,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,
+9574,沃尔科诺戈夫上尉逃亡记,Captain Volkonogov Escaped,2021,captain volkonogov escaped 10bit 720p av1tester.mkv,,"Captain Volkonogov Escaped (818621, 2023)",年份：库中 2021 / 条目 2023,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 没有可对比的候选条目，未按评分判断。,,保留当前条目（按条目年份修正）
 9579,雏菊,Daisies,1966,daisies.[雏菊].1966.bluray.720p.x264.ac3-cnscg[捷克语中字2.3g].mkv,1966,"Daisies (1404004, 2013)","年份：库中 1966 / 条目 2013
 语言：库中 Czech / 条目 en
 国别：库中 Czechoslovakia / 条目 Canada
@@ -379,7 +379,7 @@ IMDb编号：库中 tt1294688 / 条目 tt0156729
 语言：库中 Japanese / 条目 en
 国别：库中 Japan / 条目 United States
 片长：库中 127分钟 / 条目 91分钟",需人工确认,对比候选 1050035《Monster》(2023) 后确认,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 TMDB 评分：当前条目 6.7，候选 7.9。,1050035《Monster》(2023),按年份改用候选（文件名年份 2023）
-9637,Svadba Tui,Svadba Tui,2025,Svadba.Tui.2006.x264.DVDRip.mkv,2006,"Three Weddings and One Escape (1525315, 2025)",片名：库中 Svadba Tui / 条目 Three Weddings and One Escape,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 文件名年份为 2006，与库中 2025 不一致。 没有可对比的候选条目，未按评分判断。,,
+9637,Svadba Tui,Svadba Tui,2025,Svadba.Tui.2006.x264.DVDRip.mkv,2006,"Three Weddings and One Escape (1525315, 2025)",片名：库中 Svadba Tui / 条目 Three Weddings and One Escape,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 文件名年份为 2006，与库中 2025 不一致。 没有可对比的候选条目，未按评分判断。,,保留当前条目（按条目年份修正）
 9669,玫瑰少年梦,My Life In Pink,2025,my.life.in.pink.[玫瑰少年梦].1997.1080p.bluray.x265.10bit.dts-sonyhd.mkv,1997,"Camille Solari: Hello New Zealand My Life In Pink (1436689, 2025)",语言：库中 fr / 条目 en,需人工确认,请对照文件名确认后告知处理方式,库中信息与当前条目部分一致、部分冲突，请对照文件名确认影片本身是哪一部。 文件名年份为 1997，与库中 2025 不一致。 文件名年份 1997 与库中 2025 不一致，库中年份建议一并修正。 TMDB 评分：当前条目 未知，候选 6.9。,27103《My Life in Pink》(1997),按年份改用候选（文件名年份 1997）
 9677,朱同在三年级丢失了超能力,Day Dreaming,2004,day dreaming.[.朱同在三年级丢失了超能力].2023.hd.1080p.国语中英双字.mkv,2023,"Day Dreaming (506278, 2004)",语言：库中 zh / 条目 en,库中字段旧，TMDB条目正确,保留当前条目，按条目值更新库中字段,当前关联条目《Day Dreaming》(2004) 与库中的片名、年份一致，冲突的是语言、国别、导演等字段，库中记录较旧。 文件名年份为 2023，与库中 2004 不一致。,1136557《Day Dreaming》(2024),同意建议
 9692,姥姥的外孙,How To Make A Million Before Grandma Die,2024,how to make a million before grandma die.[姥姥的外孙].2024.hd.1080p.泰国双语中字.mkv,2024,"How to make a scary story? (1386115, 2024)","片名：库中 姥姥的外孙 / 条目 How to make a scary story?
