@@ -5,6 +5,9 @@ conflict as "field: stored value vs entry value", the best alternative found by
 search, and what the reviewer has to decide. Nothing is written to the
 database.
 
+Candidate search needs network access; without it the sheet still lists every
+conflict but leaves the candidate column empty.
+
 Run:  /Users/shanfu/cc/.venv/bin/python audit_review_report.py
 """
 import csv
@@ -72,26 +75,44 @@ def find_candidate(row, details):
     return best, best_score
 
 
-def suggestion(row, current, best, best_score, file_year=None):
-    if not best or str(best.get("id")) == str(row["tmdb_id"]):
-        advice = "未找到更优候选，请人工确认库中信息或当前条目"
+def verdict_and_advice(row, current, best, best_score, file_year=None):
+    """Decide which side is wrong and say it in plain language."""
+    current_score = a.score(row, current) if current else 0
+    current_title = (current.get("title") or current.get("name") or "") if current else ""
+    current_year = a.entry_year(current) if current else None
+    current_title_score = max(
+        (a.title_sim(x, y) for x in a.row_titles(row) for y in a.entry_titles(current)), default=0
+    ) if current else 0
+    current_year_ok = bool(row["year"] and current_year and abs(int(row["year"]) - current_year) <= 1)
+
+    best_title = (best.get("title") or best.get("name") or "") if best else ""
+    best_year = a.entry_year(best) if best else None
+    best_title_score = max(
+        (a.title_sim(x, y) for x in a.row_titles(row) for y in a.entry_titles(best)), default=0
+    ) if best else 0
+    best_year_ok = bool(row["year"] and best_year and abs(int(row["year"]) - best_year) <= 1)
+    best_label = f"{best.get('id')}《{best_title}》({best_year})" if best else ""
+
+    if (best and str(best.get("id")) != str(row["tmdb_id"])
+            and best_score >= current_score + 60 and best_title_score >= 95 and best_year_ok):
+        verdict = "TMDB条目错，库中信息正确"
+        advice = f"改用候选 {best_label}"
+        note = (f"库中记录的是《{row['title_zh'] or row['title']}》({row['year']})，"
+                f"但当前关联的条目是《{current_title}》({current_year})，不是同一部片；"
+                f"候选条目与库中的片名、年份一致。")
+    elif current_title_score >= 95 and current_year_ok:
+        verdict = "库中字段旧，TMDB条目正确"
+        advice = "保留当前条目，按条目值更新库中字段"
+        note = (f"当前关联条目《{current_title}》({current_year}) 与库中的片名、年份一致，"
+                f"冲突的是语言、国别、导演等字段，库中记录较旧。")
     else:
-        current_score = a.score(row, current) if current else 0
-        best_title = max(
-            (a.title_sim(x, y) for x in a.row_titles(row) for y in a.entry_titles(best)), default=0
-        )
-        year = a.entry_year(best)
-        year_ok = bool(row["year"] and year and abs(int(row["year"]) - year) <= 1)
-        label = f"{best.get('id')}《{best.get('title') or best.get('name')}》({year})"
-        if best_score >= current_score + 60 and best_title >= 95 and year_ok:
-            advice = f"疑似当前条目匹配错，建议改用候选 {label}"
-        elif best_score > current_score:
-            advice = f"候选 {label} 可能更合适，请对比后确认"
-        else:
-            advice = f"未找到更优候选（最佳 {label}），请人工确认"
+        verdict = "需人工确认"
+        advice = "请对照文件名确认后告知处理方式"
+        note = "库中信息与当前条目部分一致、部分冲突，搜索也没有找到明显更优的候选。"
+
     if file_year and row["year"] and str(file_year) != str(row["year"]):
-        advice += f"；注意文件名年份为 {file_year}，与库中 {row['year']} 不一致，先确认影片本身是哪一部"
-    return advice
+        note += f" 另外文件名年份为 {file_year}，与库中 {row['year']} 不一致，先确认影片本身是哪一部。"
+    return verdict, advice, note
 
 
 def main():
@@ -121,8 +142,9 @@ def main():
 
     with open(OUT, "w", newline="", encoding="utf-8-sig") as f:
         w = csv.writer(f)
-        w.writerow(["id", "中文名", "英文名", "年份", "文件名", "文件名年份", "当前TMDB条目",
-                    "冲突字段", "库中值", "条目值", "候选条目", "建议操作"])
+        w.writerow(["id", "中文名", "英文名", "年份", "文件名", "文件名年份",
+                    "当前关联的TMDB条目", "冲突概要（库中 / 条目）", "判断", "建议操作",
+                    "说明", "候选条目"])
         for row, d, best, best_score in evaluated:
             filename = os.path.basename(
                 (row["physical_path_mac"] or row["physical_path"] or "").replace("\\", "/")
@@ -131,15 +153,19 @@ def main():
             file_year = file_year_match.group(1) if file_year_match else ""
             current_label = f"{d.get('title') or d.get('name')} ({d.get('id')}, {a.entry_year(d)})"
             conflicts = describe_conflicts(row, d)
-            advice = suggestion(row, d, best, best_score, file_year)
+            summary = "\n".join(
+                f"{field}：库中 {stored} / 条目 {entry}" for field, stored, entry in conflicts
+            )
+            verdict, advice, note = verdict_and_advice(row, d, best, best_score, file_year)
+            if any(field == "IMDb编号" for field, _, _ in conflicts) and verdict.startswith("TMDB条目错"):
+                note += " 条目值里的 IMDb 编号属于错配的那部片，不是本片的。"
             candidate_label = ""
             if best and str(best.get("id")) != str(row["tmdb_id"]):
                 candidate_label = (f"{best.get('id')}《{best.get('title') or best.get('name')}》"
                                    f"({a.entry_year(best)})")
-            for field, stored, entry in conflicts:
-                w.writerow([row["id"], row["title_zh"] or row["title"], row["title"], row["year"],
-                            filename, file_year, current_label, field, stored, entry,
-                            candidate_label, advice])
+            w.writerow([row["id"], row["title_zh"] or row["title"], row["title"], row["year"],
+                        filename, file_year, current_label, summary, verdict, advice, note,
+                        candidate_label])
     print(f"written: {OUT}")
 
 
