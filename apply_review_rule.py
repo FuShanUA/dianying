@@ -69,6 +69,33 @@ def parse_file_year(filename):
     return years[-1] if years else None
 
 
+def search_without_year(row, current_tid, file_year):
+    """Candidate search without the stored year, which is often the corrupt
+    field; the filename year (when present) is used to score instead."""
+    probe = dict(row)
+    if file_year:
+        probe["year"] = int(file_year)
+    best, best_score = None, -1
+    queries = []
+    if row.get("title_zh"):
+        queries.append((row["title_zh"], "zh-CN"))
+    for q in (row.get("title"), row.get("original_title")):
+        if q and q not in [x[0] for x in queries]:
+            queries.append((q, "en-US"))
+    for query, lang in queries:
+        d = a.get_json("search/movie", query=query, language=lang)
+        for m in (d or {}).get("results", [])[:8]:
+            if str(m.get("id")) == str(current_tid):
+                continue
+            det = entry_for(m.get("id"))
+            if not det:
+                continue
+            s = a.score(probe, det)
+            if s > best_score:
+                best, best_score = det, s
+    return best, best_score
+
+
 def main():
     wb = openpyxl.load_workbook(XLSX)
     ws = wb.active
@@ -101,6 +128,20 @@ def main():
         candidate_text = row[candidate_col - 1].value or ""
         cand_match = re.match(r"(\d+)", candidate_text)
         candidate_tid = cand_match.group(1) if cand_match else None
+        fallback_candidate = False
+        if not candidate_tid:
+            db_probe = dict(conn.execute(
+                "select title, original_title, title_zh, year, runtime, original_language, "
+                "languages, country, director, imdb_id from movies where id = ?",
+                (movie_id,),
+            ).fetchone())
+            alt, _alt_score = search_without_year(db_probe, current_tid, file_year)
+            if alt:
+                candidate_tid = str(alt.get("id"))
+                fallback_candidate = True
+                row[candidate_col - 1].value = (
+                    f"{candidate_tid}《{alt.get('title') or alt.get('name')}》({a.entry_year(alt)})"
+                )
 
         if verdict.startswith("库中字段旧"):
             row[opinion_col - 1].value = "同意建议"
@@ -145,9 +186,14 @@ def main():
                 row[opinion_col - 1].value = f"按年份保留当前条目（文件名年份 {file_year or db_year}）"
             note += f" {comparison}"
             decided += 1
-        elif cur_rating is not None and cand_rating is not None and cur_rating != cand_rating \
-                and max(cur_rating, cand_rating) > 7:
-            if cand_rating > cur_rating:
+        elif fallback_candidate:
+            note += (f" 去掉年份过滤后搜到候选 {cand_label}，但两边年份都无法与文件名年份对应，"
+                     f"请人工确认是否同一部片。")
+            low += 1
+        elif (cur_rating is not None or cand_rating is not None) \
+                and cur_rating != cand_rating \
+                and max(v for v in (cur_rating, cand_rating) if v is not None) > 7:
+            if cand_rating is not None and (cur_rating is None or cand_rating > cur_rating):
                 row[opinion_col - 1].value = f"按评分改用候选（TMDB {fmt(cand_rating)} 高于当前 {fmt(cur_rating)}）"
             else:
                 row[opinion_col - 1].value = f"按评分保留当前条目（TMDB {fmt(cur_rating)} 高于候选 {fmt(cand_rating)}）"
