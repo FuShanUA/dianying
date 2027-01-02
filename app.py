@@ -2975,11 +2975,13 @@ def find_accessible_path(raw_path):
 def clean_movie_filename(filename):
     # Strip extension
     base, _ = os.path.splitext(filename)
-    
-    # Replace separators with spaces
+
+    # Release notes usually follow '#' or a full-width bar; the title is before them.
+    base = re.split(r'[#│|｜]', base)[0]
+
+    # Try to extract year (4-digit number starting with 19 or 20) before
+    # bracketed release groups are removed.
     cleaned = re.sub(r'[\._\-\[\]\(\)]', ' ', base)
-    
-    # Try to extract year (4-digit number starting with 19 or 20)
     year_match = re.search(r'(?<!\d)(19\d{2}|20[0-3]\d)(?!\d)', cleaned)
     year = None
     if year_match:
@@ -2988,10 +2990,14 @@ def clean_movie_filename(filename):
         cleaned_title = cleaned[:year_idx]
     else:
         cleaned_title = cleaned
+
+    # Drop bracketed release groups and title quotes
+    cleaned_title = re.sub(r'[【\[（(\{][^】\]）)\}]*[】\]）)\}]', ' ', cleaned_title)
+    cleaned_title = cleaned_title.strip('《》「」『』"\' ')
         
     # Remove common video release tags
     tags = [
-        r'\b1080p\b', r'\b720p\b', r'\b4k\b', r'\b2160p\b', r'\bbluray\b', r'\bbdrip\b', 
+        r'\b1080p\b', r'\b720p\b', r'\b480p\b', r'\b540p\b', r'\b360p\b', r'\b4k\b', r'\b2160p\b', r'\bbluray\b', r'\bbdrip\b', r'\bdvdrip\b',
         r'\bweb-dl\b', r'\bwebrip\b', r'\bhdrip\b', r'\bh264\b', r'\bx264\b', r'\bh265\b', 
         r'\bx265\b', r'\bhevc\b', r'\bdts\b', r'\braw\b', r'\bxvid\b', r'\bdivx\b', 
         r'\bremux\b', r'\bchs\b', r'\bcht\b', r'\beng\b', r'\bdual\b', r'\baac\b', r'\bdd5\.1\b'

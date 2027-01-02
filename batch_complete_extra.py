@@ -52,6 +52,10 @@ def order_countries_by_origin(details):
 
 def clean_movie_filename(filename):
     base, _ = os.path.splitext(filename)
+
+    # Release notes usually follow '#' or a full-width bar; the title is before them.
+    base = re.split(r'[#│|｜]', base)[0]
+
     cleaned = re.sub(r'[\._\-\[\]\(\)]', ' ', base)
     year_match = re.search(r'(?<!\d)(19\d{2}|20[0-3]\d)(?!\d)', cleaned)
     year = None
@@ -61,9 +65,13 @@ def clean_movie_filename(filename):
         cleaned_title = cleaned[:year_idx]
     else:
         cleaned_title = cleaned
+
+    # Drop bracketed release groups and title quotes
+    cleaned_title = re.sub(r'[【\[（(\{][^】\]）)\}]*[】\]）)\}]', ' ', cleaned_title)
+    cleaned_title = cleaned_title.strip('《》「」『』"\' ')
         
     tags = [
-        r'\b1080p\b', r'\b720p\b', r'\b4k\b', r'\b2160p\b', r'\bbluray\b', r'\bbdrip\b', 
+        r'\b1080p\b', r'\b720p\b', r'\b480p\b', r'\b540p\b', r'\b360p\b', r'\b4k\b', r'\b2160p\b', r'\bbluray\b', r'\bbdrip\b', r'\bdvdrip\b',
         r'\bweb-dl\b', r'\bwebrip\b', r'\bhdrip\b', r'\bh264\b', r'\bx264\b', r'\bh265\b', 
         r'\bx265\b', r'\bhevc\b', r'\bdts\b', r'\braw\b', r'\bxvid\b', r'\bdivx\b', 
         r'\bremux\b', r'\bchs\b', r'\bcht\b', r'\beng\b', r'\bdual\b', r'\baac\b', r'\bdd5\.1\b'
