@@ -1066,8 +1066,14 @@ st.markdown(f"""
     }}
     
     /* Universal font override, excluding code elements and icons to preserve formatting/glyphs */
-    *:not(code):not(pre):not(kbd):not(samp):not(.stCodeBlock):not([class*="code"]):not([data-testid="stIcon"]):not([class*="Icon"]):not([class*="icon"]):not(style):not(script) {{
+    *:not(code):not(pre):not(kbd):not(samp):not(.stCodeBlock):not([class*="code"]):not([data-testid="stIcon"]):not([data-testid="stIconMaterial"]):not([class*="Icon"]):not([class*="icon"]):not(style):not(script) {{
         font-family: 'Outfit', 'LXGW WenKai Screen', 'STKaiti', 'Kaiti SC', 'KaiTi', 'BiauKai', serif !important;
+    }}
+
+    /* Streamlit icons are ligatures: without their own font the glyph name
+       (e.g. keyboard_arrow_right) is printed as literal text. */
+    [data-testid="stIconMaterial"], [data-testid="stIcon"] {{
+        font-family: 'Material Symbols Rounded', 'Material Icons', sans-serif !important;
     }}
     
     code, pre, kbd, samp, .stCodeBlock, [class*="code"] {{
